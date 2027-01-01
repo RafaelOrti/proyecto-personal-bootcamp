@@ -1,0 +1,36 @@
+- numero: F-2026-0001
+  fecha: '2026-10-27'
+  vence: '2026-11-11'
+  cliente:
+    nombre: MOREL®
+    nif: ''
+    pais: ES
+    direccion: MJ MORELL OUTSOURCING, S.L. · www.morel.art · Olof Palme, 11 · (46250)
+      L'Alcúdia, Valencia
+  concepto: Internacionalización Web y Catálogo Digital · Pago al firmar (40 %)
+  base: 2000.0
+  iva: 420.0
+  total: 2420.0
+  presupuesto: PRES-2026-002
+  comercial: Ari
+  comision: 600.0
+  cobrada: '2026-10-27'
+  avisos: []
+- numero: F-2026-0002
+  fecha: '2026-10-27'
+  vence: '2026-11-11'
+  cliente:
+    nombre: MOREL®
+    nif: ''
+    pais: ES
+    direccion: MJ MORELL OUTSOURCING, S.L. · www.morel.art · Olof Palme, 11 · (46250)
+      L'Alcúdia, Valencia
+  concepto: Internacionalización Web y Catálogo Digital · Hito intermedio (30 %)
+  base: 1500.0
+  iva: 315.0
+  total: 1815.0
+  presupuesto: PRES-2026-002
+  comercial: Ari
+  comision: 450.0
+  cobrada: null
+  avisos: []

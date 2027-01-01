@@ -1,0 +1,6 @@
+# APLICADO el 29-dic-2026 con DMARC en p=none (no p=quarantine). MX de velmek.com pendiente: lo bloquea Cloudflare Email Routing.
+# Subdominio de campanas news.velmek.com: 3 CNAME de DKIM (los da desplegar.sh), MX 10 mail.velmek.com y TXT v=spf1 include:amazonses.com ~all
+; velmek.com - FASE 2: EL CAMBIO. Antes hay que BORRAR los MX y el SPF actuales.
+velmek.com. 300 IN MX 10 mail.velmek.com.
+velmek.com. 300 IN TXT "v=spf1 mx include:amazonses.com ~all"
+_dmarc.velmek.com. 300 IN TXT "v=DMARC1; p=quarantine; rua=mailto:info@velmek.com"

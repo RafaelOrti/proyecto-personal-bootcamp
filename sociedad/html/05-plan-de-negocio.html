@@ -1,0 +1,142 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Plan de negocio</title>
+<style>
+@page { size: A4; margin: 15mm 18mm 15mm 18mm;
+  @bottom-left { content: "Plan de empresa · Rafa, Paula, Christian y Miguel"; font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; } }
+@page :first { @bottom-left { content: none; } }
+* { box-sizing: border-box; }
+body { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: #1d2733; margin: 0; }
+.cover { background: #12355b; color: #fff; padding: 11mm 12mm 10mm; margin: 0 0 6mm; border-radius: 6px; }
+.cover .kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 8.5pt; color: #9cc1ea; }
+.cover h1 { font-size: 25pt; line-height: 1.15; margin: 6px 0 8px; }
+.cover p { margin: 0; color: #d6e4f3; font-size: 11pt; max-width: 150mm; }
+.cover .meta { margin-top: 14px; font-size: 8.5pt; color: #9cc1ea; }
+h2 { font-size: 14pt; color: #12355b; margin: 20px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #d5e2f1; break-after: avoid; }
+h3 { font-size: 11pt; color: #1f5a96; margin: 14px 0 4px; break-after: avoid; }
+p { margin: 0 0 8px; }
+ul, ol { margin: 0 0 8px; padding-left: 18px; }
+li { margin-bottom: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9.6pt; }
+tr { break-inside: avoid; }
+thead, tr:first-child { break-after: avoid; }
+th { background: #eaf1f9; color: #12355b; text-align: left; padding: 6px 8px; border-bottom: 1px solid #c4d5ea; }
+td { padding: 6px 8px; border-bottom: 1px solid #e3e9f0; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tr.total td { font-weight: bold; background: #f4f8fc; }
+.box { background: #f4f8fc; border-left: 4px solid #1f5a96; padding: 9px 12px; margin: 8px 0 12px; break-inside: avoid; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 12px; }
+.card { border: 1px solid #d5e2f1; border-radius: 6px; padding: 10px 11px; break-inside: avoid; }
+.card .who { font-weight: bold; color: #12355b; font-size: 11pt; }
+.card .role { color: #1f5a96; font-size: 9pt; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 5px; }
+.card ul { padding-left: 15px; font-size: 9.3pt; margin-bottom: 0; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 7px 34px; break-inside: avoid; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 23px; height: 23px; border-radius: 50%;
+  background: #12355b; color: #fff; font-weight: bold; font-size: 9pt; text-align: center; line-height: 23px; }
+.who-tag { display: inline-block; font-size: 8pt; font-weight: bold; color: #1f5a96; background: #eaf1f9; border-radius: 3px; padding: 0 5px; margin-left: 4px; }
+.small { font-size: 8.8pt; color: #56637a; }
+.sign { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 14px; margin-top: 26px; break-inside: avoid; }
+.sign div { border-top: 1px solid #1d2733; padding-top: 4px; font-size: 9pt; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+body.compact { font-size: 8.9pt; line-height: 1.38; }
+body.compact .cover { padding: 7mm 10mm 6mm; margin-bottom: 4mm; }
+body.compact .cover h1 { font-size: 20pt; margin: 3px 0 4px; }
+body.compact .cover .meta { margin-top: 6px; }
+body.compact h2 { font-size: 11.5pt; margin: 10px 0 4px; padding-bottom: 2px; }
+body.compact h3 { font-size: 9.8pt; margin: 6px 0 2px; }
+body.compact li { margin-bottom: 1px; }
+body.compact ul { margin-bottom: 4px; }
+body.compact p { margin-bottom: 4px; }
+body.compact table { font-size: 8.6pt; margin: 4px 0 6px; }
+body.compact td, body.compact th { padding: 3px 6px; }
+body.compact .box { padding: 6px 10px; margin: 4px 0 6px; }
+</style></head><body class="">
+<div class="cover"><div class="kicker">Empresa 1</div><h1>Plan de negocio</h1><p>Qué vendemos, a quién, cuánto tenemos que facturar y cómo vamos a crecer.</p>
+<div class="meta">Octubre de 2026 · Documento interno</div></div>
+
+<h2>Resumen</h2>
+<p>Empresa de desarrollo de software para empresas, construido con Claude Code. Vendemos proyectos a medida y dos productos propios adaptables: un CRM para inmobiliarias y Portal Doc para clínicas. Cada proyecto deja una cuota mensual de mantenimiento, que forma la base de ingresos fijos. Los clientes llegan por comerciales a comisión y por la red de contactos de Paula.</p>
+<div class="box"><p><strong>Objetivo del primer año de venta:</strong> 100.000 € facturados y ritmo de 180.000 € al año en el mes 15.</p></div>
+
+<h2>Qué vendemos</h2>
+<table>
+<tr><th>Línea</th><th>Qué es</th><th>Precio</th></tr>
+<tr><td>Desarrollo a medida</td><td>Aplicaciones y automatizaciones para empresas medianas</td><td>5.000 – 15.000 € por proyecto</td></tr>
+<tr><td>CRM inmobiliario</td><td>CRM y web de promotora con catálogo de viviendas y formulario de visita, adaptado a cada cliente</td><td>3.000 – 6.000 € de implantación + 150 – 300 € al mes</td></tr>
+<tr><td>Portal Doc</td><td>Acompañamiento del paciente durante su tratamiento, para clínicas</td><td>Piloto con una clínica; precio a partir de los resultados del piloto</td></tr>
+<tr><td>Mantenimiento</td><td>Servidor, IA y soporte de todo lo entregado</td><td>Cuota mensual por cliente</td></tr>
+</table>
+
+<h2>A quién y cómo</h2>
+<table>
+<tr><th>Cliente</th><th>Cómo llegamos</th><th>Referencia</th></tr>
+<tr><td>Empresas medianas de Valencia y alrededores</td><td>Comerciales a comisión y red de Paula</td><td>AQO</td></tr>
+<tr><td>Inmobiliarias y promotoras</td><td>Comercial con cartera en el sector</td><td>Ariadna</td></tr>
+<tr><td>Clínicas</td><td>Marcel y su red médica</td><td>Clínica piloto</td></tr>
+</table>
+<p>Los comerciales cobran el 30 % de cada cobro de los clientes que traen. Solo cuestan cuando la empresa cobra.</p>
+
+<h2>Cómo gana dinero la empresa</h2>
+<table>
+<tr><th>De cada 100 € cobrados</th><th class="num">Importe</th></tr>
+<tr><td>Comercial que trajo al cliente</td><td class="num">30 €</td></tr>
+<tr><td>Costes directos: programadores externos, servidores, IA y gestoría</td><td class="num">17 €</td></tr>
+<tr class="total"><td>Beneficio</td><td class="num">53 €</td></tr>
+</table>
+<p>Del beneficio sale la retribución del equipo (hasta 1.000 € al mes para cada uno de los cuatro) y el resto va al fondo de la empresa: 50 % para funcionamiento y 50 % para nuevos negocios.</p>
+<table>
+<tr><th>Facturación anual</th><th class="num">Beneficio</th><th class="num">Retribución (4 × 1.000 €)</th><th class="num">Ahorro al año</th><th class="num">Para invertir</th></tr>
+<tr><td>100.000 €</td><td class="num">53.000 €</td><td class="num">48.000 €</td><td class="num">5.000 €</td><td class="num">2.500 €</td></tr>
+<tr><td>150.000 €</td><td class="num">79.500 €</td><td class="num">48.000 €</td><td class="num">31.500 €</td><td class="num">15.750 €</td></tr>
+<tr><td>180.000 €</td><td class="num">95.400 €</td><td class="num">48.000 €</td><td class="num">47.400 €</td><td class="num">23.700 €</td></tr>
+<tr><td>200.000 €</td><td class="num">106.000 €</td><td class="num">48.000 €</td><td class="num">58.000 €</td><td class="num">29.000 €</td></tr>
+</table>
+<p class="small">Importes antes de impuestos.</p>
+
+<h2>Fases</h2>
+<table>
+<tr><th>Fase</th><th>Meses</th><th>Meta de cobro</th><th>Qué pasa</th></tr>
+<tr><td>0 · Montaje</td><td>1 – 3</td><td>—</td><td>Contratos, sistemas de facturación y pagos, material de venta y primeros comerciales.</td></tr>
+<tr><td>1 · Arranque</td><td>4 – 9</td><td>8.300 €/mes · 100.000 €/año</td><td>CRM inmobiliario como primera línea y piloto de Portal Doc. Retribución completa para los cuatro.</td></tr>
+<tr><td>2 · Estabilizar</td><td>10 – 15</td><td>15.000 €/mes · 180.000 €/año</td><td>Colchón de tres meses, segundo programador y Portal Doc de pago si el piloto funciona.</td></tr>
+<tr><td>3 · Crecer</td><td>16 – 27</td><td>23.000 €/mes · 276.000 €/año</td><td>Nuevos sectores, más comerciales y subida de la retribución.</td></tr>
+</table>
+<p>El mes 1 es el mes en que decidimos empezar. Se pasa de fase al cumplir la meta, no por fecha.</p>
+
+<h2>Objetivos por hitos</h2>
+<table>
+<tr><th>Mes</th><th>Facturado acumulado</th><th>Hitos</th></tr>
+<tr><td>3</td><td>0 €</td><td>Montaje terminado: contratos, sistemas y 3 comerciales</td></tr>
+<tr><td>6</td><td>8.000 – 12.000 €</td><td>Primer cliente de CRM y piloto de Portal Doc en marcha</td></tr>
+<tr><td>9</td><td>25.000 – 35.000 €</td><td>3 clientes de CRM y ritmo de 100.000 € al año</td></tr>
+<tr><td>12</td><td>50.000 – 65.000 €</td><td>Primera clínica de pago en Portal Doc, o se para</td></tr>
+<tr><td>15</td><td>85.000 – 110.000 €</td><td>Ritmo de 180.000 € al año, colchón de tres meses y segundo programador</td></tr>
+<tr><td>21</td><td>170.000 – 215.000 €</td><td>10 clientes de CRM y 10.000 € en el fondo de inversión</td></tr>
+<tr><td>27</td><td>270.000 – 340.000 €</td><td>Ritmo de 276.000 € al año</td></tr>
+</table>
+<p>Si en un hito estamos por debajo del mínimo, no se pasa de fase: se revisan comerciales, precios o línea de producto. Si estamos por encima, se adelanta lo siguiente.</p>
+
+<h2>Equipo</h2>
+<table>
+<tr><th>Persona</th><th>Rol</th></tr>
+<tr><td>Rafa · socio</td><td>Estrategia, material de venta, automatización con Claude Code y parte legal</td></tr>
+<tr><td>Paula · socia</td><td>Abrir y escalar el negocio, plan financiero, facturas, transferencias y pagos</td></tr>
+<tr><td>Christian · equipo</td><td>Desarrollo y entregas, estimaciones y programadores</td></tr>
+<tr><td>Miguel · equipo</td><td>Comerciales, clientes, facturas y contratos</td></tr>
+</table>
+
+<h2>Riesgos y cómo los gestionamos</h2>
+<table>
+<tr><th>Riesgo</th><th>Cómo lo gestionamos</th></tr>
+<tr><td>Proyectos sin margen</td><td>Ninguna propuesta sale sin visto bueno al margen (mínimo 40 % de beneficio).</td></tr>
+<tr><td>Clientes que no pagan</td><td>Anticipo del 50 % al firmar y recordatorios automáticos.</td></tr>
+<tr><td>Capacidad técnica limitada</td><td>Proyectos medianos, no muchos pequeños; segundo programador al llegar a 15.000 € al mes.</td></tr>
+<tr><td>Competencia en CRM inmobiliario</td><td>Nicho de promotoras pequeñas y adaptación a medida, que los CRM estándar no ofrecen.</td></tr>
+<tr><td>Portal Doc no se vende</td><td>Piloto primero; si en el mes 12 no hay clínica de pago, se para.</td></tr>
+<tr><td>Alguien del equipo falta</td><td>Cada rol tiene sustituto fijado desde el primer día.</td></tr>
+</table>
+
+<h2>Después de la empresa 1</h2>
+<p>Cuando la empresa cumpla los hitos del mes 21 y el fondo de inversión llegue a 10.000 €, los socios estudian el siguiente negocio. Se invierte por tramos: una primera parte para validar la idea y el resto solo con clientes reales.</p>
+</body></html>

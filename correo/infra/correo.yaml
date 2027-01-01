@@ -1,0 +1,251 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  Servidor de correo de una empresa (Stalwart). Se despliega una pila por empresa
+  con esta misma plantilla. Para mudarla a otra cuenta de AWS se despliega alli y
+  se restauran los datos (ver ../MIGRAR.md).
+
+Parameters:
+  Empresa:
+    Type: String
+    AllowedPattern: '[a-z0-9]+'
+    Description: Nombre corto en minusculas (velmek, tecnicode)
+  TipoInstancia:
+    Type: String
+    Default: t4g.small
+  DiscoGB:
+    Type: Number
+    Default: 30
+  Imagen:
+    Type: AWS::EC2::Image::Id
+    Description: Imagen de Amazon Linux 2023 (ARM). La fija desplegar.sh para que una actualizacion de la plantilla nunca sustituya el servidor
+  Dominio:
+    Type: String
+    Description: Dominio de la empresa (velmek.com)
+
+Resources:
+  Cubo:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub 'correo-${Empresa}-${AWS::AccountId}-${AWS::Region}'
+      VersioningConfiguration:
+        Status: Enabled
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      LifecycleConfiguration:
+        Rules:
+          - Id: versiones-antiguas
+            Status: Enabled
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 30
+          - Id: copias-antiguas
+            Status: Enabled
+            Prefix: copias/
+            ExpirationInDays: 30
+
+  # Usuario tecnico: Stalwart guarda los mensajes en S3 y envia por SES con el.
+  UsuarioCorreo:
+    Type: AWS::IAM::User
+    Properties:
+      UserName: !Sub 'correo-${Empresa}-${AWS::Region}'
+      Policies:
+        - PolicyName: correo
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ['s3:GetObject', 's3:PutObject', 's3:DeleteObject']
+                Resource: !Sub '${Cubo.Arn}/*'
+              - Effect: Allow
+                Action: ['s3:ListBucket', 's3:GetBucketLocation']
+                Resource: !GetAtt Cubo.Arn
+              - Effect: Allow
+                Action: ['ses:SendRawEmail', 'ses:SendEmail']
+                Resource: '*'
+
+  ClaveCorreo:
+    Type: AWS::IAM::AccessKey
+    Properties:
+      UserName: !Ref UsuarioCorreo
+
+  SecretoCorreo:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub 'correo/${Empresa}'
+      SecretString: !Sub '{"id":"${ClaveCorreo}","secreto":"${ClaveCorreo.SecretAccessKey}"}'
+
+  RolInstancia:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ec2.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Policies:
+        - PolicyName: correo
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref SecretoCorreo
+              - Effect: Allow
+                Action: ['s3:GetObject', 's3:PutObject', 's3:DeleteObject']
+                Resource: !Sub '${Cubo.Arn}/*'
+              - Effect: Allow
+                Action: ['s3:ListBucket']
+                Resource: !GetAtt Cubo.Arn
+
+  PerfilInstancia:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref RolInstancia]
+
+  Cortafuegos:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: !Sub 'Correo ${Empresa}'
+      SecurityGroupIngress:
+        - { IpProtocol: tcp, FromPort: 25, ToPort: 25, CidrIp: 0.0.0.0/0, Description: Entrada de correo }
+        - { IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0, Description: Certificados y redireccion }
+        - { IpProtocol: tcp, FromPort: 443, ToPort: 443, CidrIp: 0.0.0.0/0, Description: Webmail y paneles }
+        - { IpProtocol: tcp, FromPort: 465, ToPort: 465, CidrIp: 0.0.0.0/0, Description: Envio desde programas de correo }
+        - { IpProtocol: tcp, FromPort: 587, ToPort: 587, CidrIp: 0.0.0.0/0, Description: Envio desde programas de correo }
+        - { IpProtocol: tcp, FromPort: 993, ToPort: 993, CidrIp: 0.0.0.0/0, Description: IMAP }
+        - { IpProtocol: tcp, FromPort: 4190, ToPort: 4190, CidrIp: 0.0.0.0/0, Description: Filtros Sieve }
+
+  Servidor:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref Imagen
+      InstanceType: !Ref TipoInstancia
+      IamInstanceProfile: !Ref PerfilInstancia
+      SecurityGroupIds: [!GetAtt Cortafuegos.GroupId]
+      MetadataOptions:
+        HttpTokens: required
+        HttpPutResponseHopLimit: 2
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs:
+            VolumeSize: !Ref DiscoGB
+            VolumeType: gp3
+            Encrypted: true
+      Tags:
+        - { Key: Name, Value: !Sub 'correo-${Empresa}' }
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          set -eux
+          dnf -y install docker cronie jq
+          systemctl enable --now docker crond
+          mkdir -p /usr/local/lib/docker/cli-plugins
+          curl -fsSL https://github.com/docker/compose/releases/latest/download/docker-compose-linux-aarch64 \
+            -o /usr/local/lib/docker/cli-plugins/docker-compose
+          chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
+          mkdir -p /opt/correo
+          fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
+          echo '/swapfile none swap sw 0 0' >> /etc/fstab
+
+  IpFija:
+    Type: AWS::EC2::EIP
+    Properties:
+      Domain: vpc
+      InstanceId: !Ref Servidor
+      Tags:
+        - { Key: Name, Value: !Sub 'correo-${Empresa}' }
+
+  # --- Si el servidor deja de responder, AWS lo recupera o lo reinicia solo ----
+  AlarmaSistema:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub 'correo-${Empresa}-fallo-de-la-maquina'
+      AlarmDescription: Fallo del equipo de AWS, se mueve el servidor a otro equipo sano
+      Namespace: AWS/EC2
+      MetricName: StatusCheckFailed_System
+      Dimensions: [{ Name: InstanceId, Value: !Ref Servidor }]
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 3
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      AlarmActions: [!Sub 'arn:aws:automate:${AWS::Region}:ec2:recover']
+  AlarmaInstancia:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub 'correo-${Empresa}-servidor-colgado'
+      AlarmDescription: El sistema no responde, se reinicia el servidor
+      Namespace: AWS/EC2
+      MetricName: StatusCheckFailed_Instance
+      Dimensions: [{ Name: InstanceId, Value: !Ref Servidor }]
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 5
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      AlarmActions: [!Sub 'arn:aws:automate:${AWS::Region}:ec2:reboot']
+
+  # --- Campanas: subdominio propio (news.) y rebotes de vuelta a listmonk ------
+  TemaRebotes:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: !Sub 'correo-${Empresa}-rebotes'
+  PermisoTemaRebotes:
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics: [!Ref TemaRebotes]
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ses.amazonaws.com }
+            Action: sns:Publish
+            Resource: !Ref TemaRebotes
+            Condition: { StringEquals: { 'AWS:SourceAccount': !Ref AWS::AccountId } }
+  AvisoRebotes:
+    Type: AWS::SNS::Subscription
+    Properties:
+      TopicArn: !Ref TemaRebotes
+      Protocol: https
+      Endpoint: !Sub 'https://envios.${Dominio}/webhooks/service/ses'
+  ConjuntoCampanas:
+    Type: AWS::SES::ConfigurationSet
+    Properties:
+      Name: !Sub 'correo-${Empresa}-campanas'
+  DestinoRebotes:
+    Type: AWS::SES::ConfigurationSetEventDestination
+    DependsOn: PermisoTemaRebotes
+    Properties:
+      ConfigurationSetName: !Ref ConjuntoCampanas
+      EventDestination:
+        Name: rebotes-a-listmonk
+        Enabled: true
+        MatchingEventTypes: [bounce, complaint]
+        SnsDestination: { TopicARN: !Ref TemaRebotes }
+  IdentidadCampanas:
+    Type: AWS::SES::EmailIdentity
+    Properties:
+      EmailIdentity: !Sub 'news.${Dominio}'
+      ConfigurationSetAttributes: { ConfigurationSetName: !Ref ConjuntoCampanas }
+
+Outputs:
+  Ip:
+    Value: !Ref IpFija
+  Instancia:
+    Value: !Ref Servidor
+  Cubo:
+    Value: !Ref Cubo
+  DkimCampanas:
+    Description: Registros CNAME (nombre=valor) para firmar el subdominio de campanas
+    Value: !Sub '${IdentidadCampanas.DkimDNSTokenName1}=${IdentidadCampanas.DkimDNSTokenValue1} ${IdentidadCampanas.DkimDNSTokenName2}=${IdentidadCampanas.DkimDNSTokenValue2} ${IdentidadCampanas.DkimDNSTokenName3}=${IdentidadCampanas.DkimDNSTokenValue3}'

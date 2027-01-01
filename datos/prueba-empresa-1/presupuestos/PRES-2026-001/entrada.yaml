@@ -1,0 +1,73 @@
+cliente:
+  nombre: AQO PRODUCCIONES, S.L.
+  nif: B02607554
+  pais: ES
+  direccion: 'P. E. Campollano · C/ G, nº19, Pta. 11 · (02007) ALBACETE  ·  CIF: B-02607554'
+proyecto: Plataforma de Gestión Integral
+descripcion: Plataforma web multi-usuario que centraliza la gestión financiera de
+  eventos, sustituyendo los ficheros Excel actuales. Cada departamento accede con
+  credenciales propias y dispone de las vistas y funcionalidades correspondientes
+  a su rol. El administrador tiene visibilidad total, descarga informes y
+comercial: Paula
+origen: Importado de CT-2026-062 (14 de mayo de 2026)
+tareas:
+- tarea: 'Departamento General - Gestión de Eventos: Business Analyst - Diseño de
+    templates y requisitos'
+  perfil: senior
+  horas: 49
+- tarea: 'Departamento General - Gestión de Eventos: Full Stack Dev - App multi-usuario,
+    roles y vistas'
+  perfil: senior
+  horas: 175
+- tarea: 'Departamento General - Gestión de Eventos: Data Engineer - Modelado de datos,
+    reports y exports'
+  perfil: senior
+  horas: 74
+- tarea: 'Departamento General - Gestión de Eventos: Project Manager - Coordinación
+    y entrega'
+  perfil: middle
+  horas: 34
+- tarea: 'Contabilidad y Administración: Business Analyst - Requisitos y research
+    A3 API'
+  perfil: senior
+  horas: 27
+- tarea: 'Contabilidad y Administración: AI Engineer - Clasificación IA de facturas
+    y extracción'
+  perfil: senior
+  horas: 101
+- tarea: 'Contabilidad y Administración: Automation Expert - Integración email y flujo'
+  perfil: middle
+  horas: 54
+- tarea: 'Contabilidad y Administración: Full Stack Dev - Panel de aprobación y dashboard'
+  perfil: senior
+  horas: 108
+- tarea: 'Contabilidad y Administración: Project Manager - Coordinación y entrega'
+  perfil: middle
+  horas: 24
+- tarea: 'Departamento Comercial - Chatbot de Voz: Business Analyst - Diseño de flujos
+    conversacionales'
+  perfil: senior
+  horas: 22
+- tarea: 'Departamento Comercial - Chatbot de Voz: AI Engineer - Transcripción, NLU
+    e id. de eventos'
+  perfil: senior
+  horas: 101
+- tarea: 'Departamento Comercial - Chatbot de Voz: Voice Specialist - Audio baja latencia
+    y confirmación'
+  perfil: senior
+  horas: 65
+- tarea: 'Departamento Comercial - Chatbot de Voz: Automation Expert - Integración
+    WhatsApp/email y config'
+  perfil: middle
+  horas: 49
+- tarea: 'Departamento Comercial - Chatbot de Voz: Full Stack Dev - Panel configuración
+    e integración app'
+  perfil: senior
+  horas: 74
+- tarea: 'Departamento Comercial - Chatbot de Voz: Project Manager - Coordinación
+    y entrega'
+  perfil: middle
+  horas: 24
+extras:
+  ia: 400
+precio: 49265

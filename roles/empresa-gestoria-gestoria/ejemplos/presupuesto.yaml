@@ -1,0 +1,14 @@
+# Entrada de un presupuesto. /presupuesto la rellena sola desde la transcripción de la reunión.
+cliente: { nombre: Clínica Ejemplo SL, nif: B12345678, pais: ES, email: gerencia@ejemplo.es }
+proyecto: Portal de citas para pacientes
+descripcion: Reserva de citas online, recordatorios por SMS y panel para recepción.
+comercial: Miguel
+plazo_semanas: 8
+tareas:
+  - { tarea: Análisis y diseño de pantallas,           perfil: senior, horas: 10 }
+  - { tarea: Reserva de citas y calendario por médico, perfil: senior, horas: 30 }
+  - { tarea: Recordatorios por SMS y correo,           perfil: middle, horas: 12 }
+  - { tarea: Panel de recepción,                       perfil: middle, horas: 20 }
+  - { tarea: "Pruebas, puesta en marcha y formación",  perfil: senior, horas: 10 }
+extras: { ia: 200, servidores: 0, licencias: 0 }
+# precio: 9000   # solo si el comercial propone otro; por debajo del mínimo lo aprueba el CEO

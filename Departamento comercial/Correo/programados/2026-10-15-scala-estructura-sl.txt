@@ -1,0 +1,28 @@
+Para: SCALA VALUE <hello@scalavalue.com>
+Asunto: Re: Manual de Buenas Prácticas de 1 LLC en USA
+En-respuesta-a: <FZDBBS02KUU4.LFC2Z5JY9EPJ@mailcore-64f746b648-h4gxk>
+Adjunto: adjuntos/Preguntas-estructura-SL-LLC.docx
+
+Hola Rosa:
+
+Te escribimos por un tema que para nosotros es muy importante, y por eso queremos plantearlo bien desde el principio. Se nos ha abierto la posibilidad de montar la actividad en España a través de una SL que ya existe, y creemos que esa estructura nos daría mucha tranquilidad y nos permitiría crecer. Queremos hacerlo lo mejor posible y con vuestro asesoramiento.
+
+Por eso, antes de nada: nos gustaría tener una reunión en directo con Nuria, o con quien consideréis, para repasarlo. Somos conscientes de que esto va más allá del servicio que tenemos contratado, y no nos importa pagarlo aparte como asesoría si existe esa opción: pasadnos presupuesto. Adjuntamos un documento con las preguntas concretas, agrupadas por tema, para que la reunión o la respuesta por escrito sea lo más útil posible.
+
+La idea, en resumen:
+
+- Una SL española que ya existe, de una persona de confianza que no es socia de la LLC, sería la que opera en España: firma con los clientes finales, les factura con IVA, contrata a los agentes comerciales a comisión y les paga. Los contratos de agencia que te enviamos el 9 de octubre los firmaría esa SL, no la LLC.
+
+- Codeintime LLC sería proveedor de software de esa SL: desarrollo y mantenimiento de las aplicaciones que la SL vende. La LLC le facturaría cada mes y la SL pagaría por transferencia internacional a la cuenta de la LLC. De la LLC saldrían los pagos a los programadores y la retribución de los socios, y el resto se quedaría en la LLC.
+
+- La única relación entre la SL y la LLC sería el contrato de servicios firmado por el Manager, las facturas y los pagos. El cliente actual seguiría facturándose desde la LLC.
+
+- Las personas: una persona pagada por la LLC se reuniría con los agentes comerciales y con los clientes, y un programador contratado por la LLC se reuniría con los clientes para presupuestos, demostraciones y cierre de proyectos. Los socios no se reunirían con nadie: la gestión iría por un número de WhatsApp a nombre de la empresa y por el correo info@.
+
+- La marca: como la LLC se llama Codeintime y la marca también, pensamos que convendría que la SL venda con otra marca, para que no se vea como una simple extensión de la LLC contratando sus propios servicios.
+
+Mientras lo aclaramos, los cuatro contratos de agentes que te enviamos quedan en espera.
+
+Si os parece bien, decidnos cuándo os viene bien la reunión y cómo lo tramitamos.
+
+Un saludo.

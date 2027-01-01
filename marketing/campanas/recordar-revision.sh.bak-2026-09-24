@@ -1,0 +1,33 @@
+#!/bin/bash
+# Aviso diario para revisar los buzones de campañas.
+#
+# Sin IMAP no hay forma de leer las respuestas automáticamente, y si nadie las
+# lee pasan dos cosas malas a la vez: se pierde el cliente que ha contestado, y
+# el sistema deja de mandar seguimientos (que es donde llega la mitad de las
+# respuestas). Este aviso salta cuando la última revisión tiene más de un día.
+
+cd "$(dirname "$0")" || exit 1
+
+MARCA=respondidos.txt
+LIMITE=$((24 * 3600))
+
+if [ -f "$MARCA" ]; then
+    edad=$(( $(date +%s) - $(stat -c %Y "$MARCA") ))
+    [ "$edad" -lt "$LIMITE" ] && exit 0
+    dias=$((edad / 86400))
+else
+    dias=99
+fi
+
+# Cuántos correos han salido y siguen sin seguimiento por falta de revisión.
+pendientes=$(cat c/*/enviados.log 2>/dev/null | wc -l)
+
+notify-send --urgency=critical --icon=mail-unread \
+    "Codeintime · revisa el correo de campañas" \
+    "Hace $dias día(s) que no se revisa. $pendientes correos enviados esperando respuesta.
+
+Los seguimientos están PARADOS hasta que se revise.
+
+1. Abre info@codeintime.com en el webmail
+2. En la terminal:  cd ~/empresa/marketing/campanas && ./revisado
+   (y añade los correos de quien haya contestado)"

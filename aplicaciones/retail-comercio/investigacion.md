@@ -1,0 +1,1 @@
+/home/rafa/projects/codeintime/sectores/_investigacion/retail-comercio.md

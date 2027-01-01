@@ -1,0 +1,5 @@
+# Un lead REAL por linea: <gclid> <AAAA-MM-DD> [HH:MM:SS]
+# El gclid sale del correo del formulario, linea "── Origen: anuncio de Google (gclid: ...)".
+# Solo leads con los que merece la pena hablar: subir basura ensena a Google a traer mas basura.
+# Ejemplo:
+# Cj0KCQjw1234567890abcdefg 2026-09-15 10:32:00

@@ -1,0 +1,107 @@
+=== CONFIGURACIÓN DE LA OFERTA ===
+
+Cargo ................. Agente comercial autónomo - software para pymes
+                        (si LinkedIn obliga a normalizar el cargo, elegir
+                         "Agente comercial" o "Representante de ventas")
+Empresa ............... Codeintime
+Lugar de trabajo ...... En remoto (no viene a ninguna oficina: trabaja su
+                        propia cartera)
+Ubicación ............. España (toda; decisión de Rafa el 21-sep: Verifactu
+                        es ley estatal, el mercado no es sólo valenciano)
+Tipo de empleo ........ Contrato por obra
+Recibir candidaturas .. Por correo electrónico
+Aptitudes ............. Ventas B2B, Desarrollo de negocio, Gestión de canal,
+                        Negociación, Prospección, Captación de clientes
+
+Preguntas de selección personalizadas (añadir en el paso de preguntas):
+  1. "¿A cuántas empresas, agencias o despachos podrías llamar esta semana
+      por su nombre para ofrecerles un proyecto de software?"
+  2. "¿Eliges la opción A (30 %, sin fijo) o la B (fijo y 15 %)? ¿Por qué?"
+
+  La segunda pregunta es la que más dice del candidato: quien elige A confía
+  en su cartera; quien elige B necesita colchón.
+
+=== DESCRIPCIÓN DEL PUESTO ===
+
+Buscamos un agente comercial autónomo. En remoto, desde donde estés, sin venir
+a ninguna oficina.
+
+Cómo se cobra, para que no tengas que llegar al final: eliges tú entre dos
+opciones. O 30 % de cada proyecto y nada de fijo, o una parte fija los primeros
+meses con una comisión menor. En un proyecto de 12.000 €, el 30 % son 3.600 €.
+
+Aviso desde el principio, para no hacerte perder el tiempo: esto no es un
+puesto en nómina. Es una colaboración mercantil y hace falta estar ya dado de
+alta como autónomo. Si buscas contrato laboral, esta oferta no es para ti.
+
+SOBRE NOSOTROS
+
+Codeintime es un equipo de desarrollo con gente propia en Valencia y Alicante.
+Hacemos software a medida y proyectos de inteligencia artificial para empresas:
+aplicaciones web y móviles, ERP y CRM hechos a medida, portales de clientes,
+integraciones entre sistemas que no se hablan entre sí, agentes de IA,
+automatización de procesos, lectura y clasificación automática de documentos,
+y adaptaciones a normativa como Verifactu.
+
+No tenemos un producto cerrado que colocar. Si una empresa tiene un problema
+que se arregla con software, lo desarrollamos.
+
+QUÉ VAS A HACER
+
+Vender proyectos de desarrollo e inteligencia artificial, por dos caminos que
+puedes trabajar a la vez:
+
+Empresas directamente. Proyectos que suelen ir de 10.000 a 15.000 €, y algunos
+por encima. Aplicaciones, integraciones, automatizaciones, proyectos de IA.
+
+Acuerdos de colaboración con agencias, consultoras y despachos profesionales.
+Ellos tienen cartera de empresas y les falta equipo técnico; nosotros lo
+ponemos, y ellos cobran comisión por cada cliente que nos derivan. Un solo
+acuerdo de estos puede dar trabajo durante años.
+
+La parte técnica la hacemos nosotros: presupuestos, estimaciones, reuniones
+técnicas y demostraciones. No necesitas saber programar ni defender nada
+técnico delante de un cliente.
+
+QUÉ OFRECEMOS
+
+Eliges tú cómo cobrar, y la elección no se juzga: las dos nos valen.
+
+OPCIÓN A - Todo a comisión
+30 % de cada proyecto de desarrollo que cierres. Sin fijo. En un proyecto de
+12.000 € son 3.600 € para ti. No hay techo y no hay que esperar a nada.
+
+OPCIÓN B - Con parte fija
+700 € al mes los tres primeros meses, como adelanto a cuenta de tus comisiones,
+y 15 % de cada proyecto. En ese mismo proyecto de 12.000 €, 1.800 €.
+
+En las dos opciones, además: 300 € por cada acuerdo de colaboración que empiece
+a dar clientes, más el 10 % de todo lo que facturemos a través de ese socio
+durante dos años.
+
+Sin horario, sin exclusividad y sin reuniones de seguimiento. Puedes llevar
+otras marcas en paralelo.
+
+Pago mensual contra tu factura.
+
+QUÉ BUSCAMOS
+
+Estar dado de alta como autónomo.
+
+Haber vendido antes servicios tecnológicos o software a empresas. No hace
+falta perfil técnico, pero sí saber de qué va la conversación.
+
+Agenda propia: empresas, agencias o despachos a los que ya puedes llamar por
+su nombre. Esto es lo que de verdad cuenta, más que el currículum.
+
+Experiencia trabajando a comisión.
+
+NO ENCAJA SI
+
+Buscas un sueldo fijo, nunca has trabajado a comisión, o esperas que te demos
+una lista de teléfonos para llamar a desconocidos.
+
+CÓMO APLICAR
+
+Responde a la pregunta de selección con un número. Es lo primero que vamos a
+mirar.

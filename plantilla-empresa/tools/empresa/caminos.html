@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caminos</title>
+<style>
+/* Layout: tres columnas de caminos (una por camino), cada una con su flujo de dinero, cifras y pros/contras; abajo, tabla comparativa y recomendación */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --fg:#17202e; --muted:#5a6578; --line:#d9dee7;
+  --ink:#2b4a7d;
+  --a:#1f7a5c; --a-soft:#e3f2ec;
+  --b:#a66a12; --b-soft:#f7ecd9;
+  --c:#b03a3a; --c-soft:#f6e1e1;
+  --d:#5b4a8a; --d-soft:#ebe7f5;
+  --f-display:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-num:ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161f; --surface:#19202c; --fg:#e6ebf3; --muted:#9aa5b8; --line:#2b3442;
+  --ink:#8fb0e6; --a:#5cc79f; --a-soft:#173328; --b:#e0a751; --b-soft:#33281a; --c:#e98a8a; --c-soft:#3a2020; --d:#b3a3e6; --d-soft:#2a2440; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161f; --surface:#19202c; --fg:#e6ebf3; --muted:#9aa5b8; --line:#2b3442;
+  --ink:#8fb0e6; --a:#5cc79f; --a-soft:#173328; --b:#e0a751; --b-soft:#33281a; --c:#e98a8a; --c-soft:#3a2020; --d:#b3a3e6; --d-soft:#2a2440; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--f-body)}
+.wrap{max-width:1180px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:32px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,4vw,40px);font-weight:700}
+h2{font-size:22px;font-weight:700}
+h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:var(--f-body);font-weight:600}
+p{margin:0}
+.lede{color:var(--muted);max-width:68ch}
+.assume{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 13px var(--f-num);padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.path{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--k);border-radius:10px;padding:20px;display:grid;gap:18px;align-content:start;min-width:0}
+.path.a{--k:var(--a);--ks:var(--a-soft)} .path.b{--k:var(--b);--ks:var(--b-soft)} .path.c{--k:var(--c);--ks:var(--c-soft)} .path.d{--k:var(--d);--ks:var(--d-soft)}
+.tag{font:600 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--k)}
+.head{display:grid;gap:6px}
+.flow{display:grid;gap:6px;justify-items:stretch}
+.node{background:var(--ks);border:1px solid color-mix(in srgb,var(--k) 35%,transparent);border-radius:8px;padding:8px 12px;font-size:14px}
+.node b{display:block;font-family:var(--f-display);font-size:15px}
+.node small{color:var(--muted)}
+.arrow{justify-self:center;color:var(--k);font:500 13px var(--f-num)}
+.split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.split .node{padding:6px 8px;text-align:center;font-size:13px}
+.big{display:grid;gap:2px}
+.big .n{font:500 26px var(--f-num);color:var(--k);font-variant-numeric:tabular-nums}
+.big small{color:var(--muted);font-size:13px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0;font-size:14px}
+dt{color:var(--muted)} dd{margin:0;font-weight:600}
+ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:14px}
+.pros li::marker{content:"+  ";color:var(--a);font-weight:700}
+.cons li::marker{content:"–  ";color:var(--c);font-weight:700}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:820px;font-size:14px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-display);font-weight:700}
+thead th:nth-child(2){color:var(--a)} thead th:nth-child(3){color:var(--b)} thead th:nth-child(4){color:var(--c)} thead th:nth-child(5){color:var(--d)}
+tbody th{font-family:var(--f-body);font-weight:600;color:var(--muted)}
+td.num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+tr:last-child td,tr:last-child th{border-bottom:0}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.g{background:var(--a)} .y{background:var(--b)} .r{background:var(--c)}
+.verdict{border-left:4px solid var(--a);background:var(--a-soft);padding:16px 20px;border-radius:0 10px 10px 0;display:grid;gap:8px}
+.verdict h2{color:var(--a)}
+.warn{border:1px dashed var(--c);border-radius:10px;padding:14px 18px;font-size:14px;color:var(--muted)}
+.warn b{color:var(--c)}
+.foot{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header style="display:grid;gap:12px">
+    <h1>Cuatro caminos para cobrar y crecer</h1>
+    <p class="lede">Misma situación en los tres: Rafa, Christian y Miguel, unos 3.000 € al mes de beneficio. Cuatro caminos, el último es como lo tenéis ahora. Lo que cambia es por dónde pasa el dinero, cuánto se queda Hacienda y cuánto trabajo y riesgo te supone a ti.</p>
+    <div class="assume">
+      <span class="chip">beneficio 36.000 €/año</span>
+      <span class="chip">1.000 €/mes por persona</span>
+      <span class="chip">Rafa ya cobra ~48.000 €/año</span>
+      <span class="chip">cifras aproximadas 2026</span>
+    </div>
+  </header>
+
+  <section class="paths">
+    <!-- A -->
+    <article class="path a">
+      <div class="head">
+        <span class="tag">Camino A · recomendado</span>
+        <h2>SL de Ari ahora, SL propia después</h2>
+        <p class="lede">Lo que hemos hablado: el dinero se queda dentro y se reparte cuando se vea qué funciona.</p>
+      </div>
+      <div class="flow">
+        <div class="node"><b>Clientes</b><small>Codeintime, CRM, industrial</small></div>
+        <div class="arrow">↓ factura con IVA</div>
+        <div class="node"><b>SL de Ari</b><small>cuenta separada · contrato de cuentas en participación · CRM 50/50</small></div>
+        <div class="arrow">↓ el beneficio se acumula</div>
+        <div class="node"><b>Mes 12: tu SL (y holding)</b><small>Christian y Miguel con su % por contrato privado</small></div>
+      </div>
+      <div class="big"><span class="n">~6.000–11.000 €</span><small>impuestos + costes al año</small></div>
+      <h3>Para ti</h3>
+      <dl>
+        <dt>Riesgo</dt><dd>Bajo, con contrato</dd>
+        <dt>Tu trabajo</dt><dd>1 revisión al mes</dd>
+        <dt>Hipoteca</dt><dd>Sirve, todo declarado</dd>
+        <dt>Vender algún día</dt><dd>Sí, es una empresa</dd>
+      </dl>
+      <ul class="pros"><li>El beneficio paga 15–25 % y no tu 43 %</li><li>Nadie paga autónomo al principio</li><li>Cada negocio aislado: si uno falla, no arrastra</li></ul>
+      <ul class="cons"><li>Nadie cobra hasta que se reparte</li><li>El dinero está en la SL de Ari: hace falta contrato con fecha fehaciente</li></ul>
+    </article>
+
+    <!-- B -->
+    <article class="path b">
+      <div class="head">
+        <span class="tag">Camino B</span>
+        <h2>Freelance: cada uno autónomo</h2>
+        <p class="lede">Sin empresa. Cada uno factura su parte y paga su cuota y su IRPF.</p>
+      </div>
+      <div class="flow">
+        <div class="node"><b>Clientes</b><small>contratan a personas, no a una empresa</small></div>
+        <div class="arrow">↓ cada uno factura</div>
+        <div class="split">
+          <div class="node"><b>Rafa</b><small>autónomo</small></div>
+          <div class="node"><b>Christian</b><small>autónomo</small></div>
+          <div class="node"><b>Miguel</b><small>autónomo</small></div>
+        </div>
+        <div class="arrow">↓ todo a la renta ese año</div>
+        <div class="node"><b>IRPF de cada uno</b><small>Rafa al 42–45 % por su nómina</small></div>
+      </div>
+      <div class="big"><span class="n">~14.000 €</span><small>al año (años 1–2) · ~20.000 € después</small></div>
+      <h3>Para ti</h3>
+      <dl>
+        <dt>Riesgo</dt><dd>Respondes con todo lo tuyo</dd>
+        <dt>Tu trabajo</dt><dd>Tus facturas y trimestres</dd>
+        <dt>Hipoteca</dt><dd>Sirve, todo declarado</dd>
+        <dt>Vender algún día</dt><dd>No, no hay empresa</dd>
+      </dl>
+      <ul class="pros"><li>Lo más simple para empezar</li><li>Tarifa plana: 80 €/mes, 2 años</li></ul>
+      <ul class="cons"><li>No se puede acumular: todo tributa a tu tipo alto</li><li>Sin porcentajes ni socios: cada uno lo suyo</li><li>Menos imagen ante clientes grandes</li></ul>
+    </article>
+
+    <!-- C -->
+    <article class="path c">
+      <div class="head">
+        <span class="tag">Camino C</span>
+        <h2>Seguir con la LLC, declarada</h2>
+        <p class="lede">La SL paga a tu LLC (Revolut US) y la LLC paga 1.000 € a cada uno. Legal si cada uno lo declara.</p>
+      </div>
+      <div class="flow">
+        <div class="node"><b>Clientes → SL de Ari</b><small>factura con IVA</small></div>
+        <div class="arrow">↓ 3.000 €/mes · posible retención 24 %</div>
+        <div class="node"><b>Tu LLC (Revolut US)</b><small>5472 · annual report · 720</small></div>
+        <div class="arrow">↓ 1.000 € a cada uno</div>
+        <div class="split">
+          <div class="node"><b>Rafa</b><small>IRPF</small></div>
+          <div class="node"><b>Christian</b><small>IRPF + autónomo</small></div>
+          <div class="node"><b>Miguel</b><small>IRPF + autónomo</small></div>
+        </div>
+      </div>
+      <div class="big"><span class="n">~12.000–13.000 €</span><small>al año, más la retención del 24 % si se aplica (~8.600 €)</small></div>
+      <h3>Para ti</h3>
+      <dl>
+        <dt>Riesgo</dt><dd>Medio: multa 25.000 $ si falla un 5472</dd>
+        <dt>Tu trabajo</dt><dd>Papeleo España + EE. UU.</dd>
+        <dt>Hipoteca</dt><dd>Sirve si está declarado, cuesta justificarlo</dd>
+        <dt>Vender algún día</dt><dd>Difícil</dd>
+      </dl>
+      <ul class="pros"><li>Ya la tienes montada</li><li>Cómoda para cobrar en dólares o de fuera</li></ul>
+      <ul class="cons"><li>No ahorra impuestos: todo va a tu IRPF</li><li>Hacienda puede tratarla como empresa española</li><li>Te pone nervioso</li></ul>
+    </article>
+    <!-- D -->
+    <article class="path d">
+      <div class="head">
+        <span class="tag">Camino D · como ahora</span>
+        <h2>LLC sin declarar</h2>
+        <p class="lede">La SL paga a tu LLC (Revolut US), la LLC paga 1.000 € a cada uno y nadie lo declara en España.</p>
+      </div>
+      <div class="flow">
+        <div class="node"><b>Clientes → SL de Ari</b><small>la SL anota los pagos a la LLC en su contabilidad</small></div>
+        <div class="arrow">↓ 3.000 €/mes</div>
+        <div class="node"><b>Tu LLC (Revolut US)</b><small>el IRS te tiene como dueño por el 5472</small></div>
+        <div class="arrow">↓ 1.000 € a cada uno, sin declarar</div>
+        <div class="split">
+          <div class="node"><b>Rafa</b><small>0 €</small></div>
+          <div class="node"><b>Christian</b><small>0 €</small></div>
+          <div class="node"><b>Miguel</b><small>0 €</small></div>
+        </div>
+      </div>
+      <div class="big"><span class="n">~1.000 € / año</span><small>si nunca sale a la luz (solo costes de la LLC)</small></div>
+      <div class="big"><span class="n">87.000–138.000 €</span><small>si sale a la luz en 3 años: impuesto + intereses + sanción del 50–150 %, frente a ~59.500 € de impuesto</small></div>
+      <h3>Para ti</h3>
+      <dl>
+        <dt>Riesgo</dt><dd>Alto: la SL, el 5472 y el equipo lo saben</dd>
+        <dt>Tu trabajo</dt><dd>Papeleo EE. UU. y vigilar que nadie hable</dd>
+        <dt>Hipoteca</dt><dd>No sirve: el banco pide ingresos declarados</dd>
+        <dt>Vender algún día</dt><dd>No</dd>
+      </dl>
+      <ul class="pros"><li>Lo más barato mientras no pase nada</li><li>Ya está montado</li></ul>
+      <ul class="cons"><li>Firmar con Andrea agrava la sanción (persona interpuesta, 100–150 %)</li><li>Arrastra a Christian y Miguel al mismo riesgo</li><li>Un enfado con Ari o con el equipo basta para que salga</li><li>Revisable 4 años hacia atrás</li></ul>
+    </article>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <h2>Comparación rápida</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th>A · SL de Ari → SL propia</th><th>B · Freelance</th><th>C · LLC declarada</th><th>D · Como ahora</th></tr></thead>
+        <tbody>
+          <tr><th>Impuestos + costes / año</th><td class="num">~6.000–11.000 €</td><td class="num">~14.000 €</td><td class="num">~12.000–13.000 € (+ retención)</td><td class="num">~1.000 € · 87.000–138.000 € si sale</td></tr>
+          <tr><th>Tipo sobre el beneficio</th><td>15–25 % (sociedades)</td><td>Tu IRPF, 42–45 %</td><td>Tu IRPF, 42–45 %</td><td>0 % hoy · hasta 150 % de sanción</td></tr>
+          <tr><th>Autónomos</th><td>Ninguno al principio</td><td>Los tres</td><td>Christian y Miguel</td><td>Ninguno</td></tr>
+          <tr><th>Protege tu patrimonio</th><td><span class="dot g"></span>Sí</td><td><span class="dot r"></span>No</td><td><span class="dot y"></span>En teoría</td><td><span class="dot r"></span>No</td></tr>
+          <tr><th>Riesgo con Hacienda</th><td><span class="dot g"></span>Bajo</td><td><span class="dot g"></span>Bajo</td><td><span class="dot y"></span>Medio</td><td><span class="dot r"></span>Alto</td></tr>
+          <tr><th>Tu trabajo</th><td><span class="dot g"></span>1 revisión al mes</td><td><span class="dot y"></span>Tus facturas</td><td><span class="dot r"></span>Papeleo doble</td><td><span class="dot y"></span>Papeleo EE. UU.</td></tr>
+          <tr><th>Sirve para la hipoteca</th><td><span class="dot g"></span>Sí</td><td><span class="dot g"></span>Sí</td><td><span class="dot y"></span>Con esfuerzo</td><td><span class="dot r"></span>No</td></tr>
+          <tr><th>Se puede vender o crecer</th><td><span class="dot g"></span>Sí</td><td><span class="dot r"></span>No</td><td><span class="dot y"></span>Poco</td><td><span class="dot r"></span>No</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="verdict">
+    <h2>Lo que haría</h2>
+    <p>Camino A. Empezar ya con la SL de Ari y un contrato bien firmado, dejar el beneficio dentro y montar tu SL cuando factures 10.000–15.000 €/mes o tengas ~30.000 € acumulados. Es el más barato, el que menos trabajo te da y el único que construye algo que vale dinero.</p>
+  </section>
+
+
+  <p class="foot">Cifras orientativas con tipos de 2026 en la Comunidad Valenciana. Antes de decidir, que un asesor fiscal confirme la retención del 24 % en el pago SL → LLC y cómo tributa tu parte en las cuentas en participación.</p>
+</div>
+</body>
+</html>

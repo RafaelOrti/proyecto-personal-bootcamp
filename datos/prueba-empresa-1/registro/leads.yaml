@@ -1,0 +1,22 @@
+- numero: OP-2026-001
+  fecha: '2026-10-27'
+  cliente: AQO PRODUCCIONES, S.L.
+  contacto: Iván
+  sector: eventos
+  origen: Paula (red propia)
+  comercial: Paula
+  estado: presupuesto
+  presupuesto: PRES-2026-001
+  notas:
+  - 2026-10-27 · Plataforma de gestión integral; quiere revenderla
+- numero: OP-2026-002
+  fecha: '2026-10-27'
+  cliente: MOREL
+  contacto: Pablo (pablo@morel.art)
+  sector: interiorismo
+  origen: Ari vía Jovempa
+  comercial: Ari
+  estado: firmado
+  presupuesto: PRES-2026-002
+  notas:
+  - 2026-10-27 · Internacionalización web, Japón prioridad (feria de Tokio)

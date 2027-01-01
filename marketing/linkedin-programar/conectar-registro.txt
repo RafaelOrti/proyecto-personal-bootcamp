@@ -1,0 +1,35 @@
+2026-12-29	tab.txt	director de operaciones Valencia	lejandro Adelantado García
+2026-12-29	tab.txt	director de operaciones Valencia	ose Ramón Vilar Mir
+2026-12-29	dst.txt	gerente industrial Valencia	Neralvex Valencia
+2026-12-29	dst.txt	jefe de mantenimiento Castellón	Juan de Dios Pérez Botella
+2026-12-29	dst.txt	gerente Castellón	Almacén logístico Castellon Vicente Jose Domenech
+2026-12-29	dst.txt	gerente Castellón	Textiles y Toldos Castellón SL Toldos Castellón
+2026-12-29	dst.txt	gerente Castellón	Jose Jomal Castellón slu
+2026-12-29	tab.txt	director de operaciones Valencia	Jose Antonio Prol Gonzalez
+2026-12-29	tab.txt	director de operaciones Valencia	María Primo Carrau
+2026-12-29	tab.txt	director de operaciones Valencia	Jorge Escarpa
+2026-12-29	tab.txt	director de operaciones Valencia	Ralph Michaud
+2026-12-29	tab.txt	director de operaciones Valencia	Antonio Rodríguez Furones
+2026-12-29	tab.txt	director de operaciones Valencia	Juanma Javaloyes Olmos
+2026-12-29	tab.txt	director de operaciones Valencia	Carmen Pellicer Iborra
+2026-12-29	tab.txt	director de operaciones Valencia	Carlos Hernández Jiménez
+2026-12-29	tab.txt	director de operaciones Valencia	Eduardo Pérez
+2026-12-29	tab.txt	director de operaciones Valencia	Miguel Sangüesa Blasco
+2026-12-29	tab.txt	director de operaciones Valencia	JORGE GARCIA SALINAS
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Juan Pérez Romero
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Javier Vidal Pallarés
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	francisco jose caballer sos
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Ivana Guinot Panadero
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Sergio Miro Cruz
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Luis Velasco Galán
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Eugenio Lorenzo Moreno
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Aitor Aguilella Salvá
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	ALBERTO OLTRA guerola
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Juan Manuel Pradas Montaner
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Marina Espinosa Parra
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Vicent Cosme Aracil
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Manuel Llopis
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Fernando S.
+2026-12-29	tab.txt	jefe de mantenimiento Castellón	Batiste Rodrigo Soriano
+2026-12-29	tab.txt	director de planta Valencia	Daniel Serrano
+2026-12-29	tab.txt	director de planta Valencia	Francisco Enguix Valero

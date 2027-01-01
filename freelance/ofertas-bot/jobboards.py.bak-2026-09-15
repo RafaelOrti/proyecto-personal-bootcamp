@@ -1,0 +1,325 @@
+#!/usr/bin/env python3
+"""Vigila portales de empleo remoto y avisa SOLO de trabajo por objetivos.
+
+Criterio (sept 2026): el sueldo no filtra, filtra la forma de trabajar.
+Interesa lo 100% remoto y orientado a entregables (freelance, por proyecto,
+media jornada, async-first, horario flexible). Se descarta lo híbrido, lo
+presencial y lo que vive de reuniones, aunque pague mucho más.
+El filtro está en ../criterios.py, compartido con el bot de LinkedIn.
+
+Fuentes (públicas, sin login):
+  RemoteOK · Remotive · We Work Remotely · Jobicy · Himalayas ·
+  Working Nomads · Arbeitnow · LinkedIn Jobs (guest)
+
+Además de avisar, deja en cola las ofertas que publican email de contacto para
+enviar la candidatura automáticamente (ver autoapply_email.py).
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, "/app")           # ruta dentro del contenedor
+import criterios  # noqa: E402
+
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
+TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+POLL_SECONDS = int(os.environ.get("JOBBOARDS_POLL_SECONDS", "3600"))
+STATE_FILE = os.environ.get("JOBBOARDS_STATE_FILE", "/data/jobboards_state.json")
+QUEUE_FILE = os.environ.get("QUEUE_FILE", "/data/candidaturas_pendientes.jsonl")
+MAX_SENDS_PER_CYCLE = int(os.environ.get("MAX_SENDS_PER_CYCLE", "12"))
+MIN_SCORE = int(os.environ.get("MIN_SCORE", "2"))
+
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/126.0 Safari/537.36")
+
+# la compatibilidad de región vive en criterios.region_ok (Europa/mundo)
+EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def fetch(url, timeout=40):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def plain(txt):
+    """HTML → texto plano recortado, para poder buscar señales de forma de trabajo."""
+    return html.unescape(TAG_RE.sub(" ", txt or ""))[:9000]
+
+
+def region_ok(location):
+    return criterios.region_ok(location or "")
+
+
+def job(source, jid, title, company, location, url, salary="", desc="", tags=""):
+    texto = plain(desc)
+    return {
+        "id": f"{source}:{jid}",
+        "source": source,
+        "title": (title or "").strip(),
+        "company": (company or "?").strip(),
+        "location": (location or "").strip(),
+        "url": url,
+        "salary": (salary or "").strip(),
+        "score": criterios.score(title or "", f"{texto} {location or ''}", tags or ""),
+        "email": next(iter(EMAIL_RE.findall(texto)), ""),
+        "resumen": texto[:400],
+    }
+
+
+# --------------------------------------------------------------------- fuentes
+def src_remoteok():
+    data = json.loads(fetch("https://remoteok.com/api"))
+    out = []
+    for it in data:
+        if not isinstance(it, dict) or "id" not in it:
+            continue
+        loc = it.get("location") or ""
+        if not region_ok(loc):
+            continue
+        salary = f"${(it.get('salary_min') or 0)//1000}k–{(it.get('salary_max') or 0)//1000}k" if it.get("salary_min") else ""
+        out.append(job("RemoteOK", it["id"], it.get("position") or "", it.get("company") or "?", loc,
+                       it.get("url") or f"https://remoteok.com/l/{it['id']}", salary,
+                       it.get("description") or "", " ".join(it.get("tags") or [])))
+    return out
+
+
+def src_remotive():
+    data = json.loads(fetch("https://remotive.com/api/remote-jobs?category=software-dev&limit=100"))
+    out = []
+    for it in data.get("jobs", []):
+        loc = it.get("candidate_required_location") or ""
+        if not region_ok(loc):
+            continue
+        out.append(job("Remotive", it["id"], it.get("title") or "", it.get("company_name") or "?", loc,
+                       it.get("url") or "", it.get("salary") or "", it.get("description") or "",
+                       f"{' '.join(it.get('tags') or [])} {it.get('job_type') or ''}"))
+    return out
+
+
+def src_wwr():
+    xml = fetch("https://weworkremotely.com/categories/remote-programming-jobs.rss")
+    out = []
+    for m in re.finditer(r"<item>(.*?)</item>", xml, re.DOTALL):
+        b = m.group(1)
+        t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", b, re.DOTALL)
+        l = re.search(r"<link>(.*?)</link>", b)
+        r_ = re.search(r"<region>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</region>", b, re.DOTALL)
+        d = re.search(r"<description>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</description>", b, re.DOTALL)
+        ty = re.search(r"<type>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</type>", b, re.DOTALL)
+        if not t or not l:
+            continue
+        raw = html.unescape(t.group(1)).strip()
+        company, _, title = raw.partition(":")
+        if not title:
+            title, company = raw, "?"
+        region = html.unescape(r_.group(1)) if r_ else ""
+        if not region_ok(region):
+            continue
+        link = l.group(1).strip()
+        out.append(job("WWR", link.rstrip("/").rsplit("/", 1)[-1], title, company, region, link, "",
+                       d.group(1) if d else "", ty.group(1) if ty else ""))
+    return out
+
+
+def src_jobicy():
+    data = json.loads(fetch("https://jobicy.com/api/v2/remote-jobs?count=50&industry=dev"))
+    out = []
+    for it in data.get("jobs", []):
+        loc = it.get("jobGeo") or ""
+        if not region_ok(loc):
+            continue
+        salary = ""
+        if it.get("annualSalaryMin"):
+            salary = f"{it['annualSalaryMin']//1000}k–{(it.get('annualSalaryMax') or 0)//1000}k {it.get('salaryCurrency') or ''}"
+        out.append(job("Jobicy", it["id"], it.get("jobTitle") or "", it.get("companyName") or "?", loc,
+                       it.get("url") or "", salary, it.get("jobDescription") or it.get("jobExcerpt") or "",
+                       f"{' '.join(it.get('jobIndustry') or [])} {' '.join(it.get('jobType') or [])}"))
+    return out
+
+
+def src_himalayas():
+    data = json.loads(fetch("https://himalayas.app/jobs/api?limit=100"))
+    out = []
+    for it in data.get("jobs", []):
+        loc = ", ".join(it.get("locationRestrictions") or []) or "Worldwide"
+        if not region_ok(loc):
+            continue
+        salary = ""
+        if it.get("minSalary"):
+            salary = f"{it['minSalary']}–{it.get('maxSalary') or '?'} {it.get('currency') or ''}"
+        out.append(job("Himalayas", it.get("guid") or it.get("applicationLink"), it.get("title") or "",
+                       it.get("companyName") or "?", loc, it.get("applicationLink") or it.get("guid") or "",
+                       salary, it.get("description") or it.get("excerpt") or "",
+                       f"{' '.join(it.get('categories') or [])} {it.get('employmentType') or ''}"))
+    return out
+
+
+def src_workingnomads():
+    data = json.loads(fetch("https://www.workingnomads.com/api/exposed_jobs/"))
+    out = []
+    for it in data:
+        loc = it.get("location") or ""
+        if not region_ok(loc):
+            continue
+        out.append(job("WorkingNomads", it.get("url", "").rstrip("/").rsplit("/", 1)[-1],
+                       it.get("title") or "", it.get("company_name") or "?", loc, it.get("url") or "",
+                       "", it.get("description") or "",
+                       f"{it.get('tags') or ''} {it.get('category_name') or ''}"))
+    return out
+
+
+def src_arbeitnow():
+    data = json.loads(fetch("https://www.arbeitnow.com/api/job-board-api"))
+    out = []
+    for it in data.get("data", []):
+        if not it.get("remote"):
+            continue
+        out.append(job("Arbeitnow", it.get("slug"), it.get("title") or "", it.get("company_name") or "?",
+                       it.get("location") or "Remote", it.get("url") or "", "",
+                       it.get("description") or "",
+                       f"{' '.join(it.get('tags') or [])} {' '.join(it.get('job_types') or [])}"))
+    return out
+
+
+LINKEDIN_QUERIES = [
+    "freelance developer",
+    "contract developer remote",
+    "part time developer",
+    "async remote engineer",
+    "automation freelance n8n",
+]
+
+
+def src_linkedin():
+    """Ofertas públicas de LinkedIn (guest, sin login): remotas, últimas 24 h, UE."""
+    out = []
+    for query in LINKEDIN_QUERIES:
+        params = urllib.parse.urlencode({"keywords": query, "location": "European Union",
+                                         "f_WT": "2", "f_TPR": "r86400", "start": "0"})
+        try:
+            page = fetch(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{params}")
+        except Exception as exc:
+            print(f"linkedin ({query}): {exc}", flush=True)
+            continue
+        for card in re.finditer(r'<div class="base-card[^"]*"(.*?)(?=<div class="base-card|\Z)', page, re.DOTALL):
+            b = card.group(1)
+            link_m = re.search(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"]+)"', b)
+            title_m = re.search(r'<span class="sr-only">\s*(.*?)\s*</span>', b, re.DOTALL)
+            comp_m = re.search(r'base-search-card__subtitle[^>]*>\s*(?:<a[^>]*>)?\s*(.*?)\s*<', b, re.DOTALL)
+            loc_m = re.search(r'job-search-card__location[^>]*>\s*(.*?)\s*<', b, re.DOTALL)
+            if not link_m or not title_m:
+                continue
+            url = link_m.group(1).split("?")[0]
+            jid = (re.search(r"/jobs/view/[^/]*?(\d{8,})", url) or [None, url])[1]
+            # sin descripción: se puntúa con el título y la query, que ya es de nicho
+            out.append(job("LinkedIn", jid, html.unescape(title_m.group(1)),
+                           html.unescape(comp_m.group(1)) if comp_m else "?",
+                           html.unescape(loc_m.group(1)) if loc_m else "", url, "", "", query))
+        time.sleep(3)
+    return out
+
+
+SOURCES = [src_remoteok, src_remotive, src_wwr, src_jobicy, src_himalayas,
+           src_workingnomads, src_arbeitnow, src_linkedin]
+
+
+# ----------------------------------------------------------------- utilidades
+def telegram_send(text):
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
+    data = urllib.parse.urlencode({"chat_id": TELEGRAM_CHAT_ID, "text": text,
+                                   "disable_web_page_preview": "true"}).encode()
+    urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
+
+
+def load_state():
+    try:
+        with open(STATE_FILE) as fh:
+            state = json.load(fh)
+        if "seen" not in state:
+            raise ValueError("estado ajeno o corrupto")
+        return state
+    except (FileNotFoundError, json.JSONDecodeError, ValueError):
+        return {"seen": [], "first_run": True}
+
+
+def save_state(state):
+    os.makedirs(os.path.dirname(STATE_FILE) or ".", exist_ok=True)
+    state["seen"] = state["seen"][-8000:]
+    with open(STATE_FILE, "w") as fh:
+        json.dump(state, fh)
+
+
+def encolar(j):
+    """Guarda la oferta con email de contacto para que autoapply_email.py escriba."""
+    os.makedirs(os.path.dirname(QUEUE_FILE) or ".", exist_ok=True)
+    with open(QUEUE_FILE, "a") as fh:
+        fh.write(json.dumps(j, ensure_ascii=False) + "\n")
+
+
+def format_job(j):
+    icon = {"LinkedIn": "🔗", "RemoteOK": "🌍", "Remotive": "🛰", "WWR": "📡", "Jobicy": "🧭",
+            "Himalayas": "🏔", "WorkingNomads": "🧳", "Arbeitnow": "🇩🇪"}.get(j["source"], "💼")
+    lines = [f"{icon} {j['source']} · encaje {j['score']}", f"{j['title']} — {j['company']}"]
+    extra = " · ".join(x for x in (j["location"], j["salary"]) if x)
+    if extra:
+        lines.append(extra)
+    if j.get("email"):
+        lines.append(f"📧 candidatura en cola → {j['email']}")
+    lines.append(j["url"])
+    return "\n".join(lines)
+
+
+def check_once(state):
+    jobs = []
+    for src in SOURCES:
+        try:
+            got = src()
+            jobs.extend(got)
+            print(f"{src.__name__}: {len(got)} leídas", flush=True)
+        except Exception as exc:
+            print(f"{src.__name__}: {exc}", flush=True)
+
+    seen = set(state["seen"])
+    nuevas = [j for j in jobs if j["id"] not in seen]
+    encajan = sorted([j for j in nuevas if j["score"] >= MIN_SCORE], key=lambda j: -j["score"])
+    first_run = state.pop("first_run", False)
+    to_send = encajan[: (5 if first_run else MAX_SENDS_PER_CYCLE)]
+    for j in to_send:
+        try:
+            if j.get("email"):
+                encolar(j)
+            telegram_send(format_job(j))
+            time.sleep(1)
+        except Exception as exc:
+            print(f"telegram: {exc}", flush=True)
+    state["seen"].extend(j["id"] for j in nuevas)
+    save_state(state)
+    print(f"ciclo: {len(jobs)} leídas, {len(nuevas)} nuevas, {len(encajan)} por objetivos, "
+          f"{len(to_send)} enviadas", flush=True)
+
+
+def main():
+    state = load_state()
+    if state.get("first_run"):
+        telegram_send("🤖 Bot de portales reorientado: solo te aviso de trabajo 100% remoto y por "
+                      "objetivos (freelance, por proyecto, media jornada, async). Vigilo RemoteOK, "
+                      "Remotive, We Work Remotely, Jobicy, Himalayas, Working Nomads, Arbeitnow y LinkedIn.")
+    while True:
+        try:
+            check_once(state)
+        except Exception as exc:
+            print("error:", exc, flush=True)
+        time.sleep(POLL_SECONDS)
+
+
+if __name__ == "__main__":
+    main()

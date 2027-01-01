@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codeintime — Tus facturas se contabilizan solas</title>
+<meta name="description" content="Instalamos un agente de IA que lee tus facturas y las deja listas para tu gestoría. En 2 semanas. 1.500 € precio cerrado.">
+<style>
+  :root{
+    --azul:#0f1e46; --azul2:#1b3a8f; --acento:#2f6bff; --acento-osc:#1e4fd6;
+    --fondo:#f6f8fc; --blanco:#fff; --texto:#1c2333; --gris:#5b6478;
+    --verde:#0f9d58; --borde:#e3e8f2; --radio:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.55}
+  img,svg{max-width:100%;display:block}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  .btn{display:inline-block;background:var(--acento);color:#fff;font-weight:700;font-size:1.05rem;
+       padding:16px 32px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;
+       box-shadow:0 6px 18px rgba(47,107,255,.35);transition:transform .15s,background .15s}
+  .btn:hover{background:var(--acento-osc);transform:translateY(-2px)}
+  .btn-sec{background:#fff;color:var(--azul);box-shadow:none;border:2px solid var(--borde)}
+  .btn-sec:hover{background:#f0f4ff;color:var(--azul)}
+  section{padding:64px 0}
+  h2{font-size:clamp(1.5rem,3.5vw,2.1rem);color:var(--azul);margin-bottom:14px}
+  .sub{color:var(--gris);max-width:640px}
+
+  /* HERO */
+  .hero{background:linear-gradient(160deg,var(--azul) 0%,var(--azul2) 100%);color:#fff;padding:72px 0 84px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin-bottom:18px}
+  .hero p{font-size:1.15rem;color:#cfd9f5;margin-bottom:28px;max-width:480px}
+  .hero .marca{font-weight:800;letter-spacing:.5px;font-size:1.1rem;margin-bottom:40px;display:flex;align-items:center;gap:10px}
+  .hero .marca span{color:#8fb0ff}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;
+        padding:6px 14px;font-size:.85rem;color:#e6ecff}
+
+  /* Tarjetas producto */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .card{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:26px;position:relative;
+        display:flex;flex-direction:column;gap:12px;box-shadow:0 4px 14px rgba(15,30,70,.05)}
+  .card.destacada{border:2px solid var(--acento);box-shadow:0 10px 30px rgba(47,107,255,.15)}
+  .card .tag{position:absolute;top:-13px;left:22px;background:var(--acento);color:#fff;font-size:.75rem;
+             font-weight:700;padding:4px 12px;border-radius:999px}
+  .card .tag.suave{background:#8892ab}
+  .card h3{color:var(--azul);font-size:1.15rem;margin-top:6px}
+  .card p{color:var(--gris);font-size:.95rem;flex:1}
+  .card .ilu{height:120px;display:flex;align-items:center;justify-content:center;background:var(--fondo);
+             border-radius:10px;padding:12px}
+
+  /* Cómo funciona */
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+  .paso{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:24px;text-align:center}
+  .paso .num{width:38px;height:38px;border-radius:50%;background:var(--acento);color:#fff;font-weight:800;
+             display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+  .paso b{color:var(--azul)}
+
+  /* Caso */
+  .caso{background:#fff;border-left:5px solid var(--acento);border-radius:var(--radio);padding:34px;
+        box-shadow:0 4px 14px rgba(15,30,70,.06)}
+  .caso blockquote{font-size:1.2rem;color:var(--azul);font-weight:600;margin-bottom:14px}
+  .caso .firma{color:var(--gris);font-size:.95rem;margin-bottom:20px}
+  .caso ul{list-style:none;display:grid;gap:8px}
+  .caso li{padding-left:26px;position:relative;color:var(--texto)}
+  .caso li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:800}
+
+  /* Precio */
+  .precio-box{background:var(--azul);color:#fff;border-radius:var(--radio);padding:40px;display:grid;
+              grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .precio-box .cifra{font-size:3rem;font-weight:800}
+  .precio-box .cifra small{font-size:1.1rem;font-weight:500;color:#9fb4e8}
+  .incluye{list-style:none;display:grid;gap:10px}
+  .incluye li{padding-left:28px;position:relative}
+  .incluye li::before{content:"✓";position:absolute;left:0;color:#7ef0a8;font-weight:800}
+  .incluye li.no::before{content:"✕";color:#ff9d9d}
+  .garantia{margin-top:18px;background:rgba(126,240,168,.12);border:1px solid rgba(126,240,168,.4);
+            border-radius:10px;padding:12px 16px;font-size:.95rem;color:#d9ffe8}
+
+  /* Formulario */
+  .form-sec{background:#fff;border-top:1px solid var(--borde)}
+  form{max-width:520px;margin:30px auto 0;display:grid;gap:14px}
+  label{font-weight:600;color:var(--azul);font-size:.92rem}
+  input,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--borde);border-radius:10px;
+                 font-size:1rem;font-family:inherit;background:var(--fondo)}
+  input:focus,textarea:focus{outline:none;border-color:var(--acento);background:#fff}
+  .nota-form{text-align:center;color:var(--gris);font-size:.88rem;margin-top:10px}
+  .wa{display:flex;justify-content:center;margin-top:18px}
+  .wa a{display:inline-flex;align-items:center;gap:8px;color:var(--verde);font-weight:700;text-decoration:none}
+
+  footer{background:var(--azul);color:#93a3cc;padding:28px 0;font-size:.88rem;text-align:center}
+
+  @media(max-width:840px){
+    .hero .wrap,.precio-box{grid-template-columns:1fr}
+    .grid3,.pasos{grid-template-columns:1fr}
+    .hero{padding:48px 0 56px}
+    section{padding:48px 0}
+    .hero .ilu-hero{order:-1;max-width:340px;margin:0 auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="marca">CODEINTIME<span>·</span><span style="font-weight:500;font-size:.85rem">Automatización con IA</span></div>
+      <h1>Tus facturas se contabilizan solas.</h1>
+      <p>Instalamos un agente de IA que lee tus facturas y tickets, los clasifica
+         y los deja listos para tu gestoría. <strong style="color:#fff">En 2 semanas. 1.500&nbsp;€ precio cerrado.</strong></p>
+      <a class="btn" href="#contacto">Quiero verlo con mis facturas →</a>
+      <div class="chips">
+        <div class="chip">⏱ Implantado en 2 semanas</div>
+        <div class="chip">💶 Precio cerrado, sin sorpresas</div>
+        <div class="chip">📍 Ingenieros en Valencia y Alicante</div>
+      </div>
+    </div>
+
+    <!-- Ilustración hero: factura → agente → tabla ordenada -->
+    <svg class="ilu-hero" viewBox="0 0 420 320" role="img" aria-label="Una factura entra, el agente la lee y sale una tabla ordenada">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#7ea2ff"/>
+        </linearGradient>
+      </defs>
+      <!-- factura arrugada -->
+      <g transform="translate(10,60) rotate(-6)">
+        <rect x="0" y="0" width="110" height="150" rx="8" fill="#fff" opacity=".95"/>
+        <rect x="14" y="16" width="60" height="9" rx="4" fill="#c8d4f2"/>
+        <rect x="14" y="36" width="82" height="6" rx="3" fill="#e3e8f2"/>
+        <rect x="14" y="50" width="82" height="6" rx="3" fill="#e3e8f2"/>
+        <rect x="14" y="64" width="58" height="6" rx="3" fill="#e3e8f2"/>
+        <rect x="14" y="86" width="82" height="6" rx="3" fill="#e3e8f2"/>
+        <rect x="14" y="100" width="70" height="6" rx="3" fill="#e3e8f2"/>
+        <rect x="14" y="124" width="46" height="10" rx="4" fill="#ffb54d"/>
+        <text x="66" y="133" font-size="11" fill="#8892ab" font-family="sans-serif">IVA?</text>
+      </g>
+      <!-- flecha -->
+      <path d="M135 135 h38" stroke="#8fb0ff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M165 127 l12 8 -12 8" fill="none" stroke="#8fb0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- agente -->
+      <g transform="translate(185,95)">
+        <rect x="0" y="0" width="80" height="80" rx="18" fill="url(#g1)"/>
+        <circle cx="26" cy="34" r="7" fill="#fff"/>
+        <circle cx="54" cy="34" r="7" fill="#fff"/>
+        <rect x="24" y="54" width="32" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+        <rect x="34" y="-14" width="12" height="10" rx="4" fill="#7ea2ff"/>
+      </g>
+      <!-- flecha -->
+      <path d="M275 135 h38" stroke="#8fb0ff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M305 127 l12 8 -12 8" fill="none" stroke="#8fb0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- tabla ordenada -->
+      <g transform="translate(325,70)">
+        <rect x="0" y="0" width="90" height="130" rx="10" fill="#fff"/>
+        <rect x="0" y="0" width="90" height="26" rx="10" fill="#0f9d58"/>
+        <rect x="10" y="9" width="46" height="8" rx="4" fill="#fff" opacity=".9"/>
+        <g fill="#e3e8f2">
+          <rect x="10" y="38" width="70" height="7" rx="3.5"/>
+          <rect x="10" y="55" width="70" height="7" rx="3.5"/>
+          <rect x="10" y="72" width="70" height="7" rx="3.5"/>
+          <rect x="10" y="89" width="70" height="7" rx="3.5"/>
+        </g>
+        <g fill="#0f9d58" font-family="sans-serif" font-size="12" font-weight="bold">
+          <text x="10" y="118">✓ Lista para tu gestoría</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<!-- ===== PROBLEMA + CÓMO FUNCIONA ===== -->
+<section>
+  <div class="wrap">
+    <h2>Cada mes, alguien pierde horas picando facturas.</h2>
+    <p class="sub">El sobre de papeles, el Excel, los tickets arrugados, el email a la gestoría.
+       Horas que no producen nada y errores que cuestan dinero. Así lo resolvemos:</p>
+    <div class="pasos">
+      <div class="paso"><div class="num">1</div><b>Nos mandas tus facturas como ya te llegan</b><p style="color:var(--gris)">Email, foto por WhatsApp, PDF o papel escaneado. No cambias nada de tu rutina.</p></div>
+      <div class="paso"><div class="num">2</div><b>El agente las lee y clasifica</b><p style="color:var(--gris)">Proveedor, importes, IVA, categoría. Lo dudoso te lo marca para que lo mires en 1 minuto.</p></div>
+      <div class="paso"><div class="num">3</div><b>Tu gestoría lo recibe todo ordenado</b><p style="color:var(--gris)">En el formato que ella pida: Excel, CSV o su programa. Fin del sobre de fin de mes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CASO REAL ===== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="caso">
+      <blockquote>"Antes, las facturas eran una tarde entera cada semana y siempre faltaba alguna.
+      Ahora llegan, se leen solas y a la gestoría le va todo ordenado."</blockquote>
+      <div class="firma">Empresa de distribución · Comunidad Valenciana</div>
+      <ul>
+        <li>Antes: facturas en papel, email y WhatsApp; horas de picado manual</li>
+        <li>Ahora: se reenvían y el agente las lee, clasifica y exporta a la gestoría</li>
+        <li>Tiempo de implantación: 2 semanas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOS 3 PRODUCTOS ===== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Qué automatizamos</h2>
+    <p class="sub">Empezamos siempre por un proceso concreto que quede funcionando en 2 semanas. Después, tu empresa decide hasta dónde llegar.</p>
+    <div class="grid3">
+
+      <div class="card destacada">
+        <div class="tag">Disponible ya · 2 semanas</div>
+        <div class="ilu">
+          <!-- icono facturas -->
+          <svg viewBox="0 0 120 100" width="150" aria-hidden="true">
+            <rect x="18" y="10" width="56" height="76" rx="8" fill="#fff" stroke="#c8d4f2" stroke-width="2"/>
+            <rect x="28" y="24" width="28" height="7" rx="3" fill="#2f6bff"/>
+            <rect x="28" y="40" width="36" height="5" rx="2.5" fill="#e3e8f2"/>
+            <rect x="28" y="52" width="36" height="5" rx="2.5" fill="#e3e8f2"/>
+            <rect x="28" y="64" width="24" height="5" rx="2.5" fill="#e3e8f2"/>
+            <circle cx="86" cy="66" r="20" fill="#0f9d58"/>
+            <path d="M77 66 l7 7 12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Facturas que se contabilizan solas</h3>
+        <p>Un agente lee tus facturas y tickets, los clasifica y los deja listos para tu gestoría.
+           Es lo que enseñamos en la demo, funcionando con tus documentos reales.</p>
+        <a class="btn" style="text-align:center" href="#contacto">Ver demo con mis facturas</a>
+      </div>
+
+      <div class="card">
+        <div class="tag suave">A medida</div>
+        <div class="ilu">
+          <!-- icono ventas / chat -->
+          <svg viewBox="0 0 120 100" width="150" aria-hidden="true">
+            <rect x="14" y="16" width="66" height="44" rx="12" fill="#2f6bff"/>
+            <path d="M32 60 l0 14 14 -14 z" fill="#2f6bff"/>
+            <rect x="26" y="30" width="42" height="6" rx="3" fill="#fff" opacity=".9"/>
+            <rect x="26" y="42" width="30" height="6" rx="3" fill="#fff" opacity=".6"/>
+            <rect x="52" y="48" width="54" height="34" rx="10" fill="#fff" stroke="#c8d4f2" stroke-width="2"/>
+            <rect x="62" y="58" width="34" height="5" rx="2.5" fill="#e3e8f2"/>
+            <rect x="62" y="68" width="24" height="5" rx="2.5" fill="#e3e8f2"/>
+            <circle cx="100" cy="46" r="10" fill="#0f9d58"/>
+            <text x="96" y="51" font-size="13" fill="#fff" font-family="sans-serif" font-weight="bold">!</text>
+          </svg>
+        </div>
+        <h3>Ningún cliente sin respuesta</h3>
+        <p>Agentes que responden a los clientes que escriben a tu web, WhatsApp o email,
+           hacen el seguimiento y te avisan cuando uno está listo para comprar.</p>
+        <a class="btn btn-sec" style="text-align:center" href="#contacto">Me interesa</a>
+      </div>
+
+      <div class="card">
+        <div class="tag suave">A medida</div>
+        <div class="ilu">
+          <!-- icono control de negocio -->
+          <svg viewBox="0 0 120 100" width="150" aria-hidden="true">
+            <rect x="16" y="14" width="88" height="64" rx="10" fill="#fff" stroke="#c8d4f2" stroke-width="2"/>
+            <rect x="28" y="52" width="12" height="18" rx="3" fill="#8fb0ff"/>
+            <rect x="46" y="40" width="12" height="30" rx="3" fill="#2f6bff"/>
+            <rect x="64" y="30" width="12" height="40" rx="3" fill="#0f9d58"/>
+            <path d="M28 34 l22 -8 20 -4 22 -8" fill="none" stroke="#ffb54d" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="92" cy="14" r="3.5" fill="#ffb54d"/>
+          </svg>
+        </div>
+        <h3>Tu negocio, sin Excels sueltos</h3>
+        <p>Unificamos tus datos de ventas, gastos y stock en un panel que se actualiza solo
+           y te avisa de lo importante cada semana.</p>
+        <a class="btn btn-sec" style="text-align:center" href="#contacto">Me interesa</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRECIO ===== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="precio-box">
+      <div>
+        <h2 style="color:#fff">Prueba de 2 semanas</h2>
+        <div class="cifra">1.500&nbsp;€ <small>precio cerrado</small></div>
+        <p style="color:#b9c7ec;margin-top:10px">750&nbsp;€ al empezar, 750&nbsp;€ al entregar.
+        Después, si quieres que lo mantengamos nosotros, desde <strong style="color:#fff">190&nbsp;€/mes</strong>, sin permanencia.</p>
+        <div class="garantia">🛡 Si no queda funcionando, <strong>no pagas la segunda mitad.</strong> El riesgo lo ponemos nosotros.</div>
+      </div>
+      <ul class="incluye">
+        <li>El agente funcionando con <strong>tus facturas reales</strong></li>
+        <li>Conectado a tu forma de trabajar (email, carpeta o WhatsApp)</li>
+        <li>Salida en el formato que pida tu gestoría</li>
+        <li>Formación de 1 hora a tu equipo</li>
+        <li class="no">No te cambiamos de gestoría ni de programa</li>
+        <li class="no">No prometemos "automatizar toda la empresa": un proceso, bien</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORMULARIO ===== -->
+<section class="form-sec" id="contacto">
+  <div class="wrap" style="text-align:center">
+    <h2>Te lo enseñamos funcionando — 20 minutos, sin compromiso</h2>
+    <p class="sub" style="margin:0 auto">Cuéntanos tu caso y te respondemos en menos de 24&nbsp;horas.</p>
+
+    <!-- TODO Rafa: crear cuenta en formspree.io (gratis) y sustituir TU_ID en action. -->
+    <form action="https://formspree.io/f/TU_ID" method="POST" style="text-align:left">
+      <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" required></div>
+      <div><label for="empresa">Empresa</label><input id="empresa" name="empresa" required></div>
+      <div><label for="volumen">¿Cuántas facturas o tickets manejáis al mes, más o menos?</label>
+           <textarea id="volumen" name="volumen" rows="3" placeholder="P. ej.: unas 80 facturas de proveedor y muchos tickets de gasolina…"></textarea></div>
+      <div><label for="telefono">Teléfono / WhatsApp</label><input id="telefono" name="telefono" type="tel" required></div>
+      <button class="btn" type="submit" style="width:100%">Quiero la demo →</button>
+    </form>
+
+    <div class="wa">
+      <!-- TODO Rafa: poner tu número real con prefijo, sin espacios -->
+      <a href="https://wa.me/34600000000?text=Hola%2C%20quiero%20ver%20la%20demo%20del%20agente%20de%20facturas" target="_blank" rel="noopener">
+        💬 O escríbenos directamente por WhatsApp
+      </a>
+    </div>
+    <p class="nota-form">Sin listas de correo, sin llamadas pesadas. Una demo y tú decides.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Codeintime · Ingenieros en Valencia y Alicante · <a href="https://www.codeintime.com" style="color:#c3d0f0">codeintime.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

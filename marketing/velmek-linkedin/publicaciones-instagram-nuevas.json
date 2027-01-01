@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "hmi",
+  "imgs": [
+   "final/hmi.jpg"
+  ],
+  "ia": true,
+  "texto": "Pantallas que el operario entiende\n\nHMI y SCADA a medida: la información justa, en el momento justo, para quien maneja la máquina y para quien decide.\n\n🖥️ Sinópticos claros del proceso, pensados para el operario.\n\n🔔 Alarmas útiles: las que importan, con su causa.\n\n📈 Históricos, trazabilidad e informes de cada turno y cada lote.\n\n🔗 Integración con tu ERP y con máquinas de cualquier marca y antigüedad.\n\n¿Tus operarios trabajan con pantallas que nadie termina de entender?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#HMI #SCADA #SoftwareIndustrial #Velmek"
+ },
+ {
+  "slug": "electronica",
+  "imgs": [
+   "final/electronica.jpg"
+  ],
+  "ia": true,
+  "texto": "Electrónica, sensórica e instrumentación a medida\n\nCuando el sensor o la placa que necesitas no se vende, se diseña. Mecánica, electrónica, control y software en un mismo equipo.\n\n🔬 Sensórica e instrumentación para medir lo que tu proceso necesita.\n\n🧩 Electrónica a medida, integrada con la mecánica y el control del equipo.\n\n🧪 Prototipo probado en taller antes de fabricar.\n\n📦 Del prototipo al equipo funcionando en tu planta.\n\n¿Necesitas medir algo y no encuentras con qué?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#ElectrónicaAMedida #Sensórica #Instrumentación #Velmek"
+ },
+ {
+  "slug": "iiot",
+  "imgs": [
+   "final/iiot.jpg"
+  ],
+  "ia": true,
+  "texto": "Tus máquinas, conectadas: los datos llegan a quien decide\n\nIIoT y conectividad para máquinas de cualquier marca y antigüedad, con estándares abiertos y con tus datos siempre tuyos.\n\n🔌 Conexión de máquinas nuevas y antiguas.\n\n📡 Telemetría de equipos remotos.\n\n📊 Cuadros de mando con OEE, consumos, mermas y paradas.\n\n🔗 Integración con tu ERP.\n\n¿Sabes hoy cuánto ha producido cada máquina, o lo sabrás mañana?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#IIoT #Industria40 #Conectividad #Velmek"
+ },
+ {
+  "slug": "plc",
+  "imgs": [
+   "final/plc.jpg"
+  ],
+  "ia": true,
+  "texto": "Programación de PLC y cuadros de control, probados antes de llegar a tu planta\n\nAutomatizamos procesos complejos y críticos, donde un error sale caro. Preparamos y probamos en taller para que la parada sea mínima.\n\n⚙️ Programación de PLC y accionamientos.\n\n🧰 Cuadro de control preparado y probado en taller.\n\n📚 Documentación completa y estándares abiertos.\n\n🤝 Trato directo con quien diseña la solución.\n\n¿Nadie sabe ya modificar el programa de tu máquina?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#PLC #AutomatizaciónIndustrial #ControlDeProcesos #Velmek"
+ },
+ {
+  "slug": "banco",
+  "imgs": [
+   "final/banco.jpg"
+  ],
+  "ia": true,
+  "texto": "«Necesito medir algo que nadie mide, y no tengo con qué»\n\nDesarrollas un producto o investigas un proceso y necesitas saber cómo se comporta de verdad. La respuesta es un banco de ensayo a medida.\n\n🧪 Sensorización, actuadores, control automático y cálculo en tiempo real.\n\n🔁 Ensayos repetibles y comparables.\n\n📊 Decisiones de diseño basadas en datos.\n\n🏛️ Para empresas y centros de investigación.\n\n¿Necesitas ensayar o validar algo para lo que no hay equipo en el mercado?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#BancoDeEnsayo #Investigación #DesarrolloDeProducto #Velmek"
+ },
+ {
+  "slug": "prototipo",
+  "imgs": [
+   "final/prototipo.jpg"
+  ],
+  "ia": true,
+  "texto": "«Tengo una idea, pero no tengo quien la convierta en un producto»\n\nEntre una idea y un equipo que funcione, se pueda fabricar y se pueda vender hay un camino. Lo recorremos contigo.\n\n1️⃣ Entender la idea y lo que tiene que conseguir.\n\n2️⃣ Modelar y calcular lo que pasa de verdad.\n\n3️⃣ Diseñar y prototipar, para probar antes de fabricar.\n\n4️⃣ Fabricar y probar, en taller y en planta.\n\n💡 Nosotros ponemos la ingeniería; la idea sigue siendo tuya.\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#DesarrolloDeProducto #Prototipos #Innovación #Velmek"
+ },
+ {
+  "slug": "portatil",
+  "imgs": [
+   "final/portatil.jpg"
+  ],
+  "ia": true,
+  "texto": "Del resultado a los tres días a varios resultados al día\n\nUn equipo de análisis portátil y semiautomático: se toma la muestra y se analiza en el sitio, en tu laboratorio o con un técnico que recorre varias plantas.\n\n⏱️ Entre uno y tres resultados al día.\n\n🎯 El tratamiento se corrige el mismo día.\n\n🚐 Varias plantas atendidas en una jornada con un solo equipo.\n\n🍊 Pensado para postcosecha y tratamiento de fruta.\n\n¿Sigues enviando muestras al laboratorio y esperando?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Postcosecha #Análisis #ControlDeCalidad #Velmek"
+ },
+ {
+  "slug": "metodo",
+  "imgs": [
+   "final/metodo.png"
+  ],
+  "ia": false,
+  "texto": "Cómo trabajamos: cada paso, un resultado y una decisión\n\nAvanzas por fases y decides en cada una, con la viabilidad de la solución comprobada antes del proyecto completo.\n\n1️⃣ Cuéntanos tu problema.\n\n2️⃣ Diagnóstico: qué pasa y qué solución tiene sentido.\n\n3️⃣ Viabilidad y prototipo: validamos la solución.\n\n4️⃣ Desarrollo y puesta en marcha, llave en mano, probado en taller y en tu planta.\n\n5️⃣ Soporte: seguimos a tu lado.\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Ingeniería #ProyectosLlaveEnMano #Industria #Velmek"
+ },
+ {
+  "slug": "presentacion",
+  "imgs": [
+   "final/presentacion.png"
+  ],
+  "ia": false,
+  "texto": "Creamos tu tecnología\n\nVelmek es una empresa de desarrollo tecnológico: ingeniería mecánica, electrónica, control y software industrial en un mismo equipo. Del problema a la solución funcionando en tu planta.\n\n⚙️ Equipos y sistemas a medida.\n\n🎛️ Automatización y control de procesos.\n\n🖥️ Software industrial, datos e IA.\n\n🔎 Diagnóstico y soporte.\n\n💡 Y si la idea es tuya, ponemos la ingeniería para convertirla en un producto.\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#DesarrolloTecnológico #IngenieríaIndustrial #Automatización #Velmek"
+ }
+]

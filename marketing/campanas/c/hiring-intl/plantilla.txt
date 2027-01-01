@@ -1,0 +1,25 @@
+Asunto: While you hire
+Asunto: Saw you're hiring engineers
+Asunto: A question about your engineering backlog
+
+Hi,
+
+I saw on Hacker News that you're hiring engineers. I'm Rafael from Codeintime,
+a software development team based in Spain.
+
+I'm not trying to replace your hire. Just a straight question: is there work
+piling up while you look for the right person? Features, integrations,
+internal tools, the part of the backlog nobody gets to.
+
+If so, send me a couple of lines and I'll review it for free. I'll reply in
+writing with how we would tackle it, how long it would take and what it would
+cost. Some teams use us to keep shipping while they hire; others for the
+pieces that don't justify a full-time role.
+
+Best,
+
+Rafael Orti
+Codeintime LLC · codeintime.com
+407 Lincoln Rd Ste 708, Miami Beach, FL 33139, USA
+
+If you would rather not hear from me again, just reply "no" and I will not write again.

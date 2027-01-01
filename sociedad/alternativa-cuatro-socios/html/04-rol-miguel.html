@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Miguel</title>
+<style>
+@page { size: A4; margin: 22mm 20mm 20mm 20mm;
+  @bottom-left { content: "Plan de sociedad · Rafa, Paula, Christian y Miguel"; font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; } }
+@page :first { @bottom-left { content: none; } }
+* { box-sizing: border-box; }
+body { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: #1d2733; margin: 0; }
+.cover { background: #12355b; color: #fff; padding: 11mm 12mm 10mm; margin: 0 0 6mm; border-radius: 6px; }
+.cover .kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 8.5pt; color: #9cc1ea; }
+.cover h1 { font-size: 25pt; line-height: 1.15; margin: 6px 0 8px; }
+.cover p { margin: 0; color: #d6e4f3; font-size: 11pt; max-width: 150mm; }
+.cover .meta { margin-top: 14px; font-size: 8.5pt; color: #9cc1ea; }
+h2 { font-size: 14pt; color: #12355b; margin: 20px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #d5e2f1; break-after: avoid; }
+h3 { font-size: 11pt; color: #1f5a96; margin: 14px 0 4px; break-after: avoid; }
+p { margin: 0 0 8px; }
+ul, ol { margin: 0 0 8px; padding-left: 18px; }
+li { margin-bottom: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9.6pt; break-inside: avoid; }
+th { background: #eaf1f9; color: #12355b; text-align: left; padding: 6px 8px; border-bottom: 1px solid #c4d5ea; }
+td { padding: 6px 8px; border-bottom: 1px solid #e3e9f0; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tr.total td { font-weight: bold; background: #f4f8fc; }
+.box { background: #f4f8fc; border-left: 4px solid #1f5a96; padding: 9px 12px; margin: 8px 0 12px; break-inside: avoid; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 12px; }
+.card { border: 1px solid #d5e2f1; border-radius: 6px; padding: 10px 11px; break-inside: avoid; }
+.card .who { font-weight: bold; color: #12355b; font-size: 11pt; }
+.card .role { color: #1f5a96; font-size: 9pt; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 5px; }
+.card ul { padding-left: 15px; font-size: 9.3pt; margin-bottom: 0; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 7px 34px; break-inside: avoid; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 23px; height: 23px; border-radius: 50%;
+  background: #12355b; color: #fff; font-weight: bold; font-size: 9pt; text-align: center; line-height: 23px; }
+.who-tag { display: inline-block; font-size: 8pt; font-weight: bold; color: #1f5a96; background: #eaf1f9; border-radius: 3px; padding: 0 5px; margin-left: 4px; }
+.small { font-size: 8.8pt; color: #56637a; }
+.sign { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 14px; margin-top: 26px; break-inside: avoid; }
+.sign div { border-top: 1px solid #1d2733; padding-top: 4px; font-size: 9pt; }
+</style></head><body>
+<div class="cover"><div class="kicker">Rol de socio · Comercial</div><h1>Miguel</h1><p>Qué te toca, qué decides y cómo sabemos que va bien.</p>
+<div class="meta">Octubre de 2026 · Documento interno entre socios</div></div>
+
+<div class="box"><p><strong>Tu misión:</strong> que entren clientes buenos de forma constante y que cada uno se facture y se cobre bien.</p></div>
+<h2>Tus responsabilidades</h2>
+<h3>Comerciales</h3><ul><li>Buscar, fichar y formar comerciales a comisión.</li><li>Dirigirlos y apartar a quien no trae oportunidades.</li></ul><h3>Clientes</h3><ul><li>Primera llamada con cada cliente, para comprobar que encaja.</li><li>Llevar la reunión de alcance con Christian.</li><li>Enviar la propuesta y negociar hasta la firma.</li><li>Ser el contacto del cliente para todo lo que no es técnico.</li></ul><h3>Facturas y contratos</h3><ul><li>Preparar el contrato de cada cliente y de cada comercial a partir de la plantilla.</li><li>Emitir con el sistema la factura a cliente de cada hito: anticipo y entrega.</li><li>Recibir las facturas de comisión de los comerciales y comprobarlas con lo cobrado.</li><li>Llamar al cliente si una factura pasa de 30 días sin pagar.</li></ul>
+<h2>Qué decides tú</h2>
+<h3>Solo, sin consultar</h3><ul><li>Qué comerciales entran y cuáles salen.</li><li>A qué clientes merece la pena dedicar una reunión de alcance.</li><li>Cómo se negocia cada propuesta, dentro del precio revisado.</li></ul>
+<h3>Con los demás socios</h3><ul><li>Descuentos fuera de la lista de precios (con Rafa).</li><li>Plazos y alcance (con Christian).</li><li>Comisiones distintas del 30 % (mayoría).</li></ul>
+<h2>Qué entregas y cada cuánto</h2><ul><li>Cartera de oportunidades en la reunión mensual.</li><li>Facturas a clientes emitidas en cada hito.</li><li>Facturas de comerciales comprobadas antes del día 5.</li></ul>
+<h2>Cómo se mide que tu área va bien</h2>
+<table><tr><th>Indicador</th><th>Objetivo</th></tr><tr><td>Comerciales activos</td><td>Al menos 3 trayendo oportunidades cada mes</td></tr><tr><td>Propuestas enviadas</td><td>Al menos 2 al mes</td></tr><tr><td>Cierre</td><td>Al menos 1 de cada 3 propuestas firmadas</td></tr><tr><td>Cobros vencidos</td><td>Ninguno con más de 30 días sin llamada</td></tr></table>
+<h2>Si no puedes estar</h2>
+<p>Te cubre el comercial con más cartera activa. Para que pueda hacerlo, la cartera, los contactos de cada cliente y el estado de las facturas están en un registro compartido.</p>
+<p>Las reglas de ausencia del plan general aplican igual a todos: hasta 2 meses se cobra completo; del 3.º al 6.º, la mitad del reparto va a quien te cubre; a partir del 6.º, tu sustituto ocupa tu rol y adquiere tu porcentaje.</p>
+<p>Tu tarea como socio es dejar a tu sustituto preparado: que conozca tu rol, tenga acceso a todo y pueda entrar sin que nada se pare.</p>
+<h2>Qué recibes</h2>
+<ul><li>25 % de la empresa, consolidado en 4 años con mínimo de 1 año.</li><li>Protección legal: sin cargos, sin avales y sin responder ante terceros; la SL te mantiene indemne por contrato.</li><li>Una cuarta parte del beneficio mensual, hasta 1.000 € al mes mientras no decidamos subir el tope.</li><li>Voto en las decisiones por mayoría y por unanimidad del plan general.</li></ul>
+<p class="small">Este documento complementa el plan general. El circuito de proyecto, el reparto y el pacto de socios están allí.</p>
+</body></html>

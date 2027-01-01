@@ -1,0 +1,24 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: forja-mongo-prod
+    restart: unless-stopped
+    volumes:
+      - forja-mongo-data:/data/db
+
+  app:
+    build: .
+    container_name: forja-app
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - PORT=4100
+      - MONGO_URI=mongodb://mongo:27017/forja
+      - CLIENT_DIST=/app/client/dist
+    ports:
+      - "80:4100"
+    depends_on:
+      - mongo
+
+volumes:
+  forja-mongo-data:

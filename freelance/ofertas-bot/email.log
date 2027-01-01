@@ -1,0 +1,477 @@
+no hay cola de candidaturas todavía
+no hay cola de candidaturas todavía
+no hay cola de candidaturas todavía
+enviado → work@clozemaster.com  SEEKING FREELANCER | US | remote only Senior Full Stack Engineer, web and mobile Clozemaster is looking for a
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 259, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 217, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 259, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 217, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+enviado → hackernews.sculptor491@passinbox.com  Technical founder looking for a commercial co-founder | Europe / US Remote Senior software engineer with a bac
+enviado → contact@ambito.io  Ambito (ambito.io) — Founding AI Engineer / Equity Partner — Remote Ambito is a CRM-connected QBR generator fo
+nada pendiente de enviar
+enviado → hiring@techjobfinder.com  GROWTH HACKER - GLOBAL - $50/HR Tech Job Finder is building an end-to-end platform for software engineers to g
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+enviado → Careers@Estuary.dev  SEEKING FREELANCER | Python Developer | Remote (Within 3 hours of EST) Estuary is a dynamic company focused on
+enviado → jobs@seshet.tech  SEEKING FREELANCER | SF Bay Area, CA | Remote Seshet Technologies is building an AI platform for accelerating
+enviado → jobs@seshet.tech  SEEKING FREELANCER | SF Bay Area, CA | Remote Seshet Technologies is building an AI platform for accelerating
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+enviado → omar+hn@center.app  SEEKING FREELANCER | https://center.app | Center Pixel, Inc | Backend Engineer | Remote | We build web3 develo
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+enviado → jobs@vocalist.ai  SEEKING FREELANCER | Remote, contract work (We are in the US) Vocalist.ai is a vocal transformation platform f
+enviado → hiring@bloomkick.com  SEEKING FREELANCER Remote | Full-time contract Seeking FS Javascript Engineer Bloomkick, a technology partner
+enviado → info@avante.io  SEEKING FREELANCER | Toronto / North America Preferred | Remote | EST Required Seeking strong full-stack devel
+enviado → info@memelang.net  SEEKING FREELANCER | Remote | DB plugin, LLM/RAG, Graph Database Work We're developing a new query language fo
+enviado → adi@betterbrain.com  SEEKING FREELANCER BetterBrain | Software Engineer | Must have significant overlap with US-timezones About Bet
+enviado → alan@wakatime.com  SEEKING FREELANCERS | REMOTE We built an automatic time tracker for devs. We're looking for freelancers to tes
+enviado → hn@getregistered.com  SEEKING FREELANCER | React Web | Remote (US East or EU compatible timezone) getregistered is a better way to d
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+nada pendiente de enviar
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+enviado → techjobs@fluencetraining.com  Full-Stack Developer
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+enviado → jobs@sadservers.com  SadServers | Software Engineer | REMOTE (Canada) | Part-time or Contract | $55 - $75/hr | https://sadservers.c
+nada pendiente de enviar
+nada pendiente de enviar
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → noordragon2004@gmail.com  SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer
+enviado → external_recruitment@virtual7.de  Senior Cloud Software Engineer (m/w/d)
+enviado → salehmubashar@gmail.com  Hey! I'm based in Pakistan and have over 4 years of freelance full-stack experience (alongside technical writi
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → soeren@a-level.de  Team Lead SEA / Google Ads (m/w/d)
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → aadit.noronha@docs-docs.com  DocsDocs Technologies | Software Engineer (AI / Automation) | REMOTE (US or India) | Full-time | US: $20/hr +
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → jobs@6sense.com  Staff Software Engineer - Data Platform & Entity Resolution
+enviado → recruiting@certifyos.com  Technical Support Engineer Contract
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → d.schaab@praxisserviceplus.de  Customer Onboarding Specialist (m/w/d) für AMANDOmed
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+enviado → recruiting@crowdstrike.com  Subcontractor Manager - Incident Response Services (Remote)
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+fallo con überexperts@dygitized.ioschreiben: One or more source or delivery addresses require internationalized email support, but the server does not advertise the required SMTPUTF8 capability
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+Traceback (most recent call last):
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 286, in <module>
+    main()
+  File "/home/rafa/empresa/freelance/ofertas-bot/autoapply_email.py", line 244, in main
+    with smtplib.SMTP_SSL(host, port, context=ctx) as smtp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1022, in __init__
+    SMTP.__init__(self, host, port, local_hostname, timeout,
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 1028, in _get_socket
+    new_socket = super()._get_socket(host, port, timeout)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 828, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution

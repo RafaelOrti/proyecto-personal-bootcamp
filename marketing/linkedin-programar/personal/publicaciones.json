@@ -1,0 +1,81 @@
+[
+ {
+  "slug": "precio-y-plazo-cerrados",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/control-negocio-1.png"
+  ],
+  "texto": "Durante años vi el mismo final de proyecto: «ya casi está». Y un mes después, «ya casi está» otra vez.\n\nComo desarrollador aprendí que un presupuesto por horas le pasa todo el riesgo a quien menos puede valorarlo: el cliente. Él no sabe cuánto cuesta una pantalla; yo sí debería saberlo.\n\nPor eso en Tecnicode trabajamos con precio y plazo cerrados antes de empezar. Y para poder cerrarlos de verdad hay una condición que nos ponemos nosotros: un proceso cada vez. Pedidos, o facturas, o fichajes. Acotado, entendido y escrito en un papel que cualquiera puede leer.\n\nCerrar el precio obliga a pensar antes de programar. Es incómodo la primera semana y un alivio todas las demás, para las dos partes.\n\nSi tienes un proceso que quieres resolver, te decimos por escrito qué cubre y cuánto tarda 👉 tecnicode.com\n\n#SoftwareAMedida #Pymes #DesarrolloDeSoftware #Tecnicode"
+ },
+ {
+  "slug": "software-e-ingenieria",
+  "imgs": [
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/presentacion.png"
+  ],
+  "texto": "Me he pasado media vida escribiendo software, y hubo una frontera que siempre me dio rabia: el momento en que el problema dejaba de estar en la pantalla y pasaba a estar en la máquina.\n\n«Eso ya es cosa del PLC.» «Eso es del sensor.» «Eso, del mecánico.» Cuatro interlocutores, cuatro presupuestos y un problema que sigue ahí, porque casi nunca es solo de uno.\n\nVelmek nace de querer borrar esa frontera: mecánica, electrónica, sensórica, automatización y software en un mismo equipo, alrededor de la misma mesa. Quien diseña el sensor habla con quien programa el control y con quien hace la pantalla que verá el operario.\n\nComo informático, lo que más me gusta es la humildad que te da una planta: ahí el código tiene que mover algo de verdad, a su hora y todos los días.\n\nSi tienes un problema de proceso que no encaja en ningún catálogo, cuéntanoslo en velmek.com ⚙️\n\n#IngenieríaIndustrial #Automatización #SoftwareIndustrial #Velmek"
+ },
+ {
+  "slug": "ensenar-funcionando",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/pedidia-1.png"
+  ],
+  "texto": "Una presentación lo aguanta todo. Una demo, no.\n\nEs de las cosas que más claras tengo después de años construyendo software para empresas: lo que el cliente necesita ver no son diapositivas con flechas, es su problema resuelto en una pantalla, con datos parecidos a los suyos, y poder tocarlo.\n\nPor eso en Tecnicode enseñamos funcionando antes de prometer. Un pedido que entra por WhatsApp y aparece ya tecleado. Una factura que se lee sola. Cosas pequeñas, pero reales.\n\nEnseñar así tiene un efecto curioso: la conversación cambia. Se deja de hablar de «transformación digital» y se empieza a hablar de «esto sí», «esto no» y «¿y si además hiciera esto otro?». Que es justo la conversación que hace falta para acertar.\n\nY si la demo no convence, mejor saberlo en la primera reunión.\n\ntecnicode.com\n\n#SoftwareAMedida #Demo #InteligenciaArtificial #Pymes #Tecnicode"
+ },
+ {
+  "slug": "el-programa-heredado",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/rescate-1.png"
+  ],
+  "texto": "«El programa lo hizo un chico hace años. Ya no trabaja aquí.»\n\nHe oído esa frase muchas veces, y casi siempre va seguida de un silencio. Porque ese programa lleva los pedidos, el almacén o la facturación, funciona, y nadie se atreve a tocarlo.\n\nComo desarrollador, me he sentado delante de código así más de una vez. Y lo primero que aprendí es que el problema rara vez es el código. Es no saber: dónde está alojado, quién tiene las contraseñas, si existe una copia que de verdad se pueda restaurar.\n\nLa buena noticia es que casi siempre tiene arreglo, y que el primer paso no es rehacerlo todo. Es hacer inventario, ponerlo por escrito y devolver las llaves a su dueño: el repositorio, las copias y los accesos, a nombre de la empresa.\n\nCon eso en la mano, decidir entre mantener o sustituir deja de dar miedo.\n\nEn Tecnicode lo hacemos así 👉 tecnicode.com\n\n#SoftwareAMedida #MantenimientoDeSoftware #Pymes #Tecnicode"
+ },
+ {
+  "slug": "la-maquina-sin-documentar",
+  "imgs": [
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/plc.jpg"
+  ],
+  "texto": "En software tenemos una pesadilla clásica: heredar un programa sin documentación. En una fábrica existe exactamente la misma, solo que pesa varias toneladas.\n\nUna máquina que trabaja bien, un PLC dentro del cuadro y un programa que nadie de la casa ha visto nunca. El día que hay que cambiar algo, toca llamar a quien lo hizo y esperar.\n\nCuando empecé a trabajar con ingenieros de automatización me sorprendió cuánto nos parecemos. Las buenas prácticas son las mismas: código legible, nombres que se entienden, esquemas que coinciden con la realidad y una copia entregada al dueño.\n\nEn Velmek lo tenemos como norma: lo que programamos se entrega documentado y es del cliente. Estándares abiertos, para que mañana pueda tocarlo quien él decida.\n\nMe parece la forma más honesta de trabajar: que te vuelvan a llamar porque quieren.\n\nvelmek.com\n\n#PLC #AutomatizaciónIndustrial #Ingeniería #Velmek"
+ },
+ {
+  "slug": "ia-en-un-proceso-concreto",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/contalia-1.png"
+  ],
+  "texto": "«Queremos meter inteligencia artificial en la empresa.» Cuando alguien me lo dice, mi respuesta es siempre la misma pregunta: ¿en qué proceso, exactamente?\n\nLlevo tiempo construyendo con IA y lo que mejor funciona es lo menos espectacular de contar: elegir una tarea concreta, repetitiva y bien delimitada, y resolverla del todo. Leer las facturas tal y como llegan y dejarlas listas para la gestoría. Pasar un pedido de un mensaje al programa de siempre. Ordenar los avisos que entran por tres canales.\n\nNada de eso sale en titulares, pero alguien recupera sus mañanas.\n\nLa IA aplicada tiene, para mí, tres reglas: datos reales desde el primer día, una persona que revisa lo que importa y un resultado que se puede medir en horas.\n\nEn Tecnicode empezamos siempre por ahí: un proceso, funcionando con tus datos. Lo demás viene después, y viene solo.\n\ntecnicode.com\n\n#InteligenciaArtificial #Automatización #Pymes #Tecnicode"
+ },
+ {
+  "slug": "del-sensor-a-la-pantalla",
+  "imgs": [
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/iiot.jpg"
+  ],
+  "texto": "Un dato de fábrica empieza siendo algo muy físico: una temperatura, una vibración, un pulso cada vez que sale una pieza.\n\nLos que venimos del software tendemos a pensar que los datos «están ahí» y solo hay que pintarlos. En una planta descubres que no: primero hay que elegir el sensor, instalarlo donde mide de verdad, llevar la señal al control y sacarla de una máquina que quizá tiene treinta años. La gráfica bonita es el último diez por ciento del camino.\n\nEsa es una de las razones por las que me ilusiona Velmek: el camino completo lo recorre el mismo equipo. Quien pone el sensor sabe para qué pantalla es, y quien hace la pantalla sabe qué hay detrás de cada número.\n\nCuando eso ocurre, el dato llega limpio y la conversación en la planta cambia: de «yo creo que» a «mira».\n\nSi quieres ver qué podrían contarte tus máquinas, estamos en velmek.com 📈\n\n#IIoT #Industria40 #DatosIndustriales #Velmek"
+ },
+ {
+  "slug": "lo-que-ya-usas-se-queda",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/enlace-fiscal-1.png"
+  ],
+  "texto": "Una confesión de programador: empezar de cero es lo que más nos gusta. Y casi nunca es lo que la empresa necesita.\n\nHe visto proyectos enormes para sustituir un programa que hacía bien el noventa por ciento de su trabajo. Meses de migración, gente aprendiendo otra herramienta, para acabar más o menos donde estaban.\n\nCon los años he cambiado de instinto. Ahora la primera pregunta es: ¿qué funciona ya y qué falta? Muchas veces lo que falta es un puente: que el programa de facturación hable con el banco, que la tienda online avise al almacén, que el Excel deje de copiarse a mano.\n\nEn Tecnicode lo resumimos en una frase: lo que ya usas, se queda. Conectamos, completamos y solo construimos nuevo lo que de verdad no existe.\n\nEs menos épico que «lo rehacemos todo». También es más rápido y deja a la gente trabajando con lo que ya conoce.\n\ntecnicode.com\n\n#Integraciones #SoftwareAMedida #Pymes #Tecnicode"
+ },
+ {
+  "slug": "por-fases",
+  "imgs": [
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/metodo.png"
+  ],
+  "texto": "En software aprendí pronto a desconfiar de los proyectos que se deciden enteros el primer día. En ingeniería industrial, donde además hay hierro de por medio, esa lección vale el doble.\n\nPor eso me gusta tanto cómo trabajamos en Velmek: por fases, y cada fase termina con algo que se puede tocar y con una decisión que toma el cliente. Una conversación técnica. Un diagnóstico. Un estudio de viabilidad. Un prototipo. Y solo entonces, el proyecto completo.\n\nVisto desde fuera puede parecer más lento. Desde dentro es al revés: cada paso despeja una duda concreta, y nadie se compromete con una máquina antes de saber que la idea funciona.\n\nLos informáticos lo llamamos iterar. Los ingenieros con los que trabajo lo llaman sentido común. Me quedo con su versión.\n\nSi tienes una idea o un problema de planta y no sabes por dónde empezar, se empieza hablando: velmek.com\n\n#Ingeniería #Prototipos #DesarrolloDeProducto #Velmek"
+ },
+ {
+  "slug": "dos-empresas-una-idea",
+  "imgs": [
+   "/home/rafa/empresa/marketing/tecnicode-linkedin/capturas/planta-3d-1.png"
+  ],
+  "texto": "¿Por qué dos empresas y no una?\n\nTecnicode hace software a medida e inteligencia artificial aplicada para pymes: el programa que encaja en tu forma de trabajar. Velmek hace desarrollo tecnológico e ingeniería industrial: el equipo, el control y el software que tu planta necesita.\n\nSon oficios distintos, con ritmos distintos. Un despacho y una fábrica no se parecen en casi nada. Pero después de años como desarrollador veo que la idea de fondo es la misma, y es la que me hizo cofundar las dos:\n\n· Entender el problema antes de proponer nada.\n· Enseñar funcionando antes de prometer.\n· Poner por escrito qué se entrega y cuándo.\n· Y que lo construido sea del cliente, documentado.\n\nNo es una metodología con nombre en inglés. Es cómo me habría gustado que me trataran a mí cuando estaba al otro lado de la mesa.\n\nSoftware para tu empresa: tecnicode.com\nIngeniería para tu planta: velmek.com\n\n#SoftwareAMedida #IngenieríaIndustrial #Emprendimiento #Tecnicode #Velmek"
+ },
+ {
+  "slug": "minicamara-postcosecha",
+  "imgs": [
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/postcosecha-minicamara-m.jpg",
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/postcosecha-interior.jpg",
+   "/home/rafa/empresa/marketing/velmek-linkedin/final/postcosecha-panel.jpg"
+  ],
+  "texto": "Llenar una cámara de fruta sin saber cómo va a responder ese lote es apostar el lote entero.\n\nEn Velmek hemos construido algo para dejar de apostar: una minicámara de ensayo postcosecha. Es una cámara a escala que reproduce el proceso completo con una muestra de la fruta y dice qué temperatura, humedad, CO₂ y etileno hay que programar después en la cámara grande.\n\nLo que más me gusta es la visión artificial: una cámara sigue el color de la fruta hora a hora, así que el desverdizado o la maduración dejan de ser «a ojo» y pasan a ser una curva que se puede repetir.\n\nAdemás mide oxígeno, inyecta CO₂ y etileno, lleva desinfección ultravioleta y se adapta a otros gases, sensores y cosechas: cítricos, plátano, tomate, fruta tropical u hortalizas.\n\nSi trabajas en una central hortofrutícola o una cooperativa y te gustaría probarla con tu propia fruta, escríbeme y lo vemos.\n\n👉 https://velmek.com/postcosecha\n\n#postcosecha #cítricos #hortofrutícola #agroindustria #Velmek"
+ }
+]

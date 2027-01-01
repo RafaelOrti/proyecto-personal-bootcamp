@@ -1,0 +1,1096 @@
+[00:00:00] que creemos, el flujo de trabajo que creemos que tiene que ser y después leemos esto porque así
+[00:00:07] vosotros va a ser más fácil que lo entendáis. Vale, vale, vale, sí tener una idea más genérica.
+[00:00:14] Vale, vale, vale, vale. A ver, yo más o menos, leyéndome todo esto, más o menos sé lo que
+[00:00:23] queréis, se queréis que más o menos de todo en la aplicación gestionado lo podáis controlar
+[00:00:27] y podéis estar tranquilos, decir, todo lo tengo bajo control, para así decirlo, y sé que la contabilidad
+[00:00:33] va a ser bien y tengo los administradores que me están revisando todo. Entiendo que eso es un poco
+[00:00:38] el concepto a grandes rasgos y eso es lo que es la intención de lo que se va a hacer y demás.
+[00:00:43] ¿Qué pasa? Es que eso y que tengas información para poder tomar decisiones porque el problema
+[00:00:49] de todo esto, acuérdate cuando hablábamos, era que no podíamos tener un control sobre todo a
+[00:00:54] nivel financiero de tesorería porque lo que damos haciendo, unas fichas en Excel, Miguel no podía
+[00:01:02] llevar la actualización de esas fichas en Excel y no sabía ni lo que tenía que pagar ni lo que
+[00:01:08] cobrábamos ni lo que entraba en efectivo. Entonces ese control es una de las cosas primordiales,
+[00:01:15] claro, para que eso sea real pues tiene que casar contabilidad con la ficha del evento que
+[00:01:20] nosotros metemos manualmente. Si un paréntesis de control y que luego también nos vea las desviaciones
+[00:01:26] y los problemas que se han detectado. Sí, pero bueno, la desviación ya está marcada,
+[00:01:32] se ha decir que tú así no has un presupuesto, si luego la factura llega por otro, pues la desviación.
+[00:01:39] Sí, sí, sí, por eso que sí me he de mostrarlo ya está. Hola Cristian. Hola Cristian.
+[00:01:47] Vale, nada, estamos repasando todos los puntos y creo que Iván nos iba a comentar un poco a
+[00:01:53] grandes rasgos que es lo que ellos quieren de la aplicación un poco pues para ponerle
+[00:01:56] limitaciones y definir un poquito el alcance de todo. Le he comentado a Rafa de explicaros un
+[00:02:04] poco el flujo de trabajo que prevémos, que puede ser el correcto, que seguramente alguna
+[00:02:11] variación haya que hacer porque hasta que no sabemos si va a funcionar o no. Entonces nuestra
+[00:02:18] intención es por ejemplo, los comerciales están en la calle, están atendiendo a gente constantemente
+[00:02:28] y para poder cerrar un evento, primeramente lo han tenido que presupuestar porque si no hay un
+[00:02:36] presupuesto tú no puedes cerrar un evento. Entonces, imagínemos hay un presupuesto que tú emites y ese
+[00:02:44] presupuesto está ahí en el aire hasta que te lo aceptan. Si te aceptan ese presupuesto pues ya
+[00:02:49] obviamente, oye que me han aceptado el presupuesto, voy a crear el evento comercial, crear el evento y
+[00:02:55] en el evento únicamente comercial lo que pones es que le han aceptado ese presupuesto,
+[00:02:59] que fecha es que día y que hora y unos datos básicos, normalmente del ayuntamiento que por
+[00:03:05] lo general todos los datos ya los tenemos. Una vez que se crea el evento entra la parte de gestión,
+[00:03:11] que es Tania y Tania asigna las tareas a cada parte del equipo, pues Tania es la que conoce,
+[00:03:18] la que más años lleva en el sector y la que sabe perfectamente dependiendo del tipo de
+[00:03:22] evento, qué personas intervienen. Entonces ella decide si entra producción o no, si entra
+[00:03:29] la parte de hostelería o no, si es necesario marketing o no. Entonces ella asigna los roles en
+[00:03:36] eventos pequeños pues ni entra producción ni entra hostelería ni entra marketing porque simplemente
+[00:03:42] es una intermediación de compro por 100 y lo vendo por 120 y ya está, no lleva más. Pero luego hay eventos
+[00:03:50] que son eventos grandes que Tania chequeará y dirá no, aquí tiene que entrar producción
+[00:03:56] porque es un concierto grande y entra producción y entonces producción empieza a montar el compartido
+[00:04:03] del presupuesto grande, es decir, tengo que pedir el caché de los artistas, tengo que pedir presupuestos
+[00:04:09] de los equipos de sonido, tengo que pedir presupuesto de si hay ambulancias o no de seguros. Pues ya
+[00:04:15] hay una estructura que es la ficha ampliada y hay que rellenar. Paralelamente en este
+[00:04:22] evento que es una plantilla grande, Tania también adjudicará a que tiene que entrar hostelería y
+[00:04:28] se abrirá la ficha de hostelería porque hay que hacer una previsión de barras, pedido, cuánta
+[00:04:33] gente necesita, hay que dar de alta al personal y tiene que entrar marketing. Entonces una vez que
+[00:04:40] entran todos se montan los presupuestos que cada uno tiene que montar, haces tu presupuesto y ya
+[00:04:48] está cerrado. Entonces Miguel lo comprueba y dice ok, la partida que teníamos prevista para gastarnos
+[00:04:57] con la previsión de gente que prevemos que va a entrar, malo que me da el ayuntamiento, sale
+[00:05:01] los números. Vamos pa'lante, Miguel da lo que hay y empezamos a recibir las primeras facturas de
+[00:05:08] artistas, por ejemplo, porque para anunciar un concierto si el artista no ha cobrado no me
+[00:05:13] deja anunciar, pues mandarán un correo con la factura y dire hay que pagar. Esa factura normalmente
+[00:05:22] llega a producción que es el que ha gestionado con el artista y producción dirá que hago con la
+[00:05:28] factura pues la tendrá que subir o si la coge, dijimos que la cogería de su propio correo
+[00:05:35] electrónico. La cogera de su correo electrónico, nuestra intención es que a esa agencia o ese
+[00:05:41] proveedor le dé un código para que en ese código esa factura vaya directamente al evento que tiene que
+[00:05:47] ir y al centro de coste que tiene que ir porque si no lo tiene que hacer a mano se la tiene que
+[00:05:53] pasar a contabilidad y la tiene que hacer a mano también. Si eso lo podemos automatizar,
+[00:06:01] creo que sería lo suyo. Entonces las facturas llegarán al departamento de producción,
+[00:06:08] las que corresponden al departamento de producción y ellos asignarán el centro de coste o notifican
+[00:06:14] al proveedor que le pongan un código para que directamente vaya ese centro de coste igual con
+[00:06:19] la parte de hostelería igual con marketing. Y una vez que todas esas facturas llenan pues ya las tienes
+[00:06:26] en un panel, en un correo o como le queramos llamar. Aquí han entrado 300 facturas de las cuales
+[00:06:37] 100 se han asignado correctamente a su centro de coste porque el código está bien puesto y el
+[00:06:42] OCR lo ha leído y habrá 200 que el OCR no lo ha leído bien. Ahora que meterlo manualmente a
+[00:06:49] ver a quién corresponde y quién dice a qué evento va esa factura o a qué población.
+[00:06:55] Si eso no se hace es que no se va a poder llevar el seguimiento del evento, incontable.
+[00:07:03] Vale, una vez que eso se ha chequeado y las facturas correctas,
+[00:07:09] pues entiendo que ya llegará algún sitio desglosada en la que contabilidad revisa y diga,
+[00:07:16] pues sí, tiene la retención bien hecha, tiene tal, tiene tal y se agarran las puntes contables.
+[00:07:22] O sea, en resumiendo es cuando un comercial encuentra un evento,
+[00:07:32] hagamos que se genera una factura, se habla con todos los departamentos, todos los departamentos
+[00:07:37] montan sus respectivas partes, se aprueba por la administración, se genera una factura,
+[00:07:42] esa factura se envía a contabilidad, contabilidad con el OCR lo lee y lo desglosa,
+[00:07:50] hace el flujo de contabilidad de aprobarse y se lleva a la 3.
+[00:07:57] Entonces eso es lo super mega básico que hacemos en algo. Ahora bien,
+[00:08:04] eso es lo que prácticamente ya estamos haciendo en el día a día, qué es lo que necesitamos,
+[00:08:09] lo que necesitamos es una vez que haga eso, sobre todo donde hay realmente tensiones,
+[00:08:15] sobre todo en agosto y septiembre, es la tesorería, es decir, en el control financiero,
+[00:08:20] yo ahora mismo no sé qué pagos me van a venir en agosto, ¿por qué? Porque lo tengo en una ficha
+[00:08:27] de Excel, que no la tengo vinculada con nada, es Miguel la tiene que ver manualmente y decir,
+[00:08:33] aquí tengo previsto que el concierto de emelimento de Fangoria cuesta 120.000 euros y esto 120.000
+[00:08:39] euros los tengo que tener para poder pagar antes del evento y preveo que los ingresos no me van
+[00:08:45] a llegar, normalmente los ayuntamientos pagan a 45 días, que el ingreso del ayuntamiento no me va a
+[00:08:51] venir hasta una vez que se ha hecho el evento 45 días después. Yo tengo que saber si dispongo
+[00:08:56] de dinero o no para contratar ese evento, eso es lo que una de las cosas fundamentales que queríamos.
+[00:09:07] Vale, o sea saber cuándo los cobres se van a llegar para tener todo visualizado y poder
+[00:09:14] preparar y disponer del caso. O una previsión por encima, pero que tengamos una visión de qué
+[00:09:22] está pasando, que para mí es fácil, porque si tú haces un presupuesto que ya está en LRP y sabes
+[00:09:28] que ese presupuesto es para el evento del 12 de agosto, pues ya sabes que el 12 de agosto tienes
+[00:09:34] que tener ese dinero. Claro, aquí eso es de la sencilla como añadir un campo de previsión
+[00:09:39] de fecha y ya está. De vencimiento, es un campo de vencimiento, raza, que se le pueda,
+[00:09:46] que en la factura diga, esta factura hay que pagarla tal día y que yo vea en un calendario,
+[00:09:54] en el visual, es decir, cuántos pagos tengo mañana pasado al otro y al otro. En esta semana tengo
+[00:10:02] 200.000 euros. Tengo suficiente en el banco, no, pues hay que buscar financiación, buscar tesorería,
+[00:10:12] por adelantar cobros, no lo sé, para tener herramientas financieras para poder hacer eso.
+[00:10:18] Vale, eso yo creo que todo lo que habéis descrito me coriges Cristian, no hay ningún problema
+[00:10:23] técnico de hacerlo, lo único que es un poco lo que volvíamos de antes, que en una aplicación
+[00:10:28] a medida hay que adaptarla al cliente, hay que hacer preguntas, hay que definir todos los lujos
+[00:10:33] bien, bien. Nosotros eso lo tenemos claro y estamos trabajando en esa dirección. Lo que pasa es que
+[00:10:38] vais a ir encontrando cosas que no terminan de casar, pero yo creo que Cristian en cualquier correo
+[00:10:44] que le habéis mandado lo está corregiendo en cualquier momento y la intención que llevamos
+[00:10:50] a él es en las siguientes reuniones ir viendo todos estos lujos que habéis comentado y
+[00:10:54] cualquier cosa que haga falta. Y luego por ejemplo los paneles de control que yo no sé si se llama
+[00:10:59] panel de control, los llama ventana o cómo se llama, pero lo que yo quería transmitir es por ejemplo
+[00:11:06] el departamento de hostelería. Yo no quiero que hostelería tenga acceso a toda la información,
+[00:11:13] es decir de todo lo que hemos desarrollado que ya está en la aplicación, está que tenemos,
+[00:11:19] yo solo quiero que pueda tener acceso al personal, al registro de los ingresos, a los pedidos y tal.
+[00:11:27] Yo mi cabeza pienso que si yo le digo que este aplicación tiene que tener acceso a esto pues en
+[00:11:34] la pantalla de hostelería solo se va a ver personal, es como el pantallazo que te pase ayer en mi
+[00:11:39] cabeza, yo no sé si eso es así o es otra manera. Eso no es ningún problema, es lo que hablamos
+[00:11:45] que definirá el nivel de el documento estude que es comercial tiene que tener X para el otro
+[00:11:51] parte del otro panel. Eso no es ningún problema, simplemente la definición de roles, dejarla
+[00:11:57] bien clara, quién tiene que ver qué y ya está y por eso la plataforma está preparada para eso.
+[00:12:02] Claro, lo que queremos transmitir es que la plataforma para todos estos documentos ya
+[00:12:08] está preparada, pero es que necesitamos trabajar con el equipo y ver todas estas cosas,
+[00:12:13] dejarlas configuradas bien, bien nosotros no entendemos al 100% cómo trabajáis por eso
+[00:12:18] necesitamos tener ese feedback, tener esas reuniones, tener esos correos de envío,
+[00:12:22] es normal que haya un roce, estáis viendo la aplicación de lo que hemos hablado,
+[00:12:27] unas conversaciones super generalistas, ahora toca pulirlo y adaptarlo a vuestra forma de trabajar,
+[00:12:32] pero claro eso es un proceso. Sí, pero por ejemplo me sorprendió ayer ver que por ejemplo
+[00:12:41] los paneles de control propios de cada departamento que es esto que estamos hablando,
+[00:12:45] nos ha de decir hostelería que tenga acceso a esto, marketing que tenga acceso a esto y tal,
+[00:12:52] que hay que supostarlo a parte. Bueno, supuesto creo que se ha quedado claro ya que es un
+[00:12:59] oro de... No, no te preocupes, eso ya lo hemos hablado antes. Eso quedamos la última reunión,
+[00:13:07] que eso no había problema, que nos pasaseis listado por departamento, que tiene acceso a cada
+[00:13:12] persona y tal. Lo que hemos comentado, ahora lo comentaremos, cuáles son las líneas rojas que
+[00:13:19] son cosas que creo que son de coherente, de acuerdo, pero todo lo que son cosas así como cambios menores,
+[00:13:25] filtrar y todo eso, mira, si ese mensaje estuvo mal ya os lo he comentado y demás.
+[00:13:29] Es cierto que sobre todo, no sé que por ejemplo, una de las preguntas primeras que hemos hecho es decir,
+[00:13:35] claro, estos son cosas que nosotros vamos viendo ahora en el día a día, pero vamos a tener,
+[00:13:40] por ejemplo, yo para mí inteligencia artificial, yo me lo veo como chat GPT y yo le pregunto sobre
+[00:13:46] algo concreto de, por ejemplo, de este trabajo y me lo dice, eso va a ser así o no?
+[00:13:54] En principio se me equivoquen Christian, hay un chat a lo cual tiene toda la información y el
+[00:14:00] contexto de la aplicación. Ahora mismo hemos preparado para seguir el paso porque estaba
+[00:14:04] siguiendo muchas preguntas básicas, por ejemplo, como que era un centro de coste,
+[00:14:09] que no estaba recogido dentro de lo que es manual y para evitar esto,
+[00:14:18] lo que tiramos es el chatbot de ayuda. El chatbot de ayuda lo que haces es beber esta base de información
+[00:14:23] que se para el ayuda, tanto los vídeos como la mayoría de más, pero este mismo chatbot se puede
+[00:14:29] adaptar para que dentro de el detalle de una factura pues pueda hacerle preguntas específicas,
+[00:14:36] eso es posible. Es una plena, pero claro, esto es como todo, que también es uno de los
+[00:14:43] puntos que hay que que quiero agartar como vosotros es como todo, todo hasta cierto límite, es decir,
+[00:14:50] si tienes de, es como la IA, tú la desconsultas y de repente le haces 3 millones de consultas,
+[00:14:55] 4 millones de consultas, que ya sé que no, nosotros nos arruinas, de lo que lo digo,
+[00:15:00] entonces tiene que ser un límite de consultas con lógica, yo qué sé, 100 consultas al día,
+[00:15:06] las que sean, eso no habrá problema, pero siempre con todo este tipo de cosas hay que,
+[00:15:10] es como todo cualquier herramienta utilizamos hay que utilizarla con cabeza porque si empezamos ahí a lo
+[00:15:16] loco, a lo loco, al final no tiene ningún sentido, claro, pero tú tenés en cuenta que por
+[00:15:21] ejemplo el equipo cuando empiece a trastear todo esto pues al principio van a surgir muchísimas,
+[00:15:30] muchísimas, muchísimas dudas y van a tener que preguntar. Claro, todo es normal. Entonces claro,
+[00:15:37] si ten en cuenta si hay 5 departamentos y cada departamento tiene su duda, pues a lo mejor
+[00:15:46] habrá días que os juntéis con 15 preguntas y entonces las preguntas son muy básicas, por ejemplo,
+[00:15:55] voy a lo que podríamos hacer, yo cojo mi tabla de ECE y se la meto a comparación, hablo de ECE-GPT
+[00:16:01] porque es la única IA que he conmigo, yo se la meto a Chad y le digo, dime cuánto me gastan
+[00:16:05] sonido en este evento. Hola Iván, buenos días, ¿cómo estás? 3.000 euros y tenías previsto 2.000,
+[00:16:14] ¿te has pasado en 1.000 euros? Esas son las preguntas que podemos hacer. Sí, esas cosas básicas
+[00:16:20] sin problema. Sí, lo que habla es una solución muy fácil, por ejemplo, poner un límite de 100
+[00:16:30] preguntas al día por persona, ya está, con eso debería de suficiente. Eso es lo que nos
+[00:16:34] preferimos, que no sean cosas locas, porque no es por nada y sé que de normal no pasa ni os lo
+[00:16:39] comentaríamos, pero ha pasado a empresas de repente, ha habido el típico así medio loco
+[00:16:46] que ha empezado tan no sé cuánto y ha saturado el sistema, se lo quiere decir, entonces vale más.
+[00:16:49] Por eso cuanto más capemos a la gente mejor, por eso quiero que limitemos mucho los
+[00:16:53] panones de controles, cuanto menos haces su información tengan mejor. Te decidí, ¿qué
+[00:16:58] era esto? ¿Por qué es lo que necesitas? Y no piensen más de aquí porque no lo necesitas.
+[00:17:02] Exacto, eso de hecho nosotros, o sea, nosotros para que nos entendáis, todo lo que es desarrollo
+[00:17:07] complejidad hace la aplicación no tenemos ningún problema, de hecho queremos hacerlo así,
+[00:17:11] porque nos quedé bien y cuando más definido esté menos problema para dar, o sea, que también
+[00:17:15] es mejor para nosotros también. O sea, ahí estamos en el mismo margo completamente, pero
+[00:17:20] a eso hay que definir bien las cosas y entender pues un poco la cáncer, entonces. Es que es
+[00:17:26] entre comillas lo malo de una aplicación esa medida que se lleva un proceso de que el cliente como tal
+[00:17:31] también, que no hay un periodo de probarlo, de decir, vale, esto no me gusta, esto hay que cambiarlo.
+[00:17:35] Al final eso es lo más simple que sea un producto medida y de hecho si fuese al contrario, si fuese
+[00:17:41] un producto ya hecho, tendrías que adaptar vosotros al producto, no el producto a vosotros,
+[00:17:46] es como hay que tenerlo en cuenta. Vale, ¿quieres ahora Rafael así que podemos seguir el
+[00:17:53] listado como ya es? Vale, vamos a continuar porque hay nos con dos cosas que tenemos de tiempo.
+[00:17:57] Vale, cuenta del resultado por evento facturas barra personal, costes de pucinos terapía,
+[00:18:02] ingresos barra de factores de proveedores personal, costes esto creo ya está incluido,
+[00:18:07] esto me corrijé a escribir. Esto lo hemos pasado nosotros, lo digo porque a mí este documento
+[00:18:11] no me suena. En principio esto es extracto del documento del dosier este que pasaste con
+[00:18:17] toda la información. Que bueno esto al final es la cuenta con resultado de todas las cosas del evento
+[00:18:24] por su actual. Sí, esto realmente está. Personal eso ya está hecho de hecho. Vale,
+[00:18:30] almacen pedidos barras y recaudación de panel general con los indicadores de los eventos,
+[00:18:34] entran salida de evoluciones merma, cimmentario de barras y tal, creo que esto ya está incluido
+[00:18:39] también ¿no Cliso? Sí, es falta por su prioridad probarlo bien y ver que está a vuestro gusto,
+[00:18:46] pero realmente lo que es la verdad es. Aquí era, era, proban no sé si, no lo hemos probado,
+[00:18:51] el OCR de los albaranes de las barras de Coca-Cola por ejemplo cuando te vuelven 20 cajas,
+[00:18:58] dijimos que eso con el móvil el psico lo hacía. Y subir una foto. Sí, pues eso cuando tú
+[00:19:04] vais probarlo pues mejor, así ya lo vamos saltando. Claro, lo que podemos hacer es un listado de
+[00:19:10] cosas por probar y vamos haciendo check para que veras dos partes este modo de acuerdo y
+[00:19:14] eso por ejemplo a lo mejor
+[00:19:20] en vez de foto, si igualmente él tiene que ir contando pues tú él va haciendo check,
+[00:19:26] los va metiendo, cinco goteas no sé qué, diez de la, va a tener que meter manual,
+[00:19:30] lo va a hacer una foto a las barras, es imposible que se los saca,
+[00:19:36] eso manual. Meter manual, perfecto.
+[00:19:44] Me refiero, meter manual en la ficha y documentar una foto tal que no le vas a hacer una foto a las botellas.
+[00:19:51] Sí, exacto, es que además también el tema de barras lo que os comentamos que hay luces de por medio,
+[00:19:56] la gente va rápido, moviéndose así, borroso, claro, si se hace una foto y tal y está todo
+[00:20:03] a vosotros, ¿qué le dices? Una cosa es que sea algo, una factura o algo más tranquilo.
+[00:20:09] En la parte de almacén hay dos almacenes, por así decirlo, uno que es el de la parte de hostelería
+[00:20:16] y otro es el de la parte de producciones, de la parte de producción el almacén es una tontería porque tiene
+[00:20:22] espejos, sillones y sofás para los camerinos de los artistas, tiene café o menos, cafeteras y tal,
+[00:20:30] pero claro lo que quiero saber es cuánto se lleva a un evento porque luego vuelven la mitad
+[00:20:35] de las cosas, vamos a faltar la mitad de los espejos para que os hagáis una idea,
+[00:20:38] en toallas fácilmente gastaremos 500 euros al año porque desaparecen.
+[00:20:43] Vale, ya y que digamos y esto también querríais ponerlo manualmente, entiendo pero la foto de
+[00:20:48] la gente no tiene un valor. No es manual. Vale, sin ningún problema vale apuntado.
+[00:20:55] Circuito completo de autorizaciones, de dirección gastro extraordinario, esto es lo que hemos
+[00:21:01] hablado, que la persona de dirección apruebe todo, se aprueba todos los presupuestos comerciales
+[00:21:06] y anuales gastos fuera de presupuestos, tropado proveidos, especio de bar, entiendo. Vale,
+[00:21:10] yo creo que esto está implementado parcialmente, si no me corrijes Cristian,
+[00:21:14] que o sea que administración tenga que aprobarlo todo, lo grande. Lo grande, sí, o que gestión
+[00:21:25] cuando Tania, que era la por la que pasa prácticamente todo, ella diga si necesita
+[00:21:30] aprobación o no. Vale, y Tania sería que rola administración. Gestión, gestión. Vale, entonces
+[00:21:37] que gestión lo apruebe. Entiendo que lo que tenía que aprobar sería la factura completa de todos los
+[00:21:45] departamentos finales. No, gestión me refiero a que ella diga si tiene que llevar una aprobación
+[00:21:51] o no. Es decir, aprobación, si no, ya está, porque el que aprueba es financiero. Vale,
+[00:21:58] y respecto a las facturas, ¿no? Sí. Siempre hay que ser generado una factura, tiene que pasar por ella
+[00:22:09] antes de dirección para decir que sí sale o pero vale o no. Que se genere y de que pueda contratar,
+[00:22:18] por ejemplo, si tú tienes un presupuesto, que lo que decíamos, si tienes para gastarte 3.000 euros
+[00:22:24] en equipos, antes de cerrar un equipo que te cuesta 5.000, tienes que pedir autorización,
+[00:22:29] es decir, no te puedes gastar 2.000 euros más porque tú quieras. Vale, vale. No. Pero, pero a ver,
+[00:22:40] porque aquí pone los pagos a proveedores, pero cada pago a proveedores yo no hay que aprobarlo,
+[00:22:47] ¿vale? Ahí donde estás que pones alisierta en la costa de un mes. Claro, no, es el proyecto
+[00:22:59] en su conjunto. El proyecto en sí, el evento, decir, bueno, se va a crear, una vez que se cree el evento,
+[00:23:07] vale, vale. Vamos a poner un ejemplo que a lo mejor lo vemos todos más visual, como dice,
+[00:23:14] fangoria, fangoria en el vacete, llega comercial, lo aprueba, o sea, lo aprueba, lo contrata,
+[00:23:22] lo pasa gestión, vale. Se pasa todo el presupuesto, se pasa...
+[00:23:27] Espera, antes de pasar el presupuesto con el simulador que hemos montado, dices, a grosso modo,
+[00:23:35] 120.000 euros tengo para gastarme en este en este concierto y para eso necesito 50.000 euros
+[00:23:42] del ayuntamiento y vender tantas entradas, vale. Con esa información súper básica es con lo que
+[00:23:48] ya empiezas a trabajar el presupuesto y vas detallando. Si tú empiezas a meter partidas de presupuesto
+[00:23:54] no de gasto y te superan los 120.000 euros, tienes que decir, oye, me he pasado del presupuesto,
+[00:24:00] seguimos con este evento o no. Eso es lo que yo tengo que aprobar, pero no cada factura que haya.
+[00:24:08] Vale, sino el total completo, vale.
+[00:24:11] La viabilidad del proyecto.
+[00:24:13] Eso es.
+[00:24:15] ¿Tenés un proyecto, va a perdidas? Según los bares que hemos marcado,
+[00:24:24] decirlo, puedes contratarlo.
+[00:24:25] Y sería gestión, quien lo haría, ¿no?
+[00:24:27] Sí.
+[00:24:28] Entonces, la verdad es la verdad, el proyecto total, una vez sacado costes totales...
+[00:24:38] No, Rafa, no lo aprueba gestión, lo aprueba financiero.
+[00:24:42] ¿A financiero?
+[00:24:43] Donde pone gestión aprueba la viabilidad del proyecto, no, lo aprueba financiero, eso es.
+[00:24:47] Vale, entonces gestión lo pasa financiero.
+[00:24:50] Vale, para que va para su aprobación.
+[00:24:52] Claro, entonces una vez ya está definido todo el proyecto sería gestión,
+[00:24:58] quien lo aprueba era, o sea, entre comillas para pasarlo luego financiero.
+[00:25:02] Eso es.
+[00:25:03] Vale.
+[00:25:04] No, no realmente es...
+[00:25:06] A ver, es más simple, es cuando haya una plantilla rellenar,
+[00:25:12] que sea una plantilla ampliada, tiene que haber un checo,
+[00:25:20] como le llamamos que diga, necesita autorización, sí, no.
+[00:25:23] Eso es la tarea de gestión, ya está.
+[00:25:25] Si pone sí, entra financiero, si no, no.
+[00:25:29] Vale, vale, vale, entendido, el flujo está aquí, no.
+[00:25:32] O sea, se hace todo el...
+[00:25:34] Si es plantilla ampliada, se coge el total y si el gestión ha hecho el cheque,
+[00:25:40] se pasa financiero y si no, pues no, es nada, simplemente.
+[00:25:43] Si no, sigue.
+[00:25:44] Vale, ok.
+[00:25:46] Vale, pues todo claro, este flujo hay que rehacerlo.
+[00:25:49] Vale.
+[00:25:51] Vale, gestión de tareas por departamentos con plazos estados y indicadores de cumplimiento.
+[00:25:55] Gestión asigna tareas con responsable y plazo cada tarea tiene estado, aviso y se mide su cumplimiento.
+[00:26:01] Vale, esto se refiere a cuando se ha creado, recordamos, comercial, da de alta el evento,
+[00:26:08] porque ya lo han aceptado el presupuesto y ya le llega un panel de gestión que dice,
+[00:26:13] este presupuesto está aprobado, tiene que asignar los roles.
+[00:26:17] Dice, ok, ¿quién interviene en este evento?
+[00:26:20] Pues va a intervenir producción, hostelería y marketing.
+[00:26:23] Vale.
+[00:26:24] Y cuando da de alta, gestión le tiene que decir a producción.
+[00:26:29] Tienes 30 días para tener todas las ofertas de los proveedores.
+[00:26:34] Vale.
+[00:26:35] ¿Por qué? Porque si el evento es en febrero y estamos en diciembre,
+[00:26:39] ¿estate? ¿Qué necesitamos ya los presupuestos?
+[00:26:43] Vale, sería eso, una vez que se ha aprobado, poder repartir tareas irresponsables.
+[00:26:48] Eso es.
+[00:26:50] Vale, las tareas habrían que definirlas cada vez, sería una plantilla.
+[00:26:57] Está ya, es la plantilla que tenemos metida en el...
+[00:27:00] Eso está, no, Chris.
+[00:27:05] Ok, vale, pues el lema.
+[00:27:07] Vale.
+[00:27:08] Pana de control propios de cada departamento, incluido el comercial propuesto por un panel de control propio
+[00:27:14] para cada departamento para comercial.
+[00:27:15] El tema de panel es, creo que no hay ningún problema.
+[00:27:18] Panel me refiero a lo que ven ellos, a lo que tienen acceso.
+[00:27:21] Da's board.
+[00:27:22] ¿Mantana?
+[00:27:23] Como un resumen, ¿no? Da's board con lo gráficos y todo demás.
+[00:27:26] Sí.
+[00:27:27] Si no, si a todos los incisos de corro, ya está.
+[00:27:30] Ya está prácticamente preparado.
+[00:27:32] Vale, ok.
+[00:27:34] Contrudo comprometido pedidos y contratos antes de la factura
+[00:27:39] y comparativo de ofertas de proveedores.
+[00:27:42] Verlo comprometido en pedido y contratos antes de que llega la factura,
+[00:27:45] pedir presupuestos de varios...
+[00:27:47] Esto aquí me pierdo, no sé si, Chris.
+[00:27:50] Es que eso no nos hemos puesto, eso lo ha trajito mal.
+[00:27:53] ¿Qué?
+[00:27:55] Pedidos.
+[00:27:56] Eso no es lo que es.
+[00:27:58] Pedidos y contratos...
+[00:28:04] Supongo que se referirá a las desviaciones de precios.
+[00:28:08] Se refiere a que...
+[00:28:10] Creo que se refiere a que cuando recibamos una factura o emitamos
+[00:28:16] que tú lo puedas comparar con un contrato o con un pedido o con algo.
+[00:28:20] Vale.
+[00:28:21] Para saber si es correcto.
+[00:28:23] Vale, vale. Esto sí que está, no?
+[00:28:25] Que puedas ver el contrato y decir, ha llegado el contrato,
+[00:28:28] me dice que me van a cobrar 80.000, la factura hace 80.000, vale, está bien.
+[00:28:32] Vale, eso sí que está, Chris, no?
+[00:28:37] Eso, que comentas exactamente no.
+[00:28:39] Yo pensaba lo que iba más por el tema de las desviaciones de precios
+[00:28:42] a nivel de pedidos y demás.
+[00:28:44] Y de contratos.
+[00:28:46] Nosotros con pedidos no trabajamos, es con el presupuesto.
+[00:28:50] Si no, lo que comentamos...
+[00:28:52] Si, por ejemplo, para que le agocaco a la, me dice vale 5, te vale 10.
+[00:28:55] Ah, vale, ya, de hostelería, vale.
+[00:28:57] Sí.
+[00:28:58] Ok.
+[00:28:59] Vale, pero este punto lo tenemos para implementarlo...
+[00:29:03] Eso está preparado, ya sé.
+[00:29:05] Vale, ok, eso no lo voy a saber.
+[00:29:07] Ay, yo del control me refería a la parte de...
+[00:29:10] Pero creo que sí que está.
+[00:29:12] En la parte del presupuesto, cuando marcamos cada línea de actuación,
+[00:29:19] de seguros lo que sea, viene una acción de añadir documento.
+[00:29:24] Tú añades ahí en la partida de artista, tú añades el documento
+[00:29:29] y la cantidad que ponen el contrato tiene que coincidir con lo que te llega en factura,
+[00:29:33] que viene y que se rellenan y...
+[00:29:35] Vale, lo que hablamos de comparar el evento con la factura, perfecto.
+[00:29:38] Claro.
+[00:29:39] Eso sí que está, simple y bien.
+[00:29:41] Control de presupuesto por departamento y con alertas,
+[00:29:44] estoy entiendo que también lo tenemos, no, Cris, o esto está incluido.
+[00:29:49] Sí, eso es lo que acabamos de decir, de si te pasas el presupuesto,
+[00:29:53] que te salga en rojo o algo, que diga, te has pasado el presupuesto.
+[00:29:56] Ah, vale, pero a nivel de comparar el evento con la factura, no?
+[00:30:02] Vale, ya sé, vale, ya sé qué se refiere esto.
+[00:30:05] Esto se refiere a ahora no lo podemos hacer,
+[00:30:08] pero cuando todo esto esté chequeado, sí que dijimos de poner un presupuesto
+[00:30:13] por departamento a futuro, es decir, marketing.
+[00:30:17] Tienes para gastarte al año 150.000 euros.
+[00:30:20] Destínalos como tú consideres oportuno y este es tu presupuesto
+[00:30:24] para no tener que estar evento por evento diciéndole, aquí te gastas 300,
+[00:30:28] aquí te gastas 1000, que le asignemos un presupuesto.
+[00:30:32] Vale, vale.
+[00:30:33] O a comercial, que le digamos, tienes 20.000 euros para dietas invitar a clientes.
+[00:30:39] Esto es lo que tienes, cuando te lo gastes no hay más.
+[00:30:42] Vale, es...
+[00:30:43] Pero eso ahora de momento no lo vamos a...
+[00:30:45] que sé que esté, pero de momento no lo vamos a utilizar.
+[00:30:48] Vale, bueno, de todas formas, voy a meter el salvo, ya,
+[00:30:51] no entiendo Cris, que no se vea ningún problema, no?
+[00:30:53] Sí, bueno, habría que entrar más en detalle, ya,
+[00:30:57] cuando veamos a hacer lo específico, pero bueno, sí.
+[00:31:00] Pero todo por qué, porque lo entendáis, ahora mismo comercial
+[00:31:03] llevan tarjetas de crédito, que ellos van gastando.
+[00:31:06] Nadie les tiene ese aposto un límite.
+[00:31:09] Pues estaría bien que esa tarjeta, cuando pasemos el extracto bancario,
+[00:31:13] vaya a vincular con el presupuesto que tú tienes asignado.
+[00:31:16] Y al final de año, digamos, oye, macho,
+[00:31:19] que tenías asignado 10.000 euros y te ha gastado 15.000
+[00:31:23] en comidas y en desplazamientos.
+[00:31:26] Vale, vale.
+[00:31:29] Fichajes personal, contratos, PRL, cursos de producción,
+[00:31:32] estería, hoja de ruta.
+[00:31:34] Vale, esto se refiere a, dentro de, que eso ya está,
+[00:31:39] dentro de la pestañita de personal.
+[00:31:42] Vale.
+[00:31:43] Cuando tú te metes a personal, en esa pestaña,
+[00:31:47] creo que debe de estar todo lo que tiene que ver con personal,
+[00:31:51] es decir, hay que haber una lista de todos los trabajadores
+[00:31:55] que tenemos y en esa lista, pues, cuando tú,
+[00:31:58] tiene que haber una ficha de cada trabajador,
+[00:32:01] por su nombre, apellido, su nombre de teléfono,
+[00:32:04] su cuenta bancaria para poder pagar las nóminas,
+[00:32:07] el con su contrato y los cursos que tiene.
+[00:32:12] Vale, sería como una especie de almacenamiento
+[00:32:16] para poder subir ahí toda su documentación, ¿no?
+[00:32:19] Y que pudieras consumir.
+[00:32:20] Claro, entonces, cuando tú vas a dar de alta a un trabajador,
+[00:32:22] te sale un desplegable y tú le pinchas y,
+[00:32:25] automáticamente, toda la información de ese trabajador
+[00:32:28] se vuelca para luego mandárselo a la asesoría.
+[00:32:32] Vale, vale, ok, sería este punto, ¿no?
+[00:32:35] Ok, vale, tipología del evento con plantillas.
+[00:32:41] Esto y es lo que hablamos, ¿no?
+[00:32:43] Eso es lo que ya está, que hay alguna que queremos simplificar,
+[00:32:47] a lo mejor, un poquito más, hacerlas más simples.
+[00:32:51] Vale.
+[00:32:53] Y aquí el tema de incluir plantillas,
+[00:32:58] ¿esto tenéis que ser vosotros?
+[00:33:01] O yo puedo insertar una plantilla?
+[00:33:04] Sí, Ale, como comentaste, es que en un principio
+[00:33:07] no iba a ser algo que se modificase mucho,
+[00:33:09] así que lo hacemos mejor así, porque las plantillas
+[00:33:12] hay que, entre comillas, programarlas para que el sistema
+[00:33:15] sepa que columna, hay que hacer referencia.
+[00:33:18] Vale.
+[00:33:20] Si no, porque crearles un editor para que se la van ellos
+[00:33:23] sería un poco movida, ¿no?
+[00:33:25] Si, a ver, si esto plantilla nuevas al año,
+[00:33:30] a lo mejor subimos tres más,
+[00:33:33] porque las que son, son,
+[00:33:36] se están aquí ya puestas.
+[00:33:38] Hay que darle una vuelta a estas,
+[00:33:40] yo las trabajaría un poco más para que nos puedan
+[00:33:43] mal leer para todo.
+[00:33:45] Eso es, pero ya no incluirlas, pero modificarlas
+[00:33:49] igual las tenéis que modificar vosotros, ¿no?
+[00:33:52] En un principio, sí, de todas formas,
+[00:33:56] pues lo confirmo.
+[00:33:59] Que, por ejemplo, en la plantilla, mira,
+[00:34:02] ¿puedes abrir, Rafa, porfa, o lo comparto yo?
+[00:34:05] Sí, lo puedes compartir tú, porque...
+[00:34:08] Sí, a ver, para ver cómo veis vosotros
+[00:34:15] mejor de hacerlo.
+[00:34:20] Comparto.
+[00:34:31] Bueno, yo me voy a...
+[00:34:35] Luego, Cristian, te diremos para organizar esto un poquito
+[00:34:38] mejor la forma de ver los paneles, pero bueno,
+[00:34:41] a groso modo.
+[00:34:43] Yo me voy a estar a este evento, ¿vale?
+[00:34:47] Ya estoy en este evento y el departamento...
+[00:34:51] Vale, estoy en este evento.
+[00:35:01] Y el departamento de producción es el que el responsable
+[00:35:04] de rellenar todo esto.
+[00:35:07] Claro,
+[00:35:10] Caché me voy a la parte de equipos.
+[00:35:16] Aquí, equipos de sonido.
+[00:35:18] No sé si lo podéis ver, sí.
+[00:35:20] Entonces, cuando producción cotiza,
+[00:35:23] él no tiene una única oferta,
+[00:35:26] tiene dos o tres ofertas de equipos de sonido.
+[00:35:29] Entonces, cuando le llegan esos presupuestos,
+[00:35:32] ¿dónde los pone?
+[00:35:34] Para estos presupuestos.
+[00:35:40] Normalmente siempre pedimos más de un presupuesto, claro,
+[00:35:43] no te rige sólo por una oferta.
+[00:35:45] El artista se pide sólo a uno,
+[00:35:47] pero de lo demás, tú tienes que pedir presupuestos.
+[00:35:51] Una opción sería venir a una nueva línea que fuera,
+[00:35:54] pues equipos de sonido de un producción,
+[00:35:56] dos, y poner por supuesto que se han dado
+[00:35:58] la otra empresa.
+[00:36:00] O, pregunto, no sé si esto puede ser una opción.
+[00:36:03] Montar aquí una pestaña,
+[00:36:06] algo que se llame en verde presupuesto y gastos,
+[00:36:11] que se llame comparativo.
+[00:36:14] Y va a ser prácticamente la misma ficha,
+[00:36:17] y te va como si tienes tres ofertas de equipos de sonido,
+[00:36:21] te va a coger siempre la más económica
+[00:36:24] y se la va a llevar al presupuesto.
+[00:36:26] Por tener un control de los presupuestos,
+[00:36:29] si no es, no podemos tener un control
+[00:36:31] de los presupuestos.
+[00:36:33] Ahora lo hacemos manual en un Excel,
+[00:36:36] él tiene una tabla de comparativo que pone
+[00:36:38] Arenas Audio, que es un proveedor,
+[00:36:41] Luna y JR Servicios,
+[00:36:44] y le pone este 3000, este 2000, este tal.
+[00:36:47] Y él lleva un comparativo de lo que...
+[00:36:49] Lo más simple realmente sería que para
+[00:36:52] una misma línea que puedes introducir
+[00:36:55] varios presupuestos y que haya automáticamente
+[00:36:58] guardes te muestran la línea que te mejora el texto externo.
+[00:37:02] Lo digo por no mezclar el presupuesto con el comparativo,
+[00:37:06] porque si no hay muchísima información y puede dar error.
+[00:37:10] Vale, pues si ya se lo separamos, eso no es problema.
+[00:37:14] ¿No?
+[00:37:16] Sí, a lo mejor quizá que te coja...
+[00:37:20] Lo que decimos siempre,
+[00:37:22] que te coja por defecto la más económica,
+[00:37:25] es que creo que te deje la opción de modificar,
+[00:37:27] porque a lo mejor hay veces que la más económica
+[00:37:30] no es la que cogemos, no es la mejor, ¿me entiendes?
+[00:37:33] ¿Y entonces quién nos permita coger otra?
+[00:37:35] O que directamente que te permita seleccionar.
+[00:37:37] Claro, yo en ese caso pondría un seleccionable,
+[00:37:40] que un botón que le cliques te aparezca las tres ahí,
+[00:37:43] y te cuente la que quieras, porque si no...
+[00:37:46] A lo mejor, mira,
+[00:37:49] a lo mejor también podría ser que aquí
+[00:37:53] en los escenarios, ¿vale?
+[00:37:55] Aquí simplemente,
+[00:37:57] si vamos a crear
+[00:38:01] otra pestaña aquí, que sea comparativo,
+[00:38:04] donde pongamos todas las diferentes presupuestos
+[00:38:07] de todos los servicios que necesitamos,
+[00:38:12] y que aquí directamente,
+[00:38:16] al pinchar aquí se te abra el desplegable
+[00:38:18] con los tres que están vinculados
+[00:38:21] y que tú puedas seleccionar el que quieras.
+[00:38:23] Si un desplegable, ¿vale?
+[00:38:26] Es que, conociendo a Charlie, es que se va a liar,
+[00:38:31] porque no vas a saber si está metiendo...
+[00:38:34] Si está metiendo en comparativo o en el presupuesto.
+[00:38:37] Es que si no...
+[00:38:42] Otra cosa, es que meterlo aquí...
+[00:38:46] Yo por recomendación pondría un desplegable
+[00:38:49] que le elijan, si no se aclaran,
+[00:38:52] ya les preguntamos qué, como les preferirían.
+[00:38:56] Vale.
+[00:39:00] Es muy claro.
+[00:39:02] Vale.
+[00:39:06] Que habrá, a veces, que sólo tenga una oferta,
+[00:39:08] y el desplegable es uno, pues ya está.
+[00:39:10] Se muestra solamente ese y ya está, pero no parece bien.
+[00:39:13] Y luego visualmente, pues es lo que luego le damos
+[00:39:16] una vuelta, porque por ejemplo, si esto es...
+[00:39:18] Imaginemos que esta ventana que estamos viendo
+[00:39:20] es el Departamento de Producción,
+[00:39:22] pues la producción le da igual,
+[00:39:24] la parte de ingresos de resumen y de barras.
+[00:39:27] No tiene que tener acceso.
+[00:39:29] Eso es tema del filtrado, es una de ningún problema.
+[00:39:32] Es eso ocultarlo, como queráis y cuando queráis.
+[00:39:35] Simplemente que ahora, pues la versión en la que está ahora,
+[00:39:38] es que se ve todo claro, porque estamos construyéndolo.
+[00:39:41] Vale. Pero que ese tipo de filtrado, Rafa,
+[00:39:44] lo pueda hacer gestión.
+[00:39:46] Vale, podemos hacer...
+[00:39:48] Que le pueda dar acceso, que gestión sepa,
+[00:39:51] que tiene acceso a los que tiene cada uno.
+[00:39:53] Vale, que no tenga...
+[00:39:55] Eso se queda predeterminado.
+[00:39:57] Cada producción tiene acceso a esto.
+[00:40:00] Y siempre es lo mismo, no vas a tener acceso
+[00:40:03] unos días, unas cosas y otra vez esa otra.
+[00:40:05] Porque si no sales loco, sino cada vez
+[00:40:07] es un panel de control, siempre lo mismo.
+[00:40:09] Sí, pero es mejor que sea fijo, sí.
+[00:40:12] Sí, sí, sí.
+[00:40:14] Cuando lo sepas, seguro que lo queréis poner,
+[00:40:16] lo que no, pues es un estado por rol y por cesos.
+[00:40:18] De esta pestaña, con esto no queremos que se vea.
+[00:40:20] Eso es la foto que yo te transmití el otro día,
+[00:40:22] que quería transmitir y decir, no que sea esa estructura,
+[00:40:25] pero que sea esos datos a los que te naces.
+[00:40:28] Claro. No, no, a ver, realmente, esto, pues, como veis,
+[00:40:32] o sea, obviamente hemos cogido apuntes, lo haremos,
+[00:40:35] pero que entendáis también que esto hay que probarlo,
+[00:40:38] lo tenéis que ver, que os guste y tal,
+[00:40:40] y que son muchas cosas, ¿sabes? Es normal que...
+[00:40:42] que alguna cosa que ya es vuestro lo quiera mejorar y tal.
+[00:40:44] Eso no hay ningún problema, ¿vale?
+[00:40:46] Pero siempre lo que sea cosas que limitemos,
+[00:40:49] no hay ningún problema en cambiarlo o hacerlo más específico, etcétera.
+[00:40:53] Vale.
+[00:40:55] Vale, a ver, el calendario, voy a ir un poquito más rápido,
+[00:40:58] el calendario que le hemos hablado está clarísimo,
+[00:41:00] ¿vale? El tema de los permisos que también le hemos hablado, también, ¿vale?
+[00:41:04] Vale, historial de cambios de versiones de cada dato,
+[00:41:09] ¿quién, cuando, qué cambio? Vale.
+[00:41:12] En este punto, sí que es verdad que os tenemos que decir,
+[00:41:15] porque afecta al rendimiento de todas estas cosas,
+[00:41:18] que esto convendrías solamente hacerlo para cosas muy críticas.
+[00:41:22] Pero eso no me suena, tío.
+[00:41:25] No, pues, bueno, pues se le ha cogido mal, pues nada.
+[00:41:29] ¿Y esto no me cabe? Creo que sí que estaba en el...
+[00:41:32] Eso decíamos a... no lo sé, decir...
+[00:41:35] Ah, vale, eso no es... pero con la una o otra decisión,
+[00:41:38] se ha cerrado un evento. Vale.
+[00:41:40] Y el evento gestión dice que ya está cerrado
+[00:41:42] y alguien, luego mete un gasto sin avisar,
+[00:41:45] es decir, si el evento está cerrado, que si alguien mete algo,
+[00:41:48] que te avise decir, oye, que aquí tenías previsión
+[00:41:51] de que habíamos ganado un elemento de 5.000 euros,
+[00:41:54] que hemos metido un gasto de 6.000, estamos en pérdida de 1.000.
+[00:41:57] Que si hay una variación que se... que avisemos.
+[00:42:00] ¿Cómo se haces, alias, por correo?
+[00:42:03] No, una alerta. Por campanita.
+[00:42:05] Vale. La campanita de esas. Sí, por campanita.
+[00:42:08] Una notificación. Es decir, si gestión dice
+[00:42:10] que el evento está cerrado, está cerrado.
+[00:42:13] Y si luego, dentro de un mes, eso pasa,
+[00:42:15] viene alguien y dice,
+[00:42:17] ¡ahí van estas facturas! ¡Me he olvidado meterla!
+[00:42:19] ¡Para el armeto! Y aquí la desentera.
+[00:42:21] Vale, eso es que tiene más sentido.
+[00:42:24] ¿Quién, cuándo y qué cambio?
+[00:42:27] Vale. Ok.
+[00:42:31] ¿Registo incidencias en cómo hice la producción?
+[00:42:33] ¿Se lo haría? ¿Registo incidencias?
+[00:42:35] Esta parte sí que...
+[00:42:37] Incidencias me refiero a...
+[00:42:39] que haya un panel que pongo observaciones,
+[00:42:42] que si hay algo que ha salido mal en el evento,
+[00:42:44] pueda poner ahí.
+[00:42:46] El grupo llegó una hora tarde.
+[00:42:48] Paz, de unas en los eventos.
+[00:42:51] Para que luego, si queremos ver...
+[00:42:56] Yo no me acuerdo lo que pasó el año pasado,
+[00:42:58] pero me voy a la ficha y veo que quedaron contentos.
+[00:43:01] Pues sí o no, porque en ese evento también,
+[00:43:04] en esas observaciones, incidencias,
+[00:43:07] luego también hay un FIPA, que el departamento comercial
+[00:43:10] siempre llama a los concejales o alcaldeos,
+[00:43:12] ¡Oye, qué tal! ¿Qué os ha parecido?
+[00:43:14] Muy bien, pues pondremos el conozco.
+[00:43:16] El ha quedado muy contento,
+[00:43:18] pero el grupo llegó tarde.
+[00:43:20] El grupo tenía que tocar dos horas y ya está sólo una hora y media.
+[00:43:23] Vale, vale. Y así luego podéis ir buscando por eventos
+[00:43:26] o cualquier problema que haya habido.
+[00:43:28] ¿Pedido va a ser automático o ser herido?
+[00:43:30] Según el aforo del evento,
+[00:43:32] esto podemos poner una regla,
+[00:43:34] que también nos la tenéis que proporcionar a vosotros,
+[00:43:36] pero no habría ningún problema, no, Cris.
+[00:43:38] ¿Eso ya está? Ya está, ¿no? Vale.
+[00:43:40] Eso es un función del ECE
+[00:43:42] que os pasamos con las fórmulas.
+[00:43:44] Perfecto, pues.
+[00:43:46] Ah, pero sí, está,
+[00:43:48] pero habría que añadirle una función
+[00:43:50] porque muchas veces
+[00:43:52] ahora lo tenemos que te calcula todo automático.
+[00:43:54] Vale.
+[00:43:56] Pero no me deja la opción decir,
+[00:43:58] vale, pero voy a
+[00:44:00] añadir y a Barri les me hace cerveza
+[00:44:02] por lo que pueda pasar,
+[00:44:04] porque preveo que van a venir 100 invitados.
+[00:44:06] Vale.
+[00:44:08] Que nos pueda dejar añadir manualmente también.
+[00:44:10] Modificar la predicción.
+[00:44:12] Sí.
+[00:44:14] Sí.
+[00:44:16] Cierra mi sentido el evento con listado de eventos terminados.
+[00:44:18] Comprobar que el expediente
+[00:44:20] tiene toda la recomendación
+[00:44:22] antes de cerrarlo y listarlo de eventos terminados.
+[00:44:24] Vale.
+[00:44:26] Eso creo que está también.
+[00:44:28] Eso es cuando te metes
+[00:44:30] en el panel de seguimiento,
+[00:44:32] te dice por evento,
+[00:44:34] decir, completada cinco tareas de 30.
+[00:44:36] No se puede cerrar un evento
+[00:44:38] si no está completa de todas las tareas.
+[00:44:40] Vale.
+[00:44:42] Y luego puntos pendientes de la parte de decisión.
+[00:44:44] Creo que esto se refiere
+[00:44:46] más a la medida administrativa,
+[00:44:48] no tanto a nivel de supervisor.
+[00:44:50] Comprobar
+[00:44:52] que el expediente tiene toda la documentación.
+[00:44:54] Sí, bueno, es lo mismo.
+[00:44:56] Es decir, para que el expediente tenga toda la información
+[00:44:58] has tenido que rellenar todos los checks.
+[00:45:00] Si no los has rellenados, que algo falta.
+[00:45:02] Canto a nivel administrativo,
+[00:45:04] como de comercial, como estaría cada uno
+[00:45:06] de los que tiene sus checks.
+[00:45:08] Hay checks que marcamos
+[00:45:10] de decir si algo falta porque no está puesto.
+[00:45:12] Vale.
+[00:45:14] Ok.
+[00:45:16] Vale, luego puntos pendientes de la parte de 16.
+[00:45:18] Creo que estas son preguntas internas,
+[00:45:20] pero creo que más o menos están resuelta.
+[00:45:22] Estad porfa, Cris, si las puedes repasar tú.
+[00:45:24] Vale.
+[00:45:26] No sé, los puedes comentar ahora
+[00:45:28] por si te suena.
+[00:45:30] ¿No se han muerto los procesos de financiero?
+[00:45:32] Creo que son preguntas
+[00:45:38] que dicen del apartado 16.
+[00:45:40] A ver,
+[00:45:42] dos, si no me eran los
+[00:45:44] financieros. Tesorería, liquidez,
+[00:45:46] presupuestos, análisis de vento, rentabilidades,
+[00:45:48] viaciones. Eso es como el panel
+[00:45:50] de control a lo que tenía que tener acceso financiero.
+[00:45:52] Vale, eso es simplemente
+[00:45:54] los accesos, ¿no?
+[00:45:56] Sí, esos accesos. Vale, ok.
+[00:45:58] Vale, pues esto, vamos por aquí.
+[00:46:00] Vale, aquí ya entramos
+[00:46:02] en cosas pues que
+[00:46:04] tienen que haber ciertas limitaciones técnicas, por lo que hemos dicho
+[00:46:06] que es un tema de coste porque si no, a finales
+[00:46:08] todo se una locura, ¿vale?
+[00:46:10] Espediente por evento con sus datos,
+[00:46:12] contratos y documentos, ¿vale?
+[00:46:14] Un expediente único por evento, con código
+[00:46:16] cliente, recinto, fechas de montaje,
+[00:46:18] desmontaje, contraport, e-bar, responsables, documentos y estado.
+[00:46:20] Lleudo con límites, incluye 200 megabytes
+[00:46:22] de almacenamiento por evento, sólo que
+[00:46:24] de vez de imágenes comprimidas,
+[00:46:26] y de ahí se cobra parte. Esto es una referencia.
+[00:46:28] Lo que queremos decir es que
+[00:46:30] tiene que haber un límite, no se pueden colgar ahí de repente
+[00:46:32] 5 gigas de...
+[00:46:34] No, aquí, aquí os tenemos que pasar luego
+[00:46:36] que es una cosa que tenemos que
+[00:46:38] vincular, que es el
+[00:46:40] el departamento de marketing,
+[00:46:42] ¿vale?
+[00:46:44] No sé cómo hay que hacerlo, pero marketing
+[00:46:46] nosotros
+[00:46:48] trabajamos con una herramienta que es como
+[00:46:50] un programador de publicaciones.
+[00:46:52] ¿vale?
+[00:46:54] Entonces, claro, en ese programador
+[00:46:56] de publicaciones están suidos
+[00:46:58] que tienen muchísimo peso, porque hay vídeos,
+[00:47:00] hay imágenes de calidad que pesan, eso está fuera de
+[00:47:02] de R.P., pero
+[00:47:04] tiene que poder
+[00:47:06] coger información si es necesaria.
+[00:47:08] ¿vale?
+[00:47:11] Entonces, ¿cómo sería, o sea, sería conectar
+[00:47:13] a una herramienta como una nube
+[00:47:15] que tenéis vosotros para poder
+[00:47:17] o habría la posibilidad
+[00:47:19] de coger un evento y en ese evento
+[00:47:21] poner los enlaces de esa otra
+[00:47:23] herramienta que tenéis de los vídeos?
+[00:47:25] Yo creo que con los enlaces
+[00:47:27] es suficiente.
+[00:47:29] Realmente
+[00:47:31] más bien es al contrario, es decir,
+[00:47:33] es que los de marketing
+[00:47:35] se puedan conectar
+[00:47:37] al R.P.S.T., porque
+[00:47:39] ellos tienen que ver la venta
+[00:47:41] de entrada, si eso ya está hecho.
+[00:47:43] ¿Paraña esa, como se le llame
+[00:47:45] y le sacamos?
+[00:47:47] Claro, el tema es
+[00:47:49] que si tenéis un sitio
+[00:47:51] donde hay cosas almacenadas de mucha cantidad
+[00:47:53] y tal, el problema es que
+[00:47:55] almacenarlo en esta aplicación
+[00:47:57] porque no es su propósito, es como
+[00:47:59] muy caro.
+[00:48:01] Si hay otra posibilidad de que todo ese material
+[00:48:03] siga almacenado donde está
+[00:48:05] y en la herramienta del R.P.
+[00:48:07] pongamos los enlaces y cuando el comercial
+[00:48:09] acceda a la herramienta y clica en los enlaces
+[00:48:11] le rejale otro y ya está.
+[00:48:13] ¿Tá cual?
+[00:48:15] Es decir, que se quede donde almacenado donde está.
+[00:48:17] Vale.
+[00:48:19] Es que también eso
+[00:48:21] evitamos eso. No, porque eso pesa muchísimo.
+[00:48:23] Es una locura. Claro
+[00:48:25] y puede haber problemas de carga
+[00:48:27] de la aplicación y cosas más.
+[00:48:29] Aquí son los documentos,
+[00:48:31] contratos, facturas
+[00:48:33] básicas.
+[00:48:35] Vale.
+[00:48:37] Va a haber alguna foto
+[00:48:39] que hay que añadir, que eso creo que estaba dentro
+[00:48:41] de producción, es decir, de los montajes.
+[00:48:43] Pues hemos hecho un montaje
+[00:48:45] cuatro o cinco fotos seguramente ahí.
+[00:48:49] O ponemos los enlaces.
+[00:48:51] Pero eso no lleva por evento
+[00:48:53] más de 200 Mb.
+[00:48:55] Claro, no, pero lo digo también por si lo tenés.
+[00:48:57] ¿Qué es lo que tenéis?
+[00:48:59] Lo queréis tener todo compartimentado.
+[00:49:01] Gracias.
+[00:49:03] Amais.
+[00:49:05] ¿Qué haces?
+[00:49:07] ¿Cuánto ocupo una foto?
+[00:49:09] Depende de cómo está hecha.
+[00:49:11] Si es con un iPhone, es mega, seguro.
+[00:49:13] Si es con un iPhone, puede ser 20 Mb.
+[00:49:15] Es fácil.
+[00:49:17] ¿Ves? Una foto de 20 Mb. 500.
+[00:49:19] ¿Claro?
+[00:49:21] Hasta 200 por evento.
+[00:49:23] ¿De 20 fotos?
+[00:49:25] De todas formas.
+[00:49:27] Si donde tenéis almacenado el resto de cosas
+[00:49:29] lo almacenáis todo por tenerlo centralizado
+[00:49:31] y aquí ponéis los enlaces de todo.
+[00:49:33] Y así lo tenéis más fácil de acceder.
+[00:49:35] Pues hay que, si eso lo hacemos así,
+[00:49:37] hay que ver que eso sea fácil.
+[00:49:39] Vincular.
+[00:49:41] Sí, eso.
+[00:49:43] Lo subes a la nube, coges el link
+[00:49:45] de donde esté guardado y lo pegas aquí.
+[00:49:47] Y tu carpeta de link tal entras
+[00:49:49] y tienes toda la documentación.
+[00:49:51] El enlace.
+[00:49:53] Entonces, que lo subas un as,
+[00:49:55] que sean fotos por evento,
+[00:49:57] que lo vayan subiendo ahí y que tengas el acceso directo.
+[00:49:59] Sí, de todas maneras la información está en nuestro NAS.
+[00:50:01] Claro.
+[00:50:03] De hecho, no podemos facilitar más seguro.
+[00:50:05] Si salen as, podemos poner
+[00:50:07] que sea un botón para subir fotos
+[00:50:09] desde la plataforma, que se guarden en el NAS
+[00:50:11] y luego son simplemente enlazar
+[00:50:13] la lista.
+[00:50:15] Si está en OneDrive,
+[00:50:17] pregunto, ¿no hay problema tampoco?
+[00:50:19] Si, a ver, mientras pegáis el enlace.
+[00:50:21] Yo lo decía porque si sean en NAS,
+[00:50:23] si que la subida puede ser a través de la plataforma.
+[00:50:25] Yo creo que en el NAS
+[00:50:29] ya dijimos de trabajar con el NAS.
+[00:50:31] Sí.
+[00:50:33] Vale.
+[00:50:35] Vale.
+[00:50:37] Entonces, ¿se subiría a la plataforma?
+[00:50:39] Perdón, necesitaría guardando en el NAS.
+[00:50:41] Vale.
+[00:50:43] Vale, elitización y repositorio documental
+[00:50:45] de empresas, escrituras seguras, bigros procedimientos.
+[00:50:47] Yo, por mí,
+[00:50:49] me lo comento a tema legal.
+[00:50:51] Por todo lo que es documentación de la empresa,
+[00:50:53] mejor en servidor repuestro.
+[00:50:55] Parece bien también lo guardarían en el NAS,
+[00:50:57] pero lo podéis subir a través de nuestra aplicación
+[00:50:59] y que se enlace en el NAS
+[00:51:01] y desde la nuestra, aclicáis y os envíe.
+[00:51:03] Sí, sí, o que hay, como dices,
+[00:51:05] un enlace, pero que yo me refiero
+[00:51:07] para que desde el panel
+[00:51:09] de control, este puedas acceder a
+[00:51:11] exponer escritura y te lleva directamente
+[00:51:13] a la escritura, aunque sea común
+[00:51:15] un enlace de ir a donde está la escritura.
+[00:51:17] Claro, es ningún problema.
+[00:51:19] Lo que entra un poco el problema es tener que guardar una aplicación
+[00:51:21] porque estas aplicaciones están preparadas
+[00:51:23] más para procesar datos, no para guardar las nasancias
+[00:51:25] de datos, entonces si empiezas a meter ahí
+[00:51:27] 300 gigas la aplicación te va a ir bien.
+[00:51:29] Por los enlaces no vale.
+[00:51:31] Perfecto, entonces soluciona muchos problemas.
+[00:51:33] De las licitaciones
+[00:51:39] comentamos por qué muchas licitaciones
+[00:51:41] o subvenciones
+[00:51:43] que gestionamos
+[00:51:45] y que no lo tenemos en ningún sitio.
+[00:51:47] Mucha vez le pregunta a Miguel, oye
+[00:51:49] esa subvención es que tenemos por ahí, nos han concedido alguna.
+[00:51:51] Pues no lo sé, voy a mirar
+[00:51:53] y te tienes que poner a mirar si eso
+[00:51:55] pudiera haber un panel
+[00:51:57] algo donde podamos ver el estado pues
+[00:51:59] está concedido o está sin conceder
+[00:52:01] o se presentó tal vez y no nos han contestado.
+[00:52:03] Pero que sepamos un seguimiento.
+[00:52:05] Vale, vale.
+[00:52:07] Eso es sin problema.
+[00:52:09] Está satisfacción al cliente tras cada evento.
+[00:52:11] Eso sí, es un problema.
+[00:52:13] Eso ya está, es lo que hemos dicho antes
+[00:52:15] del apartado de incidencias
+[00:52:17] o salvaciones.
+[00:52:19] Vale, perfecto.
+[00:52:21] No es ni enviar correos ni nada, simplemente
+[00:52:23] incidencias internas.
+[00:52:25] Eso es que le mandamos un whatsapp
+[00:52:27] y te contesta y tú lo pones ahí.
+[00:52:29] Vale.
+[00:52:31] Prometecedión de ventas
+[00:52:33] a este sí que, límite que hay
+[00:52:35] es que dijimos que vamos a leer
+[00:52:37] la herramienta de ticket
+[00:52:39] y que es el que nos va a dar
+[00:52:41] la herramienta de ticket
+[00:52:43] VIP que es lo que hablábamos
+[00:52:45] y esto es sin problema.
+[00:52:47] Esto, crisis,
+[00:52:49] sin problema, ¿no?
+[00:52:51] La has podido ver.
+[00:52:53] Vale, perfecto.
+[00:52:55] Aquí hay otra implantación que hemos hecho ahora
+[00:52:57] que es
+[00:52:59] tanto para vender entrada a escopas,
+[00:53:01] es lo mismo como para vender copas.
+[00:53:03] Vale.
+[00:53:05] Puedes comprar las copas por anticipado,
+[00:53:07] lo único que las copas están dentro
+[00:53:09] es el mismo.
+[00:53:11] Vale.
+[00:53:13] Y esto como afectaría
+[00:53:15] por entender, o sea
+[00:53:19] me refiero a esta plataforma que le has integrado una manera
+[00:53:21] o...
+[00:53:23] Ah, a nosotros? Sí.
+[00:53:25] No, ya está hecho. Vale, vale, vale.
+[00:53:27] Simplemente que se pueda ver aquí
+[00:53:29] que coja los datos que sepamos lo que ha
+[00:53:31] vendido. Vale, y esa herramienta como se llama
+[00:53:33] o es atas del...
+[00:53:35] Es ticket VIP también. Ah, vale, que ya lo incluye ticket VIP
+[00:53:37] que es solamente para entrar. Vale, vale.
+[00:53:39] Perfecto, sin problema.
+[00:53:41] Vale, fichajes y personal.
+[00:53:43] De producción, estelería, hoja de ruta.
+[00:53:45] Creo que aquí
+[00:53:47] esto también está mal, es lo que hemos comentado,
+[00:53:49] que se pueda subir documentación
+[00:53:51] y... Sí, eso es lo que hemos dicho.
+[00:53:53] Que dentro del apartado de personal
+[00:53:55] que esté todo lo que tiene que ver con personal
+[00:53:57] pues los fichajes, los contratos
+[00:53:59] sus sueldos,
+[00:54:01] un nombre apellido, la cuenta de
+[00:54:03] ser la Seguridad Social. Perfecto.
+[00:54:05] Vale, pues eso está claro también.
+[00:54:07] Vale, para ver...
+[00:54:09] ¿Puedes bajar?
+[00:54:11] O sea, aquí solamente 20 megas
+[00:54:13] por trabajador.
+[00:54:15] No, no, esto es lo que hemos dicho, que si va
+[00:54:17] con el NAS, lo que queráis.
+[00:54:19] Era
+[00:54:21] porque realmente
+[00:54:23] los 20 megas eran porque eran sólo PDFs
+[00:54:25] y creíamos
+[00:54:27] que era otra cosa, creíamos que quería
+[00:54:29] subir en plan un PDF
+[00:54:31] con información del este, la formación,
+[00:54:33] todo el rollo, pero esto
+[00:54:35] si lo guardamos realmente en el NAS
+[00:54:37] no va a haber límite, simplemente creo.
+[00:54:39] Pero a ver, que creo que nos
+[00:54:41] nos estamos confundiendo.
+[00:54:43] Nosotros pensamos que esto lo puede guardar,
+[00:54:45] o sea, que tú lo
+[00:54:47] lo metes a través del ERP
+[00:54:49] pues si toques estar ahí yendo al NAS
+[00:54:51] y luego del NAS, metelo aquí.
+[00:54:53] No, no, a través del ERP, a través del ERP.
+[00:54:55] Lo que pasa es que lo metemos, la documentación
+[00:54:57] la metemos por aquí y ya luego
+[00:54:59] se guarda en el NAS y luego los
+[00:55:01] accesos van a través del NAS.
+[00:55:03] No van incluso a través de la aplicación
+[00:55:05] con el propio link de enlace.
+[00:55:07] Sí, pero bueno, que me refiero con el link
+[00:55:09] en la aplicación que te lleva al NAS
+[00:55:11] y lo coges. Ahí está.
+[00:55:13] Pero lo guarda la aplicación en el NAS, no lo
+[00:55:15] guardo yo. Claro, claro, todo automatizado.
+[00:55:17] Sí, sí, sí, no preocupéis.
+[00:55:19] Vale, vale, vale.
+[00:55:21] Entonces, vale,
+[00:55:23] este punto creo que
+[00:55:25] sí que es uno que tenemos que agarrar un poco
+[00:55:27] porque claro, herramientas de comercial y clientes,
+[00:55:29] oportunidades, por por tanto no sé cuántos, vale.
+[00:55:31] Este es uno de los que nos truco un poco porque, claro,
+[00:55:33] al final, este es un CRM, es una aplicación
+[00:55:35] completa nueva. Entonces,
+[00:55:37] vamos a desluzarlo, vamos
+[00:55:39] a entender lo que seguramente
+[00:55:41] tenemos conceptos diferentes o lo hemos
+[00:55:43] planteado, lo hemos entendido cosas diferentes
+[00:55:45] y vamos a ver hasta qué punto podemos llegar
+[00:55:47] y demás. Lo que entendí de este punto,
+[00:55:49] herramienta de comercial y oportunidades
+[00:55:51] propósito tal sería como una parte de
+[00:55:53] clientes y oportunidades con origen y estado
+[00:55:55] presupuestos sin crear evento, ofertas presentadas,
+[00:55:57] conversiones, estado con
+[00:55:59] convertir evento, motivo de pérdida, tasa de conversión,
+[00:56:01] listado de cachés,
+[00:56:03] claro, no sabemos hasta qué punto
+[00:56:07] esto lo podemos simplificar. Yo
+[00:56:09] sobre todo esto lo que quería trasladar es
+[00:56:11] para poder crear
+[00:56:13] un evento, primeramente
+[00:56:15] has tenido que poder hacer un presupuesto
+[00:56:17] no te contrata de si
+[00:56:19] me emitir un presupuesto.
+[00:56:21] Entonces, yo creo ese presupuesto y dónde lo guardo
+[00:56:23] si el evento no está creado.
+[00:56:25] Ah, pues no hay problema,
+[00:56:27] tiene que estar en algún sitio
+[00:56:29] donde yo pueda tener acceso para luego recuperarlo
+[00:56:31] y decir,
+[00:56:33] estos presupuestos son los que ha mandado
+[00:56:35] el invento, Susana, que es una de las
+[00:56:37] responsables comerciales
+[00:56:39] y ya dentro de su panel tiene que
+[00:56:41] saber los presupuestos que ha emitido
+[00:56:43] y los drafts entre comillas o presupuestos
+[00:56:45] que no ha llegado a emitir, vale.
+[00:56:47] Claro, si se lo han aceptado
+[00:56:49] pues imagino que habrá un botón
+[00:56:51] que le diga, presupuesto aceptado y eso
+[00:56:53] automáticamente se pasa al evento
+[00:56:55] y ya crea o no vas a volver a rellenar
+[00:56:57] otra vez el presupuesto.
+[00:56:59] Claro, eso es lo que te referías con este punto, entonces.
+[00:57:01] Ah, pues vale, pues
+[00:57:03] ha sido un problema de entendimiento, porque claro
+[00:57:05] nosotros con herramientas comerciales y tal
+[00:57:07] entendíamos un CRM completo, que es una herramienta
+[00:57:09] un ALECT 30.000 PABUS y tal.
+[00:57:11] No, no, yo me refería
+[00:57:13] que pueda
+[00:57:15] recuperar el presupuesto que has enviado.
+[00:57:17] Sí, eso por supuesto, faltaría más.
+[00:57:19] Y que aparezcan todo tipo de presupuesto
+[00:57:21] y ya no solamente, luego los ha
+[00:57:23] aceptado ni nada
+[00:57:25] para que podamos luego
+[00:57:27] ver todos los presupuestos
+[00:57:29] que se han enviado.
+[00:57:31] Cuantos se han aceptado, cuántos están pendientes
+[00:57:33] de revisión, que se pueda
+[00:57:35] deglosar
+[00:57:37] el estado del presupuesto.
+[00:57:39] Allá se mete y envía al año
+[00:57:41] me invento siempre presupuestos
+[00:57:43] y los Cinaíos lo he estado por supuesto
+[00:57:45] de lo acepte de chinchilla, de alicante, de Madrid
+[00:57:47] y tú los tienes ahí.
+[00:57:49] ¿Cuál es el aprobado? El de Madrid pues
+[00:57:51] ¿Qué pasas a aprobado
+[00:57:53] o a evento?
+[00:57:55] Porque
+[00:57:57] el tema de, dime que es el tema
+[00:57:59] de presupuestos, ya lo tenemos, algo similar
+[00:58:01] y demás.
+[00:58:03] Sí, lo que falta es el tema de draft.
+[00:58:05] Ah, vale, no es sin problema.
+[00:58:07] Vale, panel, vale, como el resto.
+[00:58:09] Vale, sin problema pues
+[00:58:11] pues yo creo que para este tipo
+[00:58:13] de cosas creo que la próxima vez
+[00:58:15] mejor nos reunimos en personal y idea.
+[00:58:17] Sí, todo esto yo creo que la mayoría ya está
+[00:58:19] más visual, es decir, ¿Cómo lo veo
+[00:58:21] yo luego en la plataforma?
+[00:58:23] ¿O cómo lo veo el comercial?
+[00:58:25] Eso es lo que queráis y lo adaptamos como os haga falta, faltaría más
+[00:58:27] y eso es lo que os dijimos y por supuesto sin
+[00:58:29] porcién. No, ningún problema.
+[00:58:31] Lo que pasa es que os pedimos un poco
+[00:58:33] de paciencia ahí porque claro
+[00:58:35] hay muchas cosas que hay que adaptar a vosotros
+[00:58:37] que hay que ver, hay que
+[00:58:39] pulir y demás.
+[00:58:41] Vale, presupuesto frente
+[00:58:43] a gasto real, esto sería de contabilidad ya
+[00:58:45] presupuesto frente a gasto real, cada factura
+[00:58:47] su evento y partida con aviso de desviación
+[00:58:49] esto ya está hecho, vale, lo de que ser.
+[00:58:51] Eso es lo mismo que del módulo general.
+[00:58:53] Sí, exacto, pero en contabilidad.
+[00:58:55] Vandeja central factor del Electoral Cerro
+[00:58:57] Vandeja de validación por departamento,
+[00:58:59] vale, esto es un poco lo que dijimos
+[00:59:01] de que lo único que
+[00:59:03] sí que comentamos en un inicio
+[00:59:05] que el tema de factura...
+[00:59:07] Espera, espera un momento.
+[00:59:09] En contabilidad me da igual
+[00:59:11] que en contabilidad, o sea,
+[00:59:13] o Miguel diga otra cosa
+[00:59:15] me saca que la... en contabilidad
+[00:59:17] va a haber siempre desviaciones porque
+[00:59:19] normalmente en la mayoría de los eventos
+[00:59:21] lo haces un presupuesto
+[00:59:23] y hay cosas que sepan de otra manera
+[00:59:25] pues no te vas a coincidir
+[00:59:27] yo lo que a mí me vale
+[00:59:29] es el evento completo, no la contabilidad
+[00:59:31] el evento completo. Vale.
+[00:59:33] O sea, esto fuera
+[00:59:35] se compara
+[00:59:37] con el evento, ¿no? Sí.
+[00:59:39] Porque no te va a dar, no va a tener
+[00:59:41] ninguna entidad aquí, claro. Arriba, Rafa
+[00:59:43] ha puesto en lo de...
+[00:59:45] Eso.
+[00:59:47] Ah, vale, desviaciones.
+[00:59:51] ¿Por qué va a dejar entrar? Vale, sí, perdón.
+[00:59:53] Claro, porque dijimos que aquí ya
+[00:59:55] en contabilidad ya llega la factura. Claro.
+[00:59:57] Revisada, si no...
+[00:59:59] si no...

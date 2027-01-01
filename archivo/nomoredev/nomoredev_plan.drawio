@@ -1,0 +1,107 @@
+<mxfile host="65bd71144e">
+    <diagram id="conectian-page" name="Conectian">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="CONECTIAN — Estructura" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="427" y="30" width="800" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="&quot;Te encontramos tus soluciones de IA o te convertimos en empresa AI First — Proveedores · Consultoría · Lo que necesites&quot;" style="text;html=1;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=13;fontStyle=2;" parent="1" vertex="1">
+                    <mxGeometry x="327" y="80" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="PAULA — 45%&#xa;&#xa;Crecimiento y contactos&#xa;Board: Idealista, Softonic&#xa;Inversores y ronda&#xa;&#xa;Comunicación: reunión semanal&#xa;No operativo directo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="200" width="280" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="RAFA — 45%&#xa;&#xa;Gestión de producto y equipo&#xa;Define qué construir&#xa;Habla con el equipo técnico&#xa;&#xa;NO toca: ventas, marketing,&#xa;financiación, operativo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="947" y="210" width="280" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="BOARD — 10%&#xa;&#xa;Fundador Idealista&#xa;Fundador Softonic&#xa;Advisors estratégicos&#xa;&#xa;Abren puertas a clientes&#xa;e inversores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="1170" y="770" width="220" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="EQUIPO TÉCNICO&#xa;&#xa;Christian — CTO&#xa;Miguel — Dev&#xa;&#xa;• Desarrollo del producto&#xa;• Arquitectura&#xa;• Reportan a Rafa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+                    <mxGeometry x="687" y="800" width="280" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="Gestiona" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" edge="1" parent="1" source="11" target="13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="CEO COMERCIAL&#xa;(por contratar)&#xa;&#xa;• Encontrar clientes&#xa;• Gestionar ronda de inversión&#xa;• Buffer entre Paula y Rafa&#xa;• Vende ambos productos&#xa;(Conectian + NoMoreDev)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="370" width="280" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="Instrucciones de producto" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="11" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="Reunión semanal solo dirección" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="10" target="11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="Reporta y filtra" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="20" target="10" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="450" y="470"/>
+                            <mxPoint x="450" y="370"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="40" value="REGLAS DE COMUNICACIÓN" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="800" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="• Paula → peticiones concretas, no lluvia de ideas&#xa;• Rafa → responde por escrito, no en llamadas no agendadas&#xa;• Todo operativo → pasa por el CEO comercial&#xa;• Rafa y Paula → solo reunión semanal de dirección&#xa;• Rafa no toca ventas, marketing ni financiación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="840" width="500" height="120" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="nomoredev-page" name="NoMoreDev">
+        <mxGraphModel dx="1218" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="NOMOREDEV — Estructura" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="427" y="30" width="800" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="Agentes IA que automatizan el flujo completo de una consultoría — Suscripción 1.000€/mes" style="text;html=1;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=13;fontStyle=2;" parent="1" vertex="1">
+                    <mxGeometry x="327" y="80" width="1000" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="RAFA — 30%&#xa;CEO NoMoreDev&#xa;&#xa;• Gestión de producto&#xa;• Gestión del equipo&#xa;• Define qué construir&#xa;&#xa;NO toca: ventas, marketing,&#xa;financiación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="200" width="250" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="CHRISTIAN — 30%&#xa;CTO&#xa;&#xa;• Desarrollo técnico&#xa;• Arquitectura&#xa;• Equipo de desarrollo&#xa;&#xa;Reunión diaria con Rafa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="1010" y="190" width="250" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="PAULA — 30%&#xa;Ecosistema y contactos&#xa;&#xa;• Board: Idealista, Softonic&#xa;• Acceso a inversores&#xa;• Red de clientes potenciales&#xa;&#xa;Vesting por hitos:&#xa;inversores, ronda, board" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="200" width="250" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="MIGUEL — 10%&#xa;Rol secundario&#xa;&#xa;• Contacto con clientes&#xa;• Validación de producto&#xa;• Product Owner" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="1000" y="490" width="250" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="CEO COMERCIAL COMPARTIDO&#xa;(mismo de Conectian)&#xa;&#xa;• Vende NoMoreDev a los contactos de Conectian&#xa;• Reporta a Rafa&#xa;• Filtra comunicación de Paula hacia Rafa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;verticalAlign=top;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="540" width="400" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="Reunión diaria" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="11" target="10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="Reunión semanal dirección" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="12" target="10" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="Instrucciones" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="10" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" value="Contactos y clientes" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="12" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" value="PROTECCIÓN SOCIETARIA" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="780" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="• Cláusula de no dilución del 5% para todos por igual&#xa;• Vesting de Paula por hitos (no por horas)&#xa;• Pacto de socios cuando haya tracción real" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="820" width="500" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="RELACIÓN CON CONECTIAN" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="780" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" value="• Conectian genera contactos → NoMoreDev los monetiza&#xa;• CEO comercial vende ambos productos&#xa;• Board de Paula abre puertas para los dos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="820" width="500" height="90" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

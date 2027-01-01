@@ -1,0 +1,196 @@
+<mxfile host="65bd71144e">
+    <diagram id="codeintime-conexiones" name="Red de Contactos">
+        <mxGraphModel dx="2071" dy="1696" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2800" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="t3" value="RED DE CONTACTOS · Codeintime" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="10" width="560" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg_t" value="LEYENDA" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="56" width="200" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg1" value="👤 Persona · Contacto / socio" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="78" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg_emp" value="👤 Empleado Codeintime" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="102" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg2" value="Oportunidad" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="126" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg3" value="Dinero ganado" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c47d;strokeColor=#38761d;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="150" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg4" value="Coste / baja probabilidad" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="174" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg5" value="Reserva / apagado / en pruebas" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;fontSize=11;dashed=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="198" width="190" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_yo" value="👤 Yo · Codeintime" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="1260" y="60" width="170" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_joan" value="👤 Joan · América — Scala Value&#xa;(ayuda a escalar empresas)&#xa;muy apagado · poco futuro" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;dashed=1;fontColor=#999999;" parent="1" vertex="1">
+                    <mxGeometry x="240" y="180" width="210" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_paula" value="👤 Paula&#xa;socia · negocio" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1315" y="184" width="150" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_ari" value="👤 Ari&#xa;proveedor" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="2280" y="184" width="130" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_gon" value="👤 Gonzalo&#xa;LinkedIn · devs LatAm&#xa;(baja probabilidad)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="2560" y="70" width="170" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_aws" value="AWS · 10.000 € en créditos&#xa;(nos los consigue Joan)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9ead3;strokeColor=#38761d;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="340" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_nuria" value="👤 Nuria · Conectian&#xa;2.000 $/mes — COSTE (pago)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="340" width="170" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_cred" value="Crediteame&#xa;(préstamos)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="340" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_juan" value="👤 Juan&#xa;monta empresas" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="520" y="340" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_conectian" value="Conectian (reserva)&#xa;socios 45% / 45% · board 10%&#xa;largo plazo · búsqueda de inversores" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="320" width="200" height="66" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_prov" value="2 proveedores entrando" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="760" y="460" width="200" height="42" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_ideal" value="Idealista · fundadores&#xa;BOARD de Conectian (10%)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="516" width="200" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_cursos" value="CURSOS&#xa;(línea de negocio)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="1060" y="322" width="200" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_ivan" value="👤 Iván&#xa;revende apps (producto)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="1485" y="335" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_appsmod" value="AQO Producciones, S.L. — GANADO&#xa;FIRMADO · CT-2026-062&#xa;49.265 € + 750 €/mes mant." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#93c47d;strokeColor=#38761d;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="1440" y="460" width="240" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_m1" value="M1 · Gestión Eventos&#xa;15.510 €" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9ead3;strokeColor=#38761d;" vertex="1" parent="1">
+                    <mxGeometry x="1350" y="580" width="140" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_m2" value="M2 · Facturas IA + A3&#xa;15.255 €" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9ead3;strokeColor=#38761d;" vertex="1" parent="1">
+                    <mxGeometry x="1505" y="580" width="140" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_m3" value="M3 · Chatbot de Voz&#xa;18.500 €&#xa;(no se realiza, en principio)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;dashed=1;fontColor=#999999;" vertex="1" parent="1">
+                    <mxGeometry x="1660" y="580" width="140" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_nmd" value="NoMoreDev&#xa;socios a partes iguales:&#xa;Paula · Christian · yo" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="1875" y="315" width="210" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_beta" value="Betatesters&#xa;(estado: en pruebas)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;dashed=1;" vertex="1" parent="1">
+                    <mxGeometry x="1885" y="450" width="190" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_chris" value="👤 Christian&#xa;CTO (empleado / socio)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                    <mxGeometry x="1885" y="508" width="190" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_miguel" value="👤 Miguel · técnico (empleado)&#xa;Conectian · Cursos" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                    <mxGeometry x="960" y="630" width="220" height="48" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_dani" value="👤 Dani&#xa;(empleado)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                    <mxGeometry x="1885" y="566" width="190" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_jovempa" value="Jovempa&#xa;(ir a evento a conocer gente)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="2160" y="335" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_padre" value="👤 Padre de Ari&#xa;NO quiere la app: quiere ser socio&#xa;y revenderla como comercial" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="2330" y="330" width="200" height="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_app" value="OPORTUNIDAD: socio comercial&#xa;revende la app · se lleva 30%" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="2335" y="470" width="190" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="r_yo" target="r_joan" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_r2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="r_yo" target="r_paula" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="r_yo" target="r_ari" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_r4" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#B85450;" parent="1" source="r_yo" target="r_gon" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_jaws" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_joan" target="r_aws">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_jnuria" value="te presentó a Nuria" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#B58A00;endArrow=open;" edge="1" parent="1" source="r_joan" target="r_nuria">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_jcred" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_joan" target="r_cred">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_jjuan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_joan" target="r_juan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_pcon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_paula" target="r_conectian">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cprov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_conectian" target="r_prov">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_cideal" value="board" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_conectian" target="r_ideal">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_migcon" value="técnico" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#D79B00;endArrow=open;opacity=60;fontColor=#B58A00;" edge="1" parent="1" source="r_miguel" target="r_conectian">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_pcursos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_paula" target="r_cursos">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_migcur" value="técnico" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#D79B00;endArrow=open;opacity=60;fontColor=#B58A00;" edge="1" parent="1" source="r_miguel" target="r_cursos">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_nuriacur" value="vende los cursos" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#6c8ebf;endArrow=open;opacity=70;fontColor=#6c8ebf;" edge="1" parent="1" source="r_nuria" target="r_cursos">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_pivan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_paula" target="r_ivan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_appsmod" value="idea de Iván: revender este producto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=2;" edge="1" parent="1" source="r_ivan" target="r_appsmod">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_appsmod" target="r_m1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_appsmod" target="r_m2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_m3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_appsmod" target="r_m3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_pnmd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_paula" target="r_nmd">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_nbeta" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_nmd" target="r_beta">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_nchris" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_nmd" target="r_chris">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ndani" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_nmd" target="r_dani">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_betaari" value="betatester" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;strokeColor=#B3B3B3;endArrow=open;opacity=60;fontColor=#999999;" edge="1" parent="1" source="r_beta" target="r_ari">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ajov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_ari" target="r_jovempa">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_apadre" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_ari" target="r_padre">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_rapp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="r_padre" target="r_app">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

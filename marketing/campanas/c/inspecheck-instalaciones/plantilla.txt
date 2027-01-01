@@ -1,0 +1,30 @@
+Asunto: Emisión de certificados de revisión en el momento
+Asunto: Digitalización de las revisiones periódicas
+Asunto: Las hojas de revisión en papel
+
+Buenos días:
+
+Cuando un técnico termina una revisión, lo habitual es que la hoja vuelva a
+oficina en papel y que alguien la traslade al sistema. El certificado para el
+cliente acaba emitiéndose varios días después.
+
+En Codeintime hemos desarrollado Inspecheck, un sistema en el que el técnico
+registra la revisión desde el móvil, en el propio emplazamiento: equipo, lista
+de comprobación que configuran ustedes, incidencias, fotografías y firma. El
+certificado se emite en el momento y queda registrado el histórico de cada
+equipo.
+
+¿Cuánto tarda hoy en salir un certificado desde que el técnico termina? Con ese
+dato les digo sin rodeos si esto les cambia algo.
+
+Quedo a su disposición.
+
+Un cordial saludo,
+
+Rafael Orti
+Codeintime
+codeintime.com
+Tel. 634 629 900
+
+Si prefieren no recibir más comunicaciones nuestras, respóndanme indicándolo y
+no volveré a escribirles.

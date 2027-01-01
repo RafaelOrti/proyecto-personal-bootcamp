@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Vigila el Gmail de Rafa y reenvía a Telegram los correos de ofertas
+de las plataformas freelance (Malt, Shakers, Lemon.io, Gun.io, Contra,
+freelancermap, LinkedIn). No marca nada como leído: rastrea el último UID
+procesado en un archivo de estado.
+"""
+import email
+import email.header
+import imaplib
+import json
+import os
+import re
+import time
+import urllib.parse
+import urllib.request
+
+IMAP_HOST = "imap.gmail.com"
+GMAIL_USER = os.environ["GMAIL_USER"]
+GMAIL_APP_PASSWORD = os.environ["GMAIL_APP_PASSWORD"]
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
+TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+POLL_SECONDS = int(os.environ.get("POLL_SECONDS", "300"))
+STATE_FILE = os.environ.get("STATE_FILE", "/data/state.json")
+
+# remitentes que interesan → etiqueta bonita
+PLATFORMS = {
+    # plataformas freelance (trabajo por objetivos por definición)
+    "malt.es": "Malt", "malt.com": "Malt",
+    "shakersworks.com": "Shakers",
+    "lemon.io": "Lemon.io",
+    "gun.io": "Gun.io",
+    "contra.com": "Contra",
+    "freelancermap": "freelancermap",
+    "toptal.com": "Toptal",
+    "upwork.com": "Upwork",
+    "fiverr.com": "Fiverr",
+    "workana.com": "Workana",
+    "twago.com": "twago",
+    "codeable.io": "Codeable",
+    "braintrust.com": "Braintrust",
+    "usebraintrust.com": "Braintrust",
+    "turing.com": "Turing",
+    "arc.dev": "Arc.dev",
+    "andela.com": "Andela",
+    "a.team": "A.Team",
+    "wellfound.com": "Wellfound",
+    "angel.co": "Wellfound",
+    "remote.com": "Remote.com",
+    "deel.com": "Deel",
+    # bolsas de empleo remoto
+    "linkedin.com": "LinkedIn",
+    "weworkremotely.com": "We Work Remotely",
+    "remoteok.com": "RemoteOK",
+    "remotive.com": "Remotive",
+    "himalayas.app": "Himalayas",
+    "jobicy.com": "Jobicy",
+    "workingnomads.com": "Working Nomads",
+    "infojobs.net": "InfoJobs",
+    "tecnoempleo.com": "Tecnoempleo",
+}
+
+# palabras que sugieren oferta/proyecto (si no, se ignora el correo, p. ej. newsletters)
+KEYWORDS = re.compile(
+    r"proyecto|project|oportunidad|opportunit|oferta|offer|mission|misi[oó]n"
+    r"|match|invitaci[oó]n|invitation|job|puesto|role|reto|propuesta|proposal"
+    r"|interested|interesado|contact|verif|confirm|welcome|bienvenid",
+    re.IGNORECASE,
+)
+
+
+def decode(value):
+    if not value:
+        return ""
+    parts = email.header.decode_header(value)
+    out = ""
+    for text, enc in parts:
+        out += text.decode(enc or "utf-8", "replace") if isinstance(text, bytes) else text
+    return out
+
+
+def telegram_send(text):
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
+    data = urllib.parse.urlencode(
+        {"chat_id": TELEGRAM_CHAT_ID, "text": text, "disable_web_page_preview": "true"}
+    ).encode()
+    urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
+
+
+def load_state():
+    try:
+        with open(STATE_FILE) as fh:
+            return json.load(fh)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {"last_uid": 0}
+
+
+def save_state(state):
+    os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
+    with open(STATE_FILE, "w") as fh:
+        json.dump(state, fh)
+
+
+def check_once(state):
+    box = imaplib.IMAP4_SSL(IMAP_HOST)
+    try:
+        box.login(GMAIL_USER, GMAIL_APP_PASSWORD)
+        box.select("INBOX", readonly=True)
+        last = state["last_uid"]
+        _, data = box.uid("search", None, f"UID {last + 1}:*")
+        uids = [int(u) for u in (data[0].split() if data and data[0] else []) if int(u) > last]
+        for uid in sorted(uids):
+            _, msg_data = box.uid("fetch", str(uid), "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT)])")
+            raw = b"".join(p[1] for p in msg_data if isinstance(p, tuple))
+            msg = email.message_from_bytes(raw)
+            sender = decode(msg.get("From", ""))
+            subject = decode(msg.get("Subject", ""))
+            platform = next((tag for dom, tag in PLATFORMS.items() if dom in sender.lower()), None)
+            if platform and KEYWORDS.search(subject + " " + sender):
+                telegram_send(f"💼 {platform}\n{subject}\n(de: {sender})")
+            state["last_uid"] = uid
+            save_state(state)
+    finally:
+        try:
+            box.logout()
+        except Exception:
+            pass
+
+
+def main():
+    state = load_state()
+    # primera pasada: no reenviar el histórico, solo situarse en el último correo
+    if state["last_uid"] == 0:
+        box = imaplib.IMAP4_SSL(IMAP_HOST)
+        box.login(GMAIL_USER, GMAIL_APP_PASSWORD)
+        box.select("INBOX", readonly=True)
+        _, data = box.uid("search", None, "ALL")
+        uids = data[0].split() if data and data[0] else []
+        state["last_uid"] = int(uids[-1]) if uids else 0
+        save_state(state)
+        box.logout()
+        telegram_send("🤖 Bot de ofertas activo. Te avisaré cuando llegue correo de Malt, Shakers, Lemon.io, Gun.io, Contra, freelancermap o LinkedIn.")
+    while True:
+        try:
+            check_once(state)
+        except Exception as exc:  # red caída, IMAP timeout… seguir intentando
+            print("error:", exc, flush=True)
+        time.sleep(POLL_SECONDS)
+
+
+if __name__ == "__main__":
+    main()

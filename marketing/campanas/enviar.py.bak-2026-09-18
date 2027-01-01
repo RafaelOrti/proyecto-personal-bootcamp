@@ -1,0 +1,393 @@
+#!/usr/bin/env python3
+"""
+Envío de campañas en frío — Codeintime.
+
+Por defecto NO envía nada: hay que pasar --enviar de forma explícita.
+
+    python3 enviar.py --lista                        # qué campañas hay y su estado
+    python3 enviar.py -c verifactu                   # simulacro
+    python3 enviar.py -c verifactu --enviar          # envía de verdad
+
+IMPORTANTE — el cupo diario es del BUZÓN, no de cada campaña.
+Todas las campañas salen desde rafael.oriol@codeintime.com, así que comparten
+un único tope al día. Si mandas 5 de cinco campañas distintas son 25 correos
+desde el mismo remitente y te cargas el calentamiento. El script lo controla
+solo: lleva la cuenta de lo enviado hoy sumando TODAS las campañas.
+
+Cada campaña vive en c/<nombre>/ con:
+    plantilla.txt   una o varias líneas "Asunto: ..." y debajo el cuerpo
+    lista.csv       nombre,empresa,email
+    enviados.log    lo genera el script; permite parar y reanudar
+
+bajas.txt es GLOBAL: quien esté ahí no recibe nada de ninguna campaña, nunca.
+"""
+
+import argparse
+import csv
+import pathlib
+import random
+import smtplib
+import ssl
+import subprocess
+import sys
+import time
+from datetime import datetime, date, timedelta
+from email.message import EmailMessage
+from email.utils import formatdate, make_msgid
+
+import respuestas
+
+BASE = pathlib.Path(__file__).parent
+CAMPANAS = BASE / 'c'
+CLAVE = pathlib.Path.home() / '.secrets' / 'zoho_smtp'
+
+REMITENTE = 'Rafael Orti <rafael.oriol@codeintime.com>'
+USUARIO_SMTP = 'rafael.oriol@codeintime.com'
+RESPUESTAS_A = 'info@codeintime.com'
+SERVIDOR, PUERTO = 'smtp.zoho.eu', 465
+
+# Calentamiento del buzón: tope diario TOTAL y espera entre envíos.
+CALENTAMIENTO = {
+    1: (5,  (8 * 60, 15 * 60)),
+    2: (10, (5 * 60, 10 * 60)),
+    3: (15, (4 * 60, 8 * 60)),
+    4: (25, (3 * 60, 8 * 60)),
+}
+
+HORA_INICIO, HORA_FIN = 8, 18
+DIAS_BUENOS = {1, 2, 3}  # martes, miércoles, jueves
+
+
+def campanas_existentes():
+    return sorted(d.name for d in CAMPANAS.iterdir() if d.is_dir())
+
+
+# Secuencia: días laborables que deben pasar antes de cada seguimiento.
+SEGUIMIENTOS = [('seguimiento-1.txt', 4), ('seguimiento-2.txt', 10)]
+
+
+def leer_log(ruta):
+    """Devuelve [(fecha, email, toque)] de un enviados.log.
+
+    Formato: fecha<TAB>email<TAB>toque. Las líneas antiguas sin toque se tratan
+    como toque 1.
+    """
+    if not ruta.exists():
+        return []
+    filas = []
+    for linea in ruta.read_text(encoding='utf-8').splitlines():
+        partes = linea.split('\t')
+        if len(partes) >= 2:
+            toque = int(partes[2]) if len(partes) > 2 and partes[2].strip().isdigit() else 1
+            filas.append((partes[0].strip()[:10], partes[1].strip().lower(), toque))
+    return filas
+
+
+def dias_laborables(desde, hasta):
+    d, n = desde, 0
+    while d < hasta:
+        d += timedelta(days=1)
+        if d.weekday() < 5:
+            n += 1
+    return n
+
+
+def seguimientos_pendientes(campana, respondieron):
+    """Quién toca que reciba el siguiente toque de la secuencia.
+
+    Devuelve [(email, nº de toque, archivo de plantilla)]. Si no se sabe quién
+    ha respondido (respondieron is None) devuelve lista vacía: más vale perder
+    un seguimiento que escribir otra vez a quien ya contestó.
+    """
+    if respondieron is None:
+        return []
+
+    dir_campana = CAMPANAS / campana
+    historial = leer_log(dir_campana / 'enviados.log')
+    if not historial:
+        return []
+
+    ultimo = {}
+    for fecha, email, toque in historial:
+        anterior = ultimo.get(email)
+        if not anterior or toque >= anterior[1]:
+            ultimo[email] = (fecha, toque)
+
+    hoy = date.today()
+    pendientes = []
+    for email, (fecha, toque) in ultimo.items():
+        if email in respondieron or toque > len(SEGUIMIENTOS):
+            continue
+        archivo, espera = SEGUIMIENTOS[toque - 1]
+        if not (dir_campana / archivo).exists():
+            continue
+        try:
+            enviado = date.fromisoformat(fecha)
+        except ValueError:
+            continue
+        if dias_laborables(enviado, hoy) >= espera:
+            pendientes.append((email, toque + 1, archivo))
+    return pendientes
+
+
+def enviados_hoy():
+    """Cuenta los correos ya enviados hoy sumando TODAS las campañas."""
+    hoy = date.today().isoformat()
+    return sum(1 for d in CAMPANAS.iterdir() if d.is_dir()
+               for f, _, _t in leer_log(d / 'enviados.log') if f == hoy)
+
+
+def todos_los_contactados():
+    """Emails ya escritos en cualquier campaña + bajas globales."""
+    fuera = set()
+    for d in CAMPANAS.iterdir():
+        if d.is_dir():
+            fuera.update(e for _, e, _t in leer_log(d / 'enviados.log'))
+    bajas = BASE / 'bajas.txt'
+    if bajas.exists():
+        for linea in bajas.read_text(encoding='utf-8').splitlines():
+            linea = linea.strip()
+            if linea and not linea.startswith('#'):
+                fuera.add(linea.lower())
+    return fuera
+
+
+def cargar_plantilla(campana):
+    ruta = CAMPANAS / campana / 'plantilla.txt'
+    if not ruta.exists():
+        sys.exit(f'Falta {ruta}')
+    lineas = ruta.read_text(encoding='utf-8').splitlines()
+    asuntos = []
+    while lineas and lineas[0].lower().startswith('asunto:'):
+        asuntos.append(lineas.pop(0).split(':', 1)[1].strip())
+    if not asuntos:
+        sys.exit(f'{ruta} debe empezar por al menos una línea "Asunto: ..."')
+    return asuntos, '\n'.join(lineas).strip() + '\n'
+
+
+def cargar_lista(campana):
+    ruta = CAMPANAS / campana / 'lista.csv'
+    if not ruta.exists():
+        return []
+    with ruta.open(encoding='utf-8') as f:
+        return [r for r in csv.DictReader(f) if r.get('email', '').strip()]
+
+
+def tiene_mx(email):
+    """Los rebotes duros queman la reputación más rápido que nada. Filtrar antes."""
+    dominio = email.rsplit('@', 1)[-1].strip().lower()
+    for tipo in ('MX', 'A'):
+        try:
+            r = subprocess.run(['dig', '+short', tipo, dominio],
+                               capture_output=True, text=True, timeout=10)
+            if r.stdout.strip():
+                return True
+        except Exception:
+            return True
+    return False
+
+
+def mostrar_estado():
+    hoy = enviados_hoy()
+    print(f'Enviados hoy desde el buzón: {hoy}\n')
+    print(f'{"campaña":28} {"lista":>6} {"enviados":>9} {"pendientes":>11}')
+    print('-' * 58)
+    fuera = todos_los_contactados()
+    for nombre in campanas_existentes():
+        lista = cargar_lista(nombre)
+        env = len(leer_log(CAMPANAS / nombre / 'enviados.log'))
+        pend = sum(1 for c in lista if c['email'].strip().lower() not in fuera)
+        aviso = '' if lista else '  (falta lista.csv)'
+        print(f'{nombre:28} {len(lista):>6} {env:>9} {pend:>11}{aviso}')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('-c', '--campana', help='nombre de la carpeta en c/')
+    ap.add_argument('--auto', action='store_true',
+                    help='elige campaña sola: la que menos se ha enviado con lista pendiente')
+    ap.add_argument('--lista', action='store_true', help='ver campañas y estado')
+    ap.add_argument('--semana', type=int, default=1, choices=[1, 2, 3, 4])
+    ap.add_argument('--max', type=int, help='tope para esta ejecución')
+    ap.add_argument('--enviar', action='store_true', help='enviar de verdad')
+    ap.add_argument('--ignorar-horario', action='store_true')
+    args = ap.parse_args()
+
+    if args.auto and not args.campana:
+        # Rotación: la campaña con pendientes que menos correos lleva enviados.
+        # Así ninguna se queda parada y no se agota una antes de empezar otra.
+        fuera = todos_los_contactados()
+        candidatas = []
+        for nombre in campanas_existentes():
+            pend = sum(1 for c in cargar_lista(nombre)
+                       if c['email'].strip().lower() not in fuera)
+            if pend:
+                candidatas.append((len(leer_log(CAMPANAS / nombre / 'enviados.log')),
+                                   nombre))
+        if not candidatas:
+            print('Nada que enviar: ninguna campaña tiene destinatarios pendientes.')
+            return
+        args.campana = min(candidatas)[1]
+        print(f'Modo automático: elegida "{args.campana}"\n')
+
+    if args.lista or not args.campana:
+        mostrar_estado()
+        if not args.campana:
+            print(f'\nCampañas: {", ".join(campanas_existentes())}')
+            print('Uso: python3 enviar.py -c <campaña> [--enviar]')
+            print('     python3 enviar.py --auto --enviar    (elige campaña sola)')
+        return
+
+    if args.campana not in campanas_existentes():
+        sys.exit(f'No existe "{args.campana}". Hay: {", ".join(campanas_existentes())}')
+
+    asuntos, cuerpo_base = cargar_plantilla(args.campana)
+    fuera = todos_los_contactados()
+
+    # Los seguimientos van primero: un contacto ya tocado vale más que uno nuevo.
+    respondieron = respuestas.quien_respondio()
+    if respondieron is None:
+        print('Aviso: no se puede saber quién ha respondido (IMAP desactivado).')
+        print('       No se envían seguimientos, solo primeros contactos.\n')
+    seguir = seguimientos_pendientes(args.campana, respondieron)
+
+    nuevos = [c for c in cargar_lista(args.campana)
+              if c['email'].strip().lower() not in fuera]
+
+    if not seguir and not nuevos:
+        print(f'{args.campana}: no hay nada pendiente.')
+        print(f'Rellena c/{args.campana}/lista.csv (columna email)')
+        return
+
+    # Cupo del buzón, compartido por todas las campañas.
+    tope_dia, (espera_min, espera_max) = CALENTAMIENTO[args.semana]
+    ya = enviados_hoy()
+    margen = max(0, tope_dia - ya)
+    if args.enviar and margen == 0:
+        sys.exit(f'Cupo diario agotado: {ya}/{tope_dia} enviados hoy desde el buzón '
+                 f'(sumando todas las campañas). Sigue mañana.')
+    tope = min(margen, args.max) if args.max else margen
+    if not args.enviar:
+        tope = args.max or tope_dia
+
+    # La tanda del dia: primero seguimientos, y se rellena con contactos nuevos.
+    tanda = [{'email': e, 'toque': n, 'archivo': a} for e, n, a in seguir][:tope]
+
+    if len(tanda) < tope and nuevos:
+        print('Comprobando dominios de destino...')
+        validos, malos = [], []
+        for c in nuevos[:(tope - len(tanda)) * 2]:
+            (validos if tiene_mx(c['email']) else malos).append(c)
+        if malos:
+            print(f'  {len(malos)} descartados, dominio inexistente:')
+            for c in malos:
+                print(f'    - {c["email"]}')
+        for c in validos[:tope - len(tanda)]:
+            tanda.append({'email': c['email'].strip(), 'toque': 1, 'archivo': None})
+    pendientes = tanda
+    if seguir:
+        print(f'  {min(len(seguir), tope)} seguimientos + '
+              f'{len([x for x in tanda if x["toque"] == 1])} primeros contactos')
+    print()
+
+    ahora = datetime.now()
+    if args.enviar and not args.ignorar_horario:
+        if not (ahora.weekday() < 5 and HORA_INICIO <= ahora.hour < HORA_FIN):
+            sys.exit(f'Fuera de horario ({ahora:%H:%M}, {ahora:%A}). De 8 a 18 entre '
+                     f'semana, o --ignorar-horario.')
+        if ahora.weekday() not in DIAS_BUENOS:
+            if args.auto:
+                # En automático no se fuerza: lunes y viernes no se envía y punto.
+                print(f'Hoy es {ahora:%A}. En automático solo se envía martes-jueves.')
+                return
+            print(f'Aviso: hoy es {ahora:%A}. Martes-jueves funciona mejor.\n')
+
+    print(f'Campaña   : {args.campana}')
+    print(f'Semana {args.semana}  · cupo del buzón {tope_dia}/día · ya enviados hoy: {ya}')
+    print(f'Esta tanda: {len(pendientes)}  · espera {espera_min//60}-{espera_max//60} min')
+    print(f'Modo      : {"ENVÍO REAL" if args.enviar else "SIMULACRO"}\n')
+
+    if not pendientes:
+        return
+
+    servidor = None
+    if args.enviar:
+        clave = CLAVE.read_text().strip()
+        servidor = smtplib.SMTP_SSL(SERVIDOR, PUERTO, timeout=30,
+                                    context=ssl.create_default_context())
+        servidor.login(USUARIO_SMTP, clave)
+
+    registro = (CAMPANAS / args.campana / 'enviados.log').open('a', encoding='utf-8')
+    try:
+        for i, contacto in enumerate(pendientes, 1):
+            destino = contacto['email'].strip()
+            toque = contacto['toque']
+
+            if contacto['archivo']:
+                # Seguimiento: su propia plantilla, con el asunto encadenado al
+                # correo anterior (Re:) para que caiga en el mismo hilo.
+                lineas = (CAMPANAS / args.campana / contacto['archivo']).read_text(
+                    encoding='utf-8').splitlines()
+                asuntos_s = []
+                while lineas and lineas[0].lower().startswith('asunto:'):
+                    asuntos_s.append(lineas.pop(0).split(':', 1)[1].strip())
+                asunto = (asuntos_s or ['Re: ' + asuntos[0]])[0]
+                cuerpo = '\n'.join(lineas).strip() + '\n'
+            else:
+                asunto = random.choice(asuntos)
+                cuerpo = cuerpo_base
+
+            # Ningún correo sale con un hueco sin rellenar tipo [nombre] o {nombre}.
+            for marca in ('[', '{'):
+                if marca in asunto or marca in cuerpo:
+                    sys.exit(f'ABORTADO: el texto para {destino} contiene "{marca}" '
+                             f'(un campo sin rellenar). Revisa plantilla.txt.')
+
+            if not args.enviar:
+                etiqueta = f'toque {toque}' if toque > 1 else 'primer contacto'
+                print(f'[{i}/{len(pendientes)}] {destino}  ({etiqueta})\n    Asunto: {asunto}')
+                print('    ' + cuerpo.strip().replace('\n', '\n    ')[:300] + '\n')
+                continue
+
+            msg = EmailMessage()
+            msg['From'] = REMITENTE
+            msg['To'] = destino
+            msg['Reply-To'] = RESPUESTAS_A
+            msg['Subject'] = asunto
+            msg['Date'] = formatdate(localtime=True)
+            msg['Message-ID'] = make_msgid(domain='codeintime.com')
+            msg.set_content(cuerpo)
+
+            try:
+                servidor.send_message(msg)
+            except smtplib.SMTPServerDisconnected:
+                servidor = smtplib.SMTP_SSL(SERVIDOR, PUERTO, timeout=30,
+                                            context=ssl.create_default_context())
+                servidor.login(USUARIO_SMTP, CLAVE.read_text().strip())
+                servidor.send_message(msg)
+
+            registro.write(f'{datetime.now():%Y-%m-%d %H:%M}\t{destino}\t{toque}\n')
+            registro.flush()
+            etiqueta = f'toque {toque}' if toque > 1 else 'primer contacto'
+            print(f'[{i}/{len(pendientes)}] enviado a {destino} ({etiqueta})')
+
+            if i < len(pendientes):
+                espera = random.randint(espera_min, espera_max)
+                print(f'    siguiente sobre las '
+                      f'{datetime.fromtimestamp(time.time() + espera):%H:%M}')
+                time.sleep(espera)
+    except KeyboardInterrupt:
+        print('\nCortado. Lo enviado queda registrado; al relanzar sigue donde iba.')
+    finally:
+        registro.close()
+        if servidor:
+            try:
+                servidor.quit()
+            except Exception:
+                pass
+
+    print('\nTanda terminada.' if args.enviar else 'Simulacro. Añade --enviar para enviar.')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,10 @@
+#!/bin/bash
+# Marca que alguien ha revisado los buzones (info@ y rafael.oriol@) y que
+# respondidos.txt está al día. Sin esto, sin IMAP, no salen seguimientos.
+#   ./revisado                      (solo marca la revisión)
+#   ./revisado correo@x.com ...     (además apunta a quien ha respondido)
+cd "$(dirname "$0")" || exit 1
+[ -f respondidos.txt ] || printf '# Direcciones que ya han respondido: no reciben seguimientos.\n# Se actualiza a mano tras mirar el webmail (./revisado, ./respondio).\n' > respondidos.txt
+[ $# -gt 0 ] && ./respondio "$@"
+touch respondidos.txt
+echo "Revisión marcada: $(date '+%F %H:%M'). Seguimientos permitidos durante 4 días."

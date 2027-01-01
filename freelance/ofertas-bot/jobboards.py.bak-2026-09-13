@@ -1,0 +1,265 @@
+#!/usr/bin/env python3
+"""Vigila portales de empleo remoto y manda las ofertas que encajan a Telegram.
+
+Fuentes (todas públicas, sin login):
+  - RemoteOK        https://remoteok.com/api
+  - Remotive        https://remotive.com/api/remote-jobs
+  - We Work Remotely (RSS de programación)
+  - Jobicy          https://jobicy.com/api/v2/remote-jobs
+  - LinkedIn Jobs   endpoint guest (ofertas remotas últimas 24 h)
+
+Filtra por el perfil de Rafa (full stack React/Node/TS + IA/CV) y descarta
+ofertas restringidas a US/Canadá. Dedup por id en archivo de estado.
+"""
+import html
+import json
+import os
+import re
+import time
+import urllib.parse
+import urllib.request
+
+TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
+TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+POLL_SECONDS = int(os.environ.get("JOBBOARDS_POLL_SECONDS", "3600"))
+STATE_FILE = os.environ.get("JOBBOARDS_STATE_FILE", "/data/jobboards_state.json")
+MAX_SENDS_PER_CYCLE = int(os.environ.get("MAX_SENDS_PER_CYCLE", "10"))
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+
+# lo que encaja con el perfil (título o tags)
+INCLUDE = re.compile(
+    r"react|node|typescript|javascript|python|full.?stack|back.?end|front.?end"
+    r"|machine.?learning|\bml\b|\bai\b|artificial intelligence|computer.?vision"
+    r"|fastapi|django|mern|mongodb|llm|deep.?learning|software (engineer|developer)",
+    re.IGNORECASE,
+)
+# títulos que no interesan aunque casen (otros stacks/roles)
+EXCLUDE_TITLE = re.compile(
+    r"\bwordpress\b|\bphp\b|\bruby\b|\brails\b|\.net\b|\bc#|\bjava\b(?!script)"
+    r"|\bandroid\b|\bios\b|\bflutter\b|salesforce|\bsap\b|recruiter|marketing"
+    r"|\bqa\b|\btester\b|customer support|game\b",
+    re.IGNORECASE,
+)
+# regiones incompatibles (fuera de Europa y sin mención a Europa/mundo)
+US_ONLY = re.compile(r"\b(usa?|u\.s\.|united states|canada|americas?|latam|asia|oceania|africa)\b(?:\s*only)?", re.IGNORECASE)
+EU_OK = re.compile(r"worldwide|anywhere|global|europe|emea|spain|españa|cet|utc|international|remote", re.IGNORECASE)
+
+
+def fetch(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def region_ok(location):
+    """True si la oferta no está restringida a América."""
+    if not location or EU_OK.search(location):
+        return True
+    return not US_ONLY.search(location)
+
+
+def matches(title, tags=""):
+    text = f"{title} {tags}"
+    return INCLUDE.search(text) and not EXCLUDE_TITLE.search(title)
+
+
+def job(source, jid, title, company, location, url, salary=""):
+    return {
+        "id": f"{source}:{jid}",
+        "source": source,
+        "title": title.strip(),
+        "company": company.strip(),
+        "location": (location or "").strip(),
+        "url": url,
+        "salary": (salary or "").strip(),
+    }
+
+
+def src_remoteok():
+    data = json.loads(fetch("https://remoteok.com/api"))
+    out = []
+    for item in data:
+        if not isinstance(item, dict) or "id" not in item:
+            continue  # el primer elemento es un aviso legal
+        title = item.get("position") or ""
+        tags = " ".join(item.get("tags") or [])
+        loc = item.get("location") or ""
+        if matches(title, tags) and region_ok(loc):
+            salary = ""
+            if item.get("salary_min"):
+                salary = f"${item['salary_min']//1000}k–{(item.get('salary_max') or 0)//1000}k"
+            out.append(job("RemoteOK", item["id"], title, item.get("company") or "?", loc,
+                           item.get("url") or f"https://remoteok.com/l/{item['id']}", salary))
+    return out
+
+
+def src_remotive():
+    data = json.loads(fetch("https://remotive.com/api/remote-jobs?category=software-dev&limit=100"))
+    out = []
+    for item in data.get("jobs", []):
+        title = item.get("title") or ""
+        loc = item.get("candidate_required_location") or ""
+        if matches(title, " ".join(item.get("tags") or [])) and region_ok(loc):
+            out.append(job("Remotive", item["id"], title, item.get("company_name") or "?", loc,
+                           item.get("url") or "", item.get("salary") or ""))
+    return out
+
+
+def src_wwr():
+    xml = fetch("https://weworkremotely.com/categories/remote-programming-jobs.rss")
+    out = []
+    for m in re.finditer(r"<item>(.*?)</item>", xml, re.DOTALL):
+        block = m.group(1)
+        title_m = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", block, re.DOTALL)
+        link_m = re.search(r"<link>(.*?)</link>", block)
+        region_m = re.search(r"<region>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</region>", block, re.DOTALL)
+        if not title_m or not link_m:
+            continue
+        raw = html.unescape(title_m.group(1)).strip()
+        company, _, title = raw.partition(":")
+        if not title:
+            title, company = raw, "?"
+        region = html.unescape(region_m.group(1)) if region_m else ""
+        link = link_m.group(1).strip()
+        if matches(title) and region_ok(region):
+            out.append(job("WWR", link.rstrip("/").rsplit("/", 1)[-1], title, company, region, link))
+    return out
+
+
+def src_jobicy():
+    data = json.loads(fetch("https://jobicy.com/api/v2/remote-jobs?count=50&industry=dev"))
+    out = []
+    for item in data.get("jobs", []):
+        title = item.get("jobTitle") or ""
+        loc = item.get("jobGeo") or ""
+        if matches(title, " ".join(item.get("jobIndustry") or [])) and region_ok(loc):
+            salary = ""
+            if item.get("annualSalaryMin"):
+                salary = f"{item['annualSalaryMin']//1000}k–{(item.get('annualSalaryMax') or 0)//1000}k {item.get('salaryCurrency') or ''}"
+            out.append(job("Jobicy", item["id"], title, item.get("companyName") or "?", loc,
+                           item.get("url") or "", salary))
+    return out
+
+
+LINKEDIN_QUERIES = [
+    "full stack developer",
+    "react node developer",
+    "machine learning engineer",
+]
+
+
+def src_linkedin():
+    """Ofertas públicas de LinkedIn (guest, sin login): remotas, últimas 24 h, UE."""
+    out = []
+    for query in LINKEDIN_QUERIES:
+        params = urllib.parse.urlencode({
+            "keywords": query,
+            "location": "European Union",
+            "f_WT": "2",        # remote
+            "f_TPR": "r86400",  # últimas 24 h
+            "start": "0",
+        })
+        try:
+            page = fetch(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{params}")
+        except Exception as exc:
+            print(f"linkedin ({query}): {exc}", flush=True)
+            continue
+        for card in re.finditer(r'<div class="base-card[^"]*"(.*?)(?=<div class="base-card|\Z)', page, re.DOTALL):
+            block = card.group(1)
+            link_m = re.search(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"]+)"', block)
+            title_m = re.search(r'<span class="sr-only">\s*(.*?)\s*</span>', block, re.DOTALL)
+            comp_m = re.search(r'base-search-card__subtitle[^>]*>\s*(?:<a[^>]*>)?\s*(.*?)\s*<', block, re.DOTALL)
+            loc_m = re.search(r'job-search-card__location[^>]*>\s*(.*?)\s*<', block, re.DOTALL)
+            if not link_m or not title_m:
+                continue
+            url = link_m.group(1).split("?")[0]
+            jid_m = re.search(r"/jobs/view/[^/]*?(\d{8,})", url)
+            jid = jid_m.group(1) if jid_m else url
+            title = html.unescape(title_m.group(1))
+            if matches(title):
+                out.append(job("LinkedIn", jid, title,
+                               html.unescape(comp_m.group(1)) if comp_m else "?",
+                               html.unescape(loc_m.group(1)) if loc_m else "", url))
+        time.sleep(3)
+    return out
+
+
+SOURCES = [src_remoteok, src_remotive, src_wwr, src_jobicy, src_linkedin]
+
+
+def telegram_send(text):
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
+    data = urllib.parse.urlencode(
+        {"chat_id": TELEGRAM_CHAT_ID, "text": text, "disable_web_page_preview": "true"}
+    ).encode()
+    urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
+
+
+def load_state():
+    try:
+        with open(STATE_FILE) as fh:
+            state = json.load(fh)
+        if "seen" not in state:
+            raise ValueError("estado ajeno o corrupto")
+        return state
+    except (FileNotFoundError, json.JSONDecodeError, ValueError):
+        return {"seen": [], "first_run": True}
+
+
+def save_state(state):
+    os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
+    state["seen"] = state["seen"][-5000:]
+    with open(STATE_FILE, "w") as fh:
+        json.dump(state, fh)
+
+
+def format_job(j):
+    icon = {"LinkedIn": "🔗", "RemoteOK": "🌍", "Remotive": "🛰", "WWR": "📡", "Jobicy": "🧭"}.get(j["source"], "💼")
+    lines = [f"{icon} {j['source']}", f"{j['title']} — {j['company']}"]
+    extra = " · ".join(x for x in (j["location"], j["salary"]) if x)
+    if extra:
+        lines.append(extra)
+    lines.append(j["url"])
+    return "\n".join(lines)
+
+
+def check_once(state):
+    jobs = []
+    for src in SOURCES:
+        try:
+            jobs.extend(src())
+        except Exception as exc:
+            print(f"{src.__name__}: {exc}", flush=True)
+    seen = set(state["seen"])
+    fresh = [j for j in jobs if j["id"] not in seen]
+    first_run = state.pop("first_run", False)
+    to_send = fresh[: (5 if first_run else MAX_SENDS_PER_CYCLE)]
+    for j in to_send:
+        try:
+            telegram_send(format_job(j))
+            time.sleep(1)
+        except Exception as exc:
+            print(f"telegram: {exc}", flush=True)
+    state["seen"].extend(j["id"] for j in fresh)
+    save_state(state)
+    print(f"ciclo: {len(jobs)} matches, {len(fresh)} nuevas, {len(to_send)} enviadas", flush=True)
+
+
+def main():
+    state = load_state()
+    if state.get("first_run"):
+        telegram_send(
+            "🤖 Bot de portales activo. Vigilo RemoteOK, Remotive, We Work Remotely, "
+            "Jobicy y LinkedIn Jobs (ofertas remotas que encajan con tu perfil)."
+        )
+    while True:
+        try:
+            check_once(state)
+        except Exception as exc:
+            print("error:", exc, flush=True)
+        time.sleep(POLL_SECONDS)
+
+
+if __name__ == "__main__":
+    main()

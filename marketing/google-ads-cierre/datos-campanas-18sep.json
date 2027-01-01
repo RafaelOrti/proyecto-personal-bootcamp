@@ -1,0 +1,83 @@
+{
+  "fecha_cierre": "2026-09-18",
+  "cuenta": "162-251-8917",
+  "estado": "las tres campanas EN PAUSA (no eliminadas): estructura, palabras clave y negativas intactas",
+  "motivo": "Rafa decide invertir en comerciales en lugar de en anuncios",
+  "totales": {
+    "impresiones": 1368,
+    "clics": 53,
+    "ctr": "3,87 %",
+    "cpc_medio": "1,72 EUR",
+    "gasto": "91,08 EUR",
+    "presupuestado": "3000 EUR",
+    "conversiones": 0,
+    "formularios": 0
+  },
+  "campanas": {
+    "RRHH - Busqueda - ES": {
+      "presupuesto_total": "1000 EUR (bajado de 1700 el 16-sep)",
+      "fechas": "15 sep - 4 dic",
+      "dias_activa": 4,
+      "impresiones": 682,
+      "clics": 22,
+      "ctr": "3,23 %",
+      "cpc": "1,47 EUR",
+      "gasto": "32,35 EUR",
+      "conversiones": 0,
+      "grupos": ["RRHH - A medida"],
+      "kw_activas": 35,
+      "kw_pausadas": 8,
+      "negativas": 101,
+      "eficacia_anuncio": "Baja (quedo sin mejorar)"
+    },
+    "Verifactu - Busqueda - ES": {
+      "presupuesto_total": "1000 EUR",
+      "fechas": "14 sep - 12 dic",
+      "dias_activa": 5,
+      "impresiones": 301,
+      "clics": 19,
+      "ctr": "6,31 %",
+      "cpc": "1,74 EUR",
+      "gasto": "33,10 EUR",
+      "conversiones": 0,
+      "grupos": ["Campana"],
+      "negativas": 175,
+      "eficacia_anuncio": "Media",
+      "nota": "mejor CTR de las tres; unico producto con fecha legal forzosa (1-ene-2027 sociedades, 1-jul-2027 autonomos)"
+    },
+    "Facturas - Busqueda - ES": {
+      "presupuesto_total": "300 EUR (bajado de 1000 el 14-sep)",
+      "fechas": "9 sep - 31 oct",
+      "dias_activa": 10,
+      "impresiones": 385,
+      "clics": 12,
+      "ctr": "3,12 %",
+      "cpc": "2,14 EUR",
+      "gasto": "25,63 EUR",
+      "conversiones": 0,
+      "grupos": ["Grupo de anuncios 1", "Facturas - Herramienta", "Facturas - IA"],
+      "kw_activas": 55,
+      "negativas": 130,
+      "eficacia_anuncio": "Buena",
+      "nota": "mercado mas pequeno de los tres: 890 busquedas comerciales/mes frente a 37.630 de RRHH"
+    }
+  },
+  "mercado_planificador_14sep": {
+    "RRHH / control horario": {"busquedas_comerciales_mes": 37630, "al_dia": 1254},
+    "Facturas / OCR contable": {"busquedas_comerciales_mes": 890, "al_dia": 30}
+  },
+  "web": {
+    "lcp_movil_4g_lento_cpu4x_ms": 834,
+    "cls": 0,
+    "interaccion_mas_lenta_ms": 48,
+    "visitas_desde_anuncios": 65,
+    "vieron_formulario": 30,
+    "escribieron_en_el": 0,
+    "movil_pct": 94,
+    "mediana_permanencia_s": 5,
+    "scroll_medio_pct": 8,
+    "se_van_en_primera_pantalla_pct": 67
+  },
+  "etiqueta_conversion": "AW-18432025507 (instalada y verificada de punta a punta el 15-sep)",
+  "como_reactivar": "Chrome con perfil copiado + --password-store=gnome-libsecret + copiar el directorio Network/ entero. Ver INFORME.md seccion 6."
+}

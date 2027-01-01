@@ -1,0 +1,6 @@
+# APLICADO el 29-dic-2026 con DMARC en p=none (no p=quarantine). MX de Zoho retirados.
+# Subdominio de campanas news.tecnicode.com: 3 CNAME de DKIM (los da desplegar.sh), MX 10 mail.tecnicode.com y TXT v=spf1 include:amazonses.com ~all
+; tecnicode.com - FASE 2: EL CAMBIO. Antes hay que BORRAR los MX y el SPF actuales.
+tecnicode.com. 300 IN MX 10 mail.tecnicode.com.
+tecnicode.com. 300 IN TXT "v=spf1 mx include:amazonses.com ~all"
+_dmarc.tecnicode.com. 300 IN TXT "v=DMARC1; p=quarantine; rua=mailto:info@tecnicode.com"

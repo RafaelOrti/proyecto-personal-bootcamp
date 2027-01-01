@@ -1,0 +1,4 @@
+  🔴 Grabando micrófono y altavoces. Avisa al empezar de que la reunión se graba.
+     Para terminar: Ctrl+C (o se para sola a los 0.3 min)
+  Audio: /home/rafa/empresa/datos/prueba-empresa-1/reuniones/2026-10-27-2223-reuni-n-con-morel.mp3
+  [aviso] 🎙️ Reunión grabada: 2026-10-27-2223-reuni-n-con-morel.mp3. Para transcribirla: ./install.sh --reuniones y ./empresa transcribir

@@ -1,0 +1,13 @@
+# Bot de ofertas freelance → Telegram.
+# Puede desplegarse solo (docker compose up -d) o añadirse como servicio
+# al docker-compose.prod.yml de forja-imperio en el EC2.
+services:
+  ofertas-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ofertas-bot-data:/data
+
+volumes:
+  ofertas-bot-data:

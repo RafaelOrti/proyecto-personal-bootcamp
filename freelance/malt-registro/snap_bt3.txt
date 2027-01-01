@@ -1,0 +1,19 @@
+uid=104_0 RootWebArea "Braintrust | Welcome" url="https://app.usebraintrust.com/talent/dashboard/welcome/"
+  uid=105_0 generic
+  uid=105_1 dialog focusable focused modal
+    uid=105_2 button "Close modal"
+    uid=105_3 image "Email" url="https://d1m1s6un1a8qgj.cloudfront.net/static/onboarding/mail.svg"
+    uid=105_4 heading "Click the link in your email!" level="1"
+    uid=105_5 StaticText "Click the link in the email we just sent to"
+    uid=105_6 StaticText " "
+    uid=105_7 StaticText "rafaeloriolorticarrio@gmail.com"
+    uid=105_8 LineBreak "
+"
+    uid=105_9 StaticText "to verify your new Braintrust account. If you don’t see an email within 15 minutes,"
+    uid=105_10 LineBreak "
+"
+    uid=105_11 StaticText "check your spam folder or try to"
+    uid=105_12 button "resend the email"
+    uid=105_13 StaticText "."
+  uid=105_14 generic
+  uid=105_15 IframePresentational "reCAPTCHA"

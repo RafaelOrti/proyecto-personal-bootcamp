@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "lotea",
+  "imgs": [
+   "final/lotea-1.png",
+   "final/lotea-2.png",
+   "final/lotea-3.png"
+  ],
+  "texto": "Software industrial: de qué está hecho cada producto y a qué cliente ha ido\n\nInventario de fábrica con lotes, números de serie y genealogía.\n\n🔎 Genealogía del lote en un clic: hacia atrás, materias primas y proveedores; hacia delante, productos y clientes.\n\n📥 Entradas de proveedor con su lote, su caducidad y su certificado de calidad.\n\n🏭 Órdenes de fabricación con consumo por lote y bloqueo automático de los lotes caducados.\n\n📱 Inventario con lector desde el móvil o la PDA.\n\n🌳 Origen EUDR por lote: parcelas sobre mapa satélite y declaración de diligencia debida.\n\n¿Cuánto tardas en saber qué lote de materia prima lleva un producto reclamado?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Trazabilidad #EUDR #Fabricación #Velmek"
+ },
+ {
+  "slug": "ofertec",
+  "imgs": [
+   "final/ofertec-1.png",
+   "final/ofertec-2.png",
+   "final/ofertec-3.png"
+  ],
+  "texto": "Software industrial: ofertas técnicas en horas, no en días\n\nPara fabricantes de equipos a medida, ingenierías e instaladoras.\n\n📎 Lee el correo, los planos y las listas de equipos, y saca partidas y cantidades con su cita.\n\n🔁 Busca las tres ofertas más parecidas del histórico, con su precio y si se ganaron o se perdieron.\n\n🧮 Pone el precio con la tarifa vigente del proveedor y tu margen objetivo.\n\n📄 Oferta técnica y económica con tu plantilla, en Word y PDF, en el idioma del cliente.\n\n📈 Seguimiento de cada oferta y previsión de ventas.\n\n¿Cuántas peticiones de oferta esperan días a que un técnico las estudie?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #OfertasTécnicas #Ingeniería #InteligenciaArtificial #Velmek"
+ },
+ {
+  "slug": "conformia",
+  "imgs": [
+   "final/conformia-1.png",
+   "final/conformia-2.png",
+   "final/conformia-3.png"
+  ],
+  "texto": "Software industrial: el expediente técnico y el marcado CE de cada máquina, al día\n\nPara fabricantes de maquinaria y equipos que exportan.\n\n📁 Expediente técnico por modelo y variante, con versiones y vínculo a cada número de serie.\n\n🛡️ Evaluación de riesgos guiada, con un borrador de IA que revisa una persona.\n\n✅ Requisitos esenciales con evidencias: la IA lee la memoria técnica y propone la cita.\n\n📜 Declaración UE de conformidad en cinco lenguas y placa de características con marcado CE y QR.\n\n📲 Instrucciones digitales por QR, por número de serie.\n\n¿Tu expediente técnico vive en carpetas que nadie relaciona con los números de serie?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #MarcadoCE #Maquinaria #Ciberseguridad #Velmek"
+ },
+ {
+  "slug": "carbonia",
+  "imgs": [
+   "final/carbonia-1.png",
+   "final/carbonia-2.png",
+   "final/carbonia-3.png"
+  ],
+  "texto": "Software industrial: el CBAM de tus importaciones, calculado y declarado\n\nPara importadores de acero, hierro, aluminio, cemento o fertilizantes, y para sus transitarios.\n\n⚖️ Umbral de 50 toneladas bajo control, con aviso al acercarse.\n\n📄 La IA lee tus DUA y tus facturas y clasifica cada importación por su código NC.\n\n🌍 Cada proveedor envía sus emisiones reales desde un portal en su idioma.\n\n🧮 Cálculo oficial: valores por defecto por país, recargo y deducción del carbono ya pagado.\n\n📑 Declaración anual en XML y Excel, con el expediente de pruebas en PDF.\n\n¿Sabes cuánto te va a costar el carbono del acero que importas?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #CBAM #Acero #Aluminio #Importación #Velmek"
+ },
+ {
+  "slug": "estibo",
+  "imgs": [
+   "final/estibo-1.png",
+   "final/estibo-2.png",
+   "final/estibo-3.png"
+  ],
+  "texto": "Software industrial: cada palé en su hueco y cada pedido a la primera\n\nGestión de almacén para operadores logísticos y distribuidores con almacén propio.\n\n🗺️ Mapa de ubicaciones y plano de la nave con la ocupación.\n\n📦 Recepción con escáner leyendo la etiqueta del proveedor y ubicación sugerida para cada palé.\n\n⏳ Stock por ubicación, lote y caducidad, con FIFO o FEFO.\n\n🚶 Picking por oleadas con ruta optimizada, validando hueco y artículo en la PDA.\n\n✅ Puesto de verificación con escáner, embalaje y etiqueta de envío.\n\n🧾 Facturación del servicio logístico por cliente: almacenaje, entradas y movimientos.\n\n¿Cuánto tiempo pierde tu almacén buscando un palé?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Almacén #Logística #SGA #Velmek"
+ },
+ {
+  "slug": "compras-ia",
+  "imgs": [
+   "final/compras-ia-1.png",
+   "final/compras-ia-2.png",
+   "final/compras-ia-3.png"
+  ],
+  "texto": "Software industrial: todas las ofertas de tus proveedores, comparadas línea a línea\n\nCompras con IA para la industria.\n\n📨 Petición de oferta a varios proveedores por correo, con un formulario en su idioma.\n\n🤖 La IA lee PDF, Excel, correos y fotos; cada dato, con la frase exacta de su documento.\n\n⚖️ Comparativa en la misma unidad, con el coste puesto en almacén: portes, plazo y forma de pago.\n\n📈 Histórico de precios por artículo y proveedor, con alertas de subida.\n\n📋 Homologación: documentos con caducidad, recordatorios y evaluación trimestral.\n\n¿Cuántas horas se van en cada compra comparando ofertas a mano?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Compras #Proveedores #InteligenciaArtificial #Velmek"
+ },
+ {
+  "slug": "repone",
+  "imgs": [
+   "final/repone-1.png",
+   "final/repone-2.png",
+   "final/repone-3.png"
+  ],
+  "texto": "Software industrial: el pedido de reposición, preparado antes de que falte stock\n\nPrevisión de demanda y reposición con IA para almacenes de distribución.\n\n📈 Previsión por referencia y almacén, con estacionalidad, promociones y festivos, y el porqué de cada cifra.\n\n🛡️ Stock de seguridad según el nivel de servicio, el plazo y los días de pedido de cada proveedor.\n\n🛒 Pedido por proveedor listo para aprobar, con sus mínimos, cajas y palés.\n\n🚨 Alertas de rotura, exceso, stock muerto y caducidad.\n\n🔮 Simulador «¿y si…?».\n\n📊 Panel con la curva prevista frente a la real.\n\n¿Cuánto stock tienes parado mientras otras referencias se quedan a cero?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Reposición #Stock #PrevisiónDeDemanda #Velmek"
+ }
+]

@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codeintime//Campana Captacion 2026//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:campana-001@codeintime
+DTSTART;TZID=Europe/Madrid:20260814T190000
+DTEND;TZID=Europe/Madrid:20260814T194500
+SUMMARY:📧 Campaña: email a las 3 agencias SDR + probar demo facturas
+DESCRIPTION:1) Comprobar que el agente de facturas aguanta una demo en vivo (10 min).\n2) Enviar el email de campana-captacion/03-email-agencias-sdr.md a NoBuSales\, CustomerTop y Pivote (30 min).\nRegla: solo pago por reunión celebrada\, máx 300 €/reunión.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Email agencias SDR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-002@codeintime
+DTSTART;TZID=Europe/Madrid:20260817T190000
+DTEND;TZID=Europe/Madrid:20260817T193000
+SUMMARY:🌐 Campaña: subir landing a Amplify
+DESCRIPTION:El archivo ya está hecho: campana-captacion/landing/automatizacion.html\nSolo falta: 1) poner tu WhatsApp real\, 2) crear cuenta formspree.io y poner el ID en el form\, 3) deploy a codeintime.com/automatizacion.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Subir landing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-003@codeintime
+DTSTART;TZID=Europe/Madrid:20260819T190000
+DTEND;TZID=Europe/Madrid:20260819T193000
+SUMMARY:☎️ Campaña: elegir agencia SDR (respuestas al email)
+DESCRIPTION:Elegir la más barata que acepte pago por reunión CELEBRADA (máx 300 €).\nContratar SOLO 5 reuniones. Sin fee mensual\, sin permanencia.\nCriterios completos en campana-captacion/03-email-agencias-sdr.md
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Elegir agencia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-004@codeintime
+DTSTART;TZID=Europe/Madrid:20260820T190000
+DTEND;TZID=Europe/Madrid:20260820T210000
+SUMMARY:🎤 Campaña: ensayar la demo de 20 min (2 veces)
+DESCRIPTION:Guion completo en campana-captacion/04-demo-guion.md\nClave: subir una factura EN VIVO\, la frase final ("2 semanas\, 1.500 € cerrado. ¿Le damos fecha?")\, y CALLAR.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Ensayar demo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-005@codeintime
+DTSTART;TZID=Europe/Madrid:20260824T190000
+DTEND;TZID=Europe/Madrid:20260824T192000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20261130T235959Z
+SUMMARY:📊 Campaña: revisión semanal (20 min — puede hacerla Dani)
+DESCRIPTION:Rellenar tabla campana-captacion/06-seguimiento.md: leads\, reuniones\, gasto.\nSi Ads está activo: revisar términos de búsqueda y añadir negativas (chuleta en 05-google-ads.md).
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-006@codeintime
+DTSTART;TZID=Europe/Madrid:20260914T190000
+DTEND;TZID=Europe/Madrid:20260914T193000
+SUMMARY:🚦 Campaña: DECISIÓN Google Ads sí/no
+DESCRIPTION:Regla escrita el 13/8 (no renegociar cansado):\n- ¿Salió ≥1 PoC de las 5 reuniones? → encender Ads: 20 €/día\, chuleta en 05-google-ads.md\n- ¿Salió 0? → NO gastar en Ads. Reformular oferta con las objeciones apuntadas en 06-seguimiento.md
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Decisión Ads
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:campana-007@codeintime
+DTSTART;TZID=Europe/Madrid:20261207T190000
+DTEND;TZID=Europe/Madrid:20261207T193000
+SUMMARY:🛑 Campaña: corte de Ads a las 12 semanas
+DESCRIPTION:Si Ads lleva 12 semanas y no hay 2 conversaciones serias → APAGAR.\nQuedan los canales de 0 €: Iván (Aqo) + ficha de Google.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Corte Ads
+END:VALARM
+END:VEVENT
+END:VCALENDAR

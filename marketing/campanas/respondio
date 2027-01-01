@@ -1,0 +1,18 @@
+#!/bin/bash
+# Marca que alguien ha respondido: deja de recibir seguimientos.
+#   ./respondio correo@empresa.com [otro@empresa.com ...]
+#   ./respondio --baja correo@empresa.com     (además, no recibe nada nunca más)
+cd "$(dirname "$0")" || exit 1
+DESTINO=respondidos.txt
+if [ "$1" = "--baja" ]; then DESTINO=bajas.txt; shift; fi
+[ $# -eq 0 ] && { echo "Uso: ./respondio [--baja] correo@empresa.com"; exit 1; }
+[ -f "$DESTINO" ] || echo "# Generado por ./respondio" > "$DESTINO"
+for c in "$@"; do
+  c=$(echo "$c" | tr 'A-Z' 'a-z')
+  if grep -qxF "$c" "$DESTINO" 2>/dev/null; then
+    echo "ya estaba: $c"
+  else
+    echo "$c" >> "$DESTINO"
+    [ "$DESTINO" = "bajas.txt" ] && echo "BAJA: $c (no recibirá nada más)" || echo "respondió: $c (sin más seguimientos)"
+  fi
+done

@@ -1,0 +1,716 @@
+# empresa.yaml — la empresa entera descrita en un solo archivo.
+# De aquí se generan el diagrama (diagramas/empresa.drawio), los documentos y, más adelante,
+# los permisos de la aplicación y las automatizaciones. Para una empresa nueva se copia el
+# repositorio y se cambia este archivo.
+
+fabrica:
+  nombre: Fábrica de empresas
+  idea: >
+    Rafa y Paula montan una empresa, la dejan funcionando con su propio equipo y pasan a la
+    siguiente. Desde arriba solo eligen negocios, ponen el dinero, nombran al CEO de cada
+    empresa y revisan los números una vez al trimestre.
+  socios:
+    - { id: rafa,  nombre: Rafa,  porcentaje: 50, administrador: false }
+    - { id: paula, nombre: Paula, porcentaje: 50, administrador: true }
+  holding:
+    nombre: Holding SL
+    forma: SL
+    administradora: paula
+    por_que: >
+      Tiene el 50 % de la SL; de ahí sale la parte de Antonio. Los dividendos que recibe tributan solo sobre el 5 % (art. 21 LIS)
+      y se quedan en la holding sin pasar por el IRPF de Rafa y Paula hasta que decidan sacarlos.
+  responsabilidades_socios:
+    - Rafa: arquitectura de empresa (ideas de negocio, estructuras, funcionamiento interno, nuevos productos).
+    - Paula: arquitectura de negocio (visión de negocio, contactos, alianzas).
+    - Poner el capital inicial de cada empresa desde la holding.
+    - Nombrar y cesar al CEO de cada empresa.
+    - Fijar los porcentajes de cada empresa y la retribución del CEO.
+    - Aprobar el presupuesto anual de cada empresa.
+    - Revisión trimestral de números con cada CEO.
+    - Decidir en qué se reinvierte el fondo acumulado de cada empresa (no se reparten dividendos).
+  reglas:
+    - Rafa es socio de la holding pero no administrador; no firma ni opera cuentas.
+    - Paula es la administradora de la holding y opera sus cuentas con su propio acceso.
+    - Materias reservadas a la holding en el pacto (nombrar o cesar al CEO, ampliar capital, vender, uso del fondo de reinversión): así no hay empate con el 50 %.
+  pacto_socios:
+    - "Consolidación de cada socio en 4 años, con mínimo de 1 año."
+    - "Salida buena (preaviso de 3 meses y traspaso hecho): cobra lo consolidado a valor de mercado."
+    - "Salida mala (abandona el rol o incumple el pacto): cede lo consolidado a valor nominal."
+    - "Empate entre socios: decide el socio responsable del área más afectada."
+    - "No competencia: ningún socio ofrece por fuera los servicios de las empresas a sus clientes."
+    - "Todo el código, los contratos y la cartera son de cada empresa, no de las personas."
+    - "Dilución pactada: hasta la fase 3 solo se reparte el 50 % del equipo; en la fase 4 todos (también la holding) se diluyen en la misma proporción. Christian y Miguel lo firman desde el inicio."
+    - "Materias reservadas a la holding: nombrar o cesar al CEO, ampliar capital, vender la empresa y decidir en qué se reinvierte el fondo acumulado."
+
+empresas:
+  - id: empresa-1
+    nombre: Consultoría de programación
+    forma: SL
+    estado: diseno
+    actividad: Desarrollo de software a medida para empresas, construido con Claude Code.
+
+    participaciones:
+      # inicio = fases 0-1; con_ceo = desde que entra el CEO. El 50 % del equipo se diluye a partes
+      # iguales cada vez que entra una persona clave; el 50 % de la holding no se toca.
+      - { titular: holding,   nombre: "Rafa y Paula (holding), con la parte de Antonio descontada", inicio: 50, con_ceo: 50, consolidacion: "desde el inicio" }
+      - { titular: christian, nombre: Christian,  inicio: 25, con_ceo: 16.67, consolidacion: "4 años desde el mes 1, mínimo 1", nota: "responsable técnico" }
+      - { titular: miguel,    nombre: Miguel,     inicio: 25, con_ceo: 16.67, consolidacion: "4 años desde el mes 1, mínimo 1", nota: "responsable comercial" }
+      - { titular: ceo,       nombre: CEO nuevo,  inicio: 0,  con_ceo: 16.67, consolidacion: "4 años desde que entra, mínimo 1", nota: "entra en la fase 2" }
+
+    catalogo:
+      - { linea: Desarrollo a medida,        precio: "5.000 – 15.000 € por proyecto",           recurrente: "mantenimiento 190 / 390 / 690 €/mes" }
+      - { linea: CRM inmobiliario,           precio: "3.000 – 6.000 € de implantación",         recurrente: "150 – 300 €/mes" }
+      - { linea: Portal Doc (clínicas),      precio: "piloto; precio según resultados",          recurrente: "cuota mensual por clínica" }
+      - { linea: Adaptación Veri*factu,      precio: "2.900 / 4.900 / 5.900 €",                  recurrente: "190 / 390 / 690 €/mes" }
+      - { linea: Auditoría técnica,          precio: "690 €, se descuenta del proyecto",         recurrente: "—" }
+      - { linea: Rescate de software huérfano, precio: "auditoría 490 €",                         recurrente: "190 / 390 / 690 €/mes" }
+      - { linea: Automatización de un proceso, precio: "1.900 €",                                 recurrente: "90 €/mes" }
+      - { linea: Horas a agencias (marca blanca), precio: "senior 55 €/h · middle 42 €/h",        recurrente: "desde 100 h/mes: 50 / 38 €/h" }
+      - { linea: Horas a cliente final,      precio: "senior 75 €/h · middle 55 €/h",           recurrente: "—" }
+    precio_suelo: "Todos los precios llevan dentro el 30 % del comercial · ningún proyecto por debajo de 1.450 €"
+    automatizacion:   # los números que usan ./empresa y los comandos; para otra empresa se cambian aquí y nada más
+      comision: 0.30            # parte del comercial sobre el precio
+      margen: 0.40              # margen mínimo de la empresa después de la comisión
+      colchon: 0.20             # se suma a las horas estimadas
+      precio_minimo: 1450
+      redondeo: 100
+      perfiles:                 # perfil → concepto de costes_referencia (se usa el punto medio)
+        senior: Programador senior autónomo (España)
+        middle: Programador middle autónomo (España)
+      pagos:
+        - { hito: firma,      texto: "Pago al firmar (40 %)",  parte: 0.40 }
+        - { hito: intermedio, texto: "Hito intermedio (30 %)", parte: 0.30 }
+        - { hito: entrega,    texto: "Entrega (30 %)",         parte: 0.30 }
+      mantenimiento_por_importe: [ { hasta: 5000, plan: Básico }, { hasta: 15000, plan: Estándar }, { plan: Pro } ]
+      iva: 0.21
+      vence_dias: 15
+      cobros:                   # días desde la factura → qué se prepara
+        - { dias: 7,  paso: recordatorio-1 }
+        - { dias: 15, paso: recordatorio-2 }
+        - { dias: 30, paso: llamada }
+        - { dias: 60, paso: corte }
+      prefijos: { presupuesto: PRES, factura: F }
+      liquidacion:            # sin dividendos: lo que queda tras sueldos e impuesto se acumula en la empresa para reinvertir
+        sueldo_maximo: 2000   # nadie cobra más al mes, en ninguna fase
+        sueldos_por_fase:     # lo que cobra cada uno si entra dinero; en un mes flojo se reparte lo que haya, en proporción
+          1: { Rafa: 1000, Paula: 1000, Christian: 1000, Miguel: 1000 }
+          2: { Rafa: 1500, Paula: 1500, Christian: 1500, Miguel: 1500, CEO: 1000 }
+          3: { Rafa: 2000, Paula: 2000, Christian: 2000, Miguel: 2000, CEO: 2000 }
+        impuesto_sociedades: 0.20
+      ipc_renovacion: 0.028     # IPC con el que sube la cuota en cada aniversario; se actualiza cada enero
+      desvio_horas_aviso: 0.20  # avisa cuando un proyecto pasa de lo estimado (con colchón) en este porcentaje
+      calendario_fiscal:        # MM-DD · se avisa 10 días antes
+        - { fecha: "01-20", que: "303, 111 y 349 del 4.º trimestre", quien: SL }
+        - { fecha: "01-30", que: "390 resumen anual de IVA", quien: SL }
+        - { fecha: "01-31", que: "190 resumen anual de retenciones", quien: SL }
+        - { fecha: "04-15", que: "5472 + 1120 pro forma de la LLC (IRS)", quien: LLC }
+        - { fecha: "04-20", que: "303, 111 y 349 del 1.er trimestre · 202 primer pago", quien: SL }
+        - { fecha: "07-01", que: "Annual report de la LLC en Wyoming", quien: LLC }
+        - { fecha: "07-20", que: "303, 111 y 349 del 2.º trimestre", quien: SL }
+        - { fecha: "07-25", que: "200 impuesto de sociedades", quien: SL }
+        - { fecha: "10-20", que: "303, 111 y 349 del 3.er trimestre · 202 segundo pago", quien: SL }
+        - { fecha: "12-20", que: "202 tercer pago", quien: SL }
+
+    costes_referencia:   # se actualizan con tools/actualizar_precios (paso 2 del plan)
+      - { concepto: Programador senior autónomo (España), valor: "35 – 45 €/h" }
+      - { concepto: Programador middle autónomo (España), valor: "25 – 32 €/h" }
+      - { concepto: Servidor por cliente (AWS), valor: "20 – 80 €/mes" }
+      - { concepto: IA por proyecto (Claude), valor: "100 – 400 €" }
+      - { concepto: "Gestoría (desde la fase 2)", valor: "150 – 250 €/mes" }
+      - { concepto: Seguro de responsabilidad civil, valor: "400 – 700 €/año" }
+
+    roles:
+      - id: ceo
+        nombre: CEO
+        areas: [direccion, estrategia, alianzas, administracion, cobros, legal, sistemas]
+        persona: puesto-nuevo
+        mientras_tanto: paula
+        mision: Llevar el día a día, la dirección y las finanzas; hacer crecer la empresa. La arquitectura sigue con Rafa y Paula.
+        entra: "Fase 2 a media jornada; fase 3 a jornada completa"
+        retribucion: "Empieza con 1.000 € fijos + 16,67 % de la SL en 4 años; en la fase 3, 2.000 € + variable"
+        kpis: ["Facturación mensual frente al plan", "Margen medio ≥ 40 % después del 30 % del comercial", "Caja ≥ 3 meses de costes", "Cobros vencidos a 0"]
+      - id: comercial
+        nombre: Responsable comercial
+        areas: [ventas, marketing, atencion-cliente-antes-firma]
+        persona: miguel
+        mision: Que entren clientes buenos de forma constante.
+        retribucion: "Fijo 1.000 – 2.000 € + variable por ventas + 25 % de la SL (16,67 % al entrar el CEO)"
+        kpis: ["≥ 3 comerciales activos", "≥ 2 propuestas al mes", "Cierre ≥ 1 de cada 3", "Material de venta al día"]
+      - id: tecnico
+        nombre: Responsable técnico (CTO)
+        areas: [operaciones, atencion-cliente-despues-firma]
+        persona: christian
+        mision: Que todo lo vendido se construya bien y en plazo.
+        retribucion: "Fijo 1.000 – 2.000 € + variable por entregas en plazo + 25 % de la SL (16,67 % al entrar el CEO)"
+        kpis: ["9 de cada 10 hitos en fecha", "Desvío de horas < 20 %", "Incidencias graves < 48 h", "Presupuesto en < 48 h"]
+      - id: comerciales
+        nombre: Comerciales a comisión
+        areas: []
+        persona: varios
+        retribucion: "30 % de cada cobro del cliente que traen"
+        kpis: ["Oportunidades al mes", "Propuestas firmadas"]
+
+    organigrama:
+      - { area: Dirección,                 rol: ceo }
+      - { area: Legal y contratos,         rol: ceo, apoyo: abogado }
+      - { area: Sistemas,                  rol: ceo, apoyo: Christian los mantiene }
+      - { area: Administración,            rol: ceo, apoyo: gestoría desde la fase 2 }
+      - { area: Cobros,                    rol: ceo, apoyo: sistema automático }
+      - { area: Ventas,                    rol: comercial }
+      - { area: Marketing,                 rol: comercial, apoyo: material generado con Claude Code }
+      - { area: Atención al cliente,       rol: comercial, nota: "hasta la firma" }
+      - { area: Operaciones,               rol: tecnico, apoyo: programadores externos }
+      - { area: Atención al cliente,       rol: tecnico,   nota: "desde la firma" }
+
+    comisiones:
+      - { quien: Comercial que trae el proyecto,   como: "30 % del total del proyecto, pagado de una vez del primer pago (40 %); el mantenimiento no lleva comisión; sin fijo", cuando: "al cobrar el cliente" }
+      - { quien: Programadores externos,           como: "por horas, según presupuesto del proyecto",            cuando: "factura mensual" }
+      - { quien: CEO,                              como: "1.000 € fijos al empezar (2.000 € en la fase 3) + 16,67 % de la SL",  cuando: "nómina mensual; variable trimestral" }
+      - { quien: Responsable comercial y técnico,  como: "fijo 1.000 – 2.000 € + variable + 25 % de la SL cada uno (16,67 % con el CEO)",        cuando: "pago mensual de la LLC; variable trimestral" }
+
+    # Comercial y técnico proponen; el CEO aprueba lo operativo; los socios, lo estructural.
+    # Quien prepara un pago nunca es quien lo aprueba (dos llaves).
+    aprobaciones:
+      - { que: "Propuesta dentro de lista de precios, con el 30 % del comercial y margen ≥ 40 %", propone: comercial, aprueba: [comercial, tecnico] }
+      - { que: "Descuento o margen por debajo del 40 % (el 30 % del comercial no se toca)", propone: comercial, aprueba: [ceo] }
+      - { que: "Programador para un proyecto con presupuesto",              propone: tecnico,   aprueba: [tecnico] }
+      - { que: "Contratación con coste fijo sin proyecto detrás",           propone: tecnico,   aprueba: [ceo] }
+      - { que: "Idea nueva: producto, servicio, sector o canal",            propone: cualquiera, aprueba: [ceo], limite: "dentro del presupuesto anual" }
+      - { que: "Idea nueva fuera del presupuesto anual",                    propone: ceo,       aprueba: [socios] }
+      - { que: "Pagos de la liquidación mensual",                           propone: sistema,   aprueba: [ceo] }
+      - { que: "Pago fuera de la liquidación de más de 1.000 €",            propone: ceo,       aprueba: [socios] }
+      - { que: "Fichar o quitar comerciales y técnicos",                    propone: [comercial, tecnico], aprueba: [ceo] }
+      - { que: "Nombrar o cesar al CEO",                                    propone: socios,    aprueba: [socios] }
+      - { que: "Porcentajes, presupuesto anual y reinversión del fondo",    propone: ceo,       aprueba: [socios] }
+    limites:
+      margen_minimo: 40
+      pago_extra_sin_socios: 1000
+      moneda: EUR
+
+    reparto_mensual:   # sobre lo cobrado sin IVA, no sobre lo facturado
+      - { orden: 1, concepto: Comisión del comercial que trajo el proyecto, valor: "30 % de cada cobro del proyecto, también de las cuotas" }
+      - { orden: 2, concepto: "Costes directos (programadores, servidores, IA, gestoría)", valor: "≈ 17 %" }
+      - { orden: 3, concepto: "Sueldos: a partes iguales entre Rafa, Paula, Christian y Miguel hasta 1.000 € cada uno (fase 1)", valor: "los cuatro cobran de la LLC; después, según la tabla de evolución" }
+      - { orden: 4, concepto: Provisión del impuesto de sociedades, valor: "≈ 20 % del beneficio" }
+      - { orden: 5, concepto: "Beneficio neto: 100 % al fondo de la empresa", valor: "sin dividendos: colchón de 3 meses y reinversión donde decidan los socios" }
+
+    impuestos:
+      iva:
+        clientes_espana: "21 % repercutido; se declara cada trimestre (modelo 303)"
+        clientes_ue_empresa: "sin IVA, inversión del sujeto pasivo (modelo 349)"
+        clientes_fuera_ue: "sin IVA español"
+      sociedades: "Tipo reducido de microempresa; reserva de capitalización y de nivelación"
+      retenciones: "15 % en facturas de autónomos profesionales; modelo 111 trimestral"
+
+    flujo_dinero:
+      - { de: Cliente,              a: Empresa 1 SL,        que: "Factura + 21 % IVA (Veri*factu)" }
+      - { de: Empresa 1 SL,         a: Hacienda,            que: "IVA neto (303), retenciones (111), sociedades (200)" }
+      - { de: Empresa 1 SL,         a: Comerciales,         que: "30 % de cada cobro" }
+      - { de: Empresa 1 SL,         a: Codeintime LLC,      que: "Factura del desarrollo: sueldos del equipo + programadores, servidores e IA, sin margen (sin IVA; la SL lo autorrepercute)" }
+      - { de: Codeintime LLC,       a: Equipo LLC,          que: "Pago mensual por Mercury o Revolut Business" }
+      - { de: Empresa 1 SL,         a: Equipo SL,           que: "Nómina del CEO (desde la fase 2)" }
+      - { de: Codeintime LLC,       a: Proveedores,         que: "Programadores, servidores e IA" }
+      - { de: Empresa 1 SL,         a: Fondo de la empresa, que: "Todo el beneficio neto: se reinvierte donde decidan los socios" }
+
+    procesos:
+      venta:
+        nombre: "Venta: del contacto a la firma"
+        pasos:
+          - { paso: "Entra una oportunidad",   quien: Comercial,           herramienta: "Formulario web, comercial o canal → CRM interno", auto: true }
+          - { paso: "Primera llamada",          quien: Comercial,           herramienta: "Guion de cualificación: necesidad, presupuesto, decisor" }
+          - { paso: "Reunión de alcance",       quien: "Comercial + Técnico", herramienta: "Videollamada; Claude Code redacta el alcance", auto: true }
+          - { paso: "Presupuesto",              quien: Técnico,             herramienta: "Skill presupuesto: costes de España + 30 % del comercial + 40 % de margen", auto: true }
+          - { paso: "Revisión automática",      quien: Sistema,             herramienta: "30 % del comercial incluido, margen ≥ 40 % y anticipo → sale; si no, CEO", auto: true }
+          - { paso: "Propuesta y contrato",     quien: Comercial,           herramienta: "Plantilla legal + firma electrónica", auto: true }
+          - { paso: "Firma y anticipo",         quien: Comercial,           herramienta: "Factura de anticipo automática: 50 % (o 40/30/30 > 10.000 €)", auto: true }
+          - { paso: "Traspaso a técnico",       quien: Sistema,             herramienta: "Crea proyecto, repositorio y canal con el cliente", auto: true }
+      entrega:
+        nombre: "Entrega: de la firma al mantenimiento"
+        pasos:
+          - { paso: "Arranque",                 quien: Técnico,             herramienta: "Repositorio a nombre del proyecto, accesos en el gestor", auto: true }
+          - { paso: "Asignar programadores",    quien: Técnico,             herramienta: "Bolsa de programadores; contrato desde plantilla" }
+          - { paso: "Desarrollo",               quien: Técnico,             herramienta: "Claude Code + revisión humana de todo lo generado" }
+          - { paso: "Avance semanal",           quien: Sistema,             herramienta: "Resumen automático al cliente desde el repositorio", auto: true }
+          - { paso: "Entrega y aceptación",     quien: Técnico,             herramienta: "Acta de aceptación con firma electrónica", auto: true }
+          - { paso: "Factura final",            quien: Sistema,             herramienta: "Factura del hito final con Veri*factu", auto: true }
+          - { paso: "Garantía",                 quien: Técnico,             herramienta: "3 meses; incidencias graves < 48 h" }
+          - { paso: "Mantenimiento",            quien: Sistema,             herramienta: "Cuota mensual domiciliada", auto: true }
+      cobros:
+        nombre: "Cobros: de la factura al dinero en cuenta"
+        pasos:
+          - { paso: "Factura del hito",         quien: Sistema,             herramienta: "Veri*factu, con enlace de pago o domiciliación", auto: true }
+          - { paso: "Cruce con el banco",       quien: Sistema,             herramienta: "Lee movimientos y marca la factura cobrada", auto: true }
+          - { paso: "Recordatorio día 7",       quien: Sistema,             herramienta: "Correo automático al cliente", auto: true }
+          - { paso: "Recordatorio día 15",      quien: Sistema,             herramienta: "Segundo correo y aviso al CEO", auto: true }
+          - { paso: "Llamada día 30",           quien: CEO,                 herramienta: "Llamada; se pausa el trabajo pendiente" }
+          - { paso: "Día 60",                   quien: CEO,                 herramienta: "Requerimiento formal y corte del servicio" }
+          - { paso: "Comisión liberada",        quien: Sistema,             herramienta: "30 % para el comercial, solo de lo cobrado", auto: true }
+          - { paso: "Registro para la gestoría", quien: Sistema,            herramienta: "Exportación mensual de facturas y cobros para Paula", auto: true }
+      pagos:
+        nombre: "Pagos: dos llaves"
+        pasos:
+          - { paso: "Día 1-4: facturas recibidas", quien: Sistema,          herramienta: "Comerciales, equipo y proveedores suben su factura", auto: true }
+          - { paso: "Comprobación",             quien: Sistema,             herramienta: "Cada comisión se cruza con lo cobrado", auto: true }
+          - { paso: "Día 5: liquidación",       quien: Sistema,             herramienta: "Calcula comisiones, retribuciones, costes y provisión de impuestos", auto: true }
+          - { paso: "Pagos preparados",         quien: Sistema,             herramienta: "Transferencias en el banco, solo a la lista cerrada", auto: true }
+          - { paso: "Aprobación ≤ 1.000 € extra", quien: CEO,               herramienta: "Revisa y aprueba en el banco con su propio acceso" }
+          - { paso: "Aprobación > 1.000 € extra", quien: Socios,            herramienta: "Paula aprueba en nombre de la holding" }
+          - { paso: "Día 10: pagado",           quien: Sistema,             herramienta: "Comprobante a cada persona", auto: true }
+          - { paso: "Registro",                 quien: Sistema,             herramienta: "Todo queda en el historial para la contabilidad", auto: true }
+      altas:
+        nombre: "Poner a alguien en un rol"
+        pasos:
+          - { paso: "Necesidad",                quien: "Responsable del área", herramienta: "Propuesta en la aplicación" }
+          - { paso: "Aprobación",               quien: "CEO (o socios si es el CEO)", herramienta: "Según la tabla de aprobaciones" }
+          - { paso: "Anuncio y filtro",         quien: "Responsable del área", herramienta: "Plantilla de anuncio; prueba técnica o comercial", auto: true }
+          - { paso: "Contrato",                 quien: Sistema,             herramienta: "Contrato desde plantilla + firma electrónica", auto: true }
+          - { paso: "Accesos",                  quien: Sistema,             herramienta: "Usuario en la aplicación y espacio del rol en el gestor", auto: true }
+          - { paso: "Onboarding",               quien: "Responsable del área", herramienta: "Manual del rol + skills de Claude Code del rol" }
+          - { paso: "Primera semana",           quien: "Responsable del área", herramienta: "Productivo en su primera semana" }
+          - { paso: "Revisión a 3 meses",       quien: CEO,                 herramienta: "Sigue o sale" }
+      bajas:
+        nombre: "Quitar a alguien de un rol"
+        pasos:
+          - { paso: "Decisión",                 quien: "CEO (o socios si es el CEO)", herramienta: "Según la tabla de aprobaciones" }
+          - { paso: "Sustituto en el rol",      quien: CEO,                 herramienta: "El sustituto fijado entra de inmediato" }
+          - { paso: "Accesos cerrados",         quien: Sistema,             herramienta: "Aplicación, repositorios y correo", auto: true }
+          - { paso: "Traspaso",                 quien: "Quien sale",        herramienta: "Clientes, proyectos y documentación al sustituto" }
+          - { paso: "Liquidación final",        quien: Sistema,             herramienta: "Comisiones pendientes de lo ya cobrado", auto: true }
+          - { paso: "Participación",            quien: Socios,              herramienta: "Salida buena: valor de mercado · mala: valor nominal" }
+          - { paso: "Historial",                quien: Sistema,             herramienta: "Todo queda en la aplicación para el siguiente", auto: true }
+          - { paso: "Revisión",                 quien: CEO,                 herramienta: "Qué se aprende para el manual del rol" }
+
+    ausencias:
+      - { duracion: "Hasta 2 meses",   socios: "Lo cubre el sustituto; se cobra completo",       equipo: "Lo cubre el sustituto; se cobra completo" }
+      - { duracion: "Del 3.º al 6.º",  socios: "La mitad de la retribución va a quien cubre",    equipo: "La retribución pasa a quien cubre" }
+      - { duracion: "Más de 6 meses",  socios: "Relevo: el sustituto adquiere la participación", equipo: "El rol se sustituye de forma estable" }
+    sustitutos:
+      - { rol: CEO,                    sustituto: "Paula hasta nombrar a otro" }
+      - { rol: Responsable comercial,  sustituto: "El comercial con más cartera activa" }
+      - { rol: Responsable técnico,    sustituto: "El programador sénior formado por Christian" }
+
+    calendario:
+      - { cuando: "Día 1-4 de cada mes",   que: "Facturas de comerciales, equipo y proveedores",            quien: Todos }
+      - { cuando: "Día 5",                 que: "Liquidación automática",                                    quien: Sistema }
+      - { cuando: "Día 6-10",              que: "Aprobación y pagos",                                        quien: CEO }
+      - { cuando: "Primera semana del mes", que: "Reunión mensual del equipo (1 h, online)",                  quien: "CEO, comercial, técnico" }
+      - { cuando: "1-20 abr · jul · oct · 1-30 ene", que: "IVA (303), retenciones (111), operaciones UE (349)", quien: "Paula (gestoría desde la fase 2)" }
+      - { cuando: "1-20 abr · oct · dic",  que: "Pagos fraccionados de sociedades (202)",                    quien: "Paula (gestoría desde la fase 2)" }
+      - { cuando: "Primera semana del trimestre", que: "Revisión trimestral con los socios y variables",     quien: "CEO + socios" }
+      - { cuando: "Enero",                 que: "Modelo 347 y presupuesto anual",                            quien: "Paula · socios" }
+      - { cuando: "30 de junio",           que: "Aprobación de cuentas en junta",                            quien: Socios }
+      - { cuando: "1-25 de julio",         que: "Impuesto de sociedades (200)",                              quien: "Paula (gestoría desde la fase 2)" }
+      - { cuando: "Julio",                 que: "Depósito de cuentas en el Registro Mercantil",              quien: "Paula (gestoría desde la fase 2)" }
+      - { cuando: "15 de abril",           que: "LLC: formulario 5472 + 1120 ante el IRS",                    quien: Paula }
+      - { cuando: "1 de julio",            que: "LLC: annual report en Wyoming",                             quien: Paula }
+      - { cuando: "Cada mes",              que: "Factura de la LLC a la SL por el desarrollo del mes",       quien: Sistema }
+
+    gobierno:
+      - { reunion: Mensual del equipo,      quien: "CEO, comercial, técnico", dura: "1 h online", que: "Caja, cartera, entregas, equipo" }
+      - { reunion: Trimestral con socios,   quien: "CEO + Rafa y Paula",      dura: "2 h",        que: "Números, variables, plan del trimestre" }
+      - { reunion: Anual,                   quien: "CEO + Rafa y Paula",      dura: "medio día",  que: "Presupuesto, porcentajes, en qué se reinvierte el fondo" }
+      - { reunion: Junta de la holding,     quien: "Rafa y Paula",            dura: "1 h",        que: "Qué empresa sigue, capital, CEO de cada una" }
+
+    fases:
+      - { fase: 0, meses: "1-3",   meta: "—",             que: "Montaje dentro de la SL de Antonio con cuentas en participación; la holding es la partícipe" }
+      - { fase: 1, meses: "4-9",   meta: "≈ 8.300 €/mes · 100.000 €/año",  que: "Arranque; Paula cubre dirección, administración y cobros" }
+      - { fase: 2, meses: "10-15", meta: "≈ 15.000 €/mes · 180.000 €/año", que: "Se constituye Empresa 1 SL propia; entra el CEO a media jornada" }
+      - { fase: 3, meses: "16-27", meta: "≈ 23.000 €/mes · 276.000 €/año", que: "CEO a jornada completa; Rafa y Paula salen de las áreas" }
+      - { fase: 4, meses: "28+",   meta: "prueba superada", que: "El CEO lleva el día a día; Rafa y Paula siguen con la arquitectura; prueba de vacaciones superada" }
+    hitos:
+      - { mes: 3,  acumulado: "0 €",                 hito: "Contratos, sistemas y 3 comerciales" }
+      - { mes: 6,  acumulado: "8.000 – 12.000 €",    hito: "Primer cliente de CRM y piloto de Portal Doc" }
+      - { mes: 9,  acumulado: "25.000 – 35.000 €",   hito: "3 clientes de CRM; ritmo de 100.000 €/año" }
+      - { mes: 12, acumulado: "50.000 – 65.000 €",   hito: "Primera clínica de pago en Portal Doc, o se para" }
+      - { mes: 15, acumulado: "85.000 – 110.000 €",  hito: "180.000 €/año, colchón de 3 meses, segundo programador, CEO" }
+      - { mes: 21, acumulado: "170.000 – 215.000 €", hito: "10 clientes de CRM; colchón y reservas completos" }
+      - { mes: 27, acumulado: "270.000 – 340.000 €", hito: "276.000 €/año; Rafa y Paula fuera de las áreas" }
+    condicion_siguiente_empresa: >
+      Rafa y Paula pasan un mes entero sin tocar nada y la empresa sigue facturando y cobrando.
+
+    riesgos:
+      - { riesgo: Proyectos sin margen,             gestion: "El precio siempre lleva el 30 % del comercial; margen ≥ 40 % o lo aprueba el CEO" }
+      - { riesgo: Clientes que no pagan,            gestion: "Anticipo del 50 % y recordatorios automáticos; corte a 60 días" }
+      - { riesgo: Capacidad técnica limitada,       gestion: "Proyectos medianos; segundo programador a 15.000 €/mes" }
+      - { riesgo: Se va el CEO,                     gestion: "Participación en 4 años; Paula lo cubre; manual del rol" }
+      - { riesgo: Alguien falta,                    gestion: "Sustituto fijado desde el primer día" }
+      - { riesgo: Inspección de Hacienda,           gestion: "SL con IVA; factura de la LLC a precio de mercado, con contrato y operaciones vinculadas documentadas" }
+      - { riesgo: Fuga de datos o accesos,          gestion: "Gestor por rol, segundo paso por móvil, cierre automático de accesos" }
+      - { riesgo: Portal Doc no se vende,           gestion: "Si en el mes 12 no hay clínica de pago, se para" }
+
+llc:
+  nombre: Codeintime LLC
+  papel: >
+    Hace el desarrollo para la SL: Rafa, Paula, Christian, Miguel y los programadores trabajan para la LLC, que les
+    paga por Mercury o Revolut Business y factura a la SL el trabajo a precio de mercado. Sigue llevando AQO y el CRM de Ari.
+
+sistema:
+  aplicacion:
+    acceso: "Usuario + contraseña + segundo paso por móvil"
+    vistas:
+      - { rol: socios,    ve: "Todas las empresas: números, porcentajes, quién ocupa cada rol, aprobaciones pendientes" }
+      - { rol: ceo,       ve: "Su empresa entera, crecimiento y sus aprobaciones" }
+      - { rol: comercial, ve: "Clientes, propuestas, presupuestos y comisiones" }
+      - { rol: tecnico,   ve: "Proyectos, estimaciones, equipo y entregas" }
+  accesos:   # sí = ve y opera · ver = solo lectura · no = sin acceso
+    columnas: [socios, ceo, comercial, tecnico, comerciales]
+    filas:
+      - { recurso: "Panel de todas las empresas",      valores: ["sí", "no", "no", "no", "no"] }
+      - { recurso: "Porcentajes y pacto de socios",     valores: ["sí", "ver", "no", "no", "no"] }
+      - { recurso: "Banco: aprobar pagos",              valores: ["sí", "sí", "no", "no", "no"] }
+      - { recurso: "Liquidación y caja",                valores: ["sí", "sí", "no", "no", "no"] }
+      - { recurso: "Facturas a clientes",               valores: ["ver", "sí", "ver", "no", "no"] }
+      - { recurso: "CRM de clientes y oportunidades",   valores: ["ver", "sí", "sí", "ver", "propias"] }
+      - { recurso: "Presupuestos",                      valores: ["ver", "sí", "sí", "sí", "propias"] }
+      - { recurso: "Comisiones",                        valores: ["ver", "sí", "sí", "no", "propias"] }
+      - { recurso: "Proyectos y repositorios",          valores: ["ver", "ver", "no", "sí", "no"] }
+      - { recurso: "Programadores y sus horas",         valores: ["ver", "ver", "no", "sí", "no"] }
+      - { recurso: "Material de venta",                 valores: ["ver", "sí", "sí", "ver", "sí"] }
+      - { recurso: "Plantillas legales",                valores: ["sí", "sí", "ver", "ver", "no"] }
+  automatizaciones:
+    - { id: presupuesto, dep: comercial,      disparador: "Vídeo de la reunión subido",  que: "Transcribe, estima horas y plazo, calcula coste interno y precio con precios de España, genera presupuesto y contrato con mantenimiento", aprueba: "Revisión automática / CEO" }
+    - { id: precios, dep: direccion,          disparador: "Cada mes",                    que: "Actualiza costes de referencia de España",      aprueba: "CEO" }
+    - { id: propuesta, dep: comercial,        disparador: "Presupuesto aprobado",        que: "Propuesta + contrato desde plantilla",           aprueba: "Comercial" }
+    - { id: facturar, dep: direccion,         disparador: "Firma o hito entregado",      que: "Factura con IVA y Veri*factu",                   aprueba: "Automático" }
+    - { id: cobros, dep: direccion,           disparador: "Cada día",                    que: "Cruza banco y facturas; recordatorios",          aprueba: "Automático" }
+    - { id: liquidacion, dep: direccion,      disparador: "Día 5",                       que: "30 % comerciales, sueldos, costes, impuestos",     aprueba: "CEO" }
+    - { id: pagos, dep: direccion,            disparador: "Liquidación aprobada",        que: "Transferencias preparadas a lista cerrada",      aprueba: "CEO / socios" }
+    - { id: impuestos, dep: direccion,        disparador: "Fin de trimestre",            que: "Prepara 303, 111, 349 y 202",                     aprueba: "Paula (gestoría desde la fase 2)" }
+    - { id: avance-mensual, dep: operaciones,   disparador: "Cada mes",                    que: "Resumen del repositorio para la reunión de avance con el cliente", aprueba: "Técnico" }
+    - { id: altas-bajas, dep: direccion,      disparador: "Cambio de rol",               que: "Abre o cierra accesos y contrato",               aprueba: "CEO / socios" }
+    - { id: material-venta, dep: comercial,   disparador: "Producto o sector nuevo",     que: "Dossier, vídeo y argumentario",                  aprueba: "Comercial" }
+    - { id: informe-mensual, dep: direccion,  disparador: "Día 10",                      que: "Informe de cada empresa para los socios",        aprueba: "Automático" }
+    - { id: alta-cliente, dep: operaciones,     disparador: "Contrato firmado",            que: "Ficha del cliente, carpeta, repositorio y accesos",  aprueba: "Automático" }
+    - { id: cuotas, dep: direccion,           disparador: "Día 1 de cada mes",           que: "Factura y cobro domiciliado de cada mantenimiento",  aprueba: "Automático" }
+    - { id: horas-mantenimiento, dep: operaciones, disparador: "Cada ticket",              que: "Cuenta horas; avisa al 80 % y para al llegar al límite diario, semanal o mensual", aprueba: "Técnico" }
+    - { id: exceso-horas, dep: direccion,     disparador: "Fin de mes",                  que: "Factura las horas por encima del plan, si el cliente las aprobó", aprueba: "CEO" }
+    - { id: factura-llc, dep: direccion,      disparador: "Último día del mes",          que: "Factura de la LLC a la SL con las horas reales del mes", aprueba: "Paula / CEO" }
+    - { id: pagos-llc, dep: direccion,        disparador: "Factura de la LLC cobrada",   que: "Pagos de la LLC al equipo por Mercury o Revolut Business", aprueba: "Paula / CEO" }
+    - { id: renovacion, dep: comercial,       disparador: "Aniversario del contrato",    que: "Actualiza la cuota con el IPC y avisa al cliente 30 días antes", aprueba: "CEO" }
+    - { id: calendario-fiscal, dep: direccion, disparador: "10 días antes de cada plazo", que: "Avisa de 303, 111, 349, 202, 200, 5472 y annual report", aprueba: "Automático" }
+    - { id: copias, dep: operaciones,           disparador: "Cada noche",                  que: "Copia de seguridad de cada cliente y de la aplicación", aprueba: "Automático" }
+    - { id: kpi-semanal, dep: direccion,      disparador: "Cada lunes",                  que: "KPI de cada rol en la aplicación",                aprueba: "Automático" }
+  roles_herramienta:   # quién puede lanzar cada comando de ./empresa y qué ve en su panel
+    admin:       { nombre: "Administrador (socios)", personas: [Rafa, Paula],    comandos: todos, panel: [direccion, finanzas, comercial, operaciones] }
+    ceo:         { nombre: CEO,                     personas: [CEO nuevo],       mientras_tanto: Paula, comandos: todos, panel: [direccion, finanzas, comercial, operaciones] }
+    comercial:   { nombre: Jefe comercial,          personas: [Miguel],          comandos: [lead, leads, lead-estado, presupuesto, importar, firmado, contrato, material, pdf, grabar, vigilar-reuniones, transcribir, panel, avisar, web], panel: [comercial] }
+    operaciones: { nombre: Jefe de operaciones,     personas: [Christian],       comandos: [horas, avance, hito, ticket, ticket-horas, ticket-cerrar, presupuesto, grabar, vigilar-reuniones, transcribir, panel, avisar, web], panel: [operaciones] }
+    comerciales: { nombre: Comercial a comisión,    personas: [Comerciales],     comandos: [lead, leads, panel, web], panel: [comercial], solo_lo_suyo: true }
+    programador: { nombre: Programador,             personas: [Programadores],   comandos: [horas, panel, web], panel: [operaciones], solo_lo_suyo: true }
+    gestoria:    { nombre: Gestoría,                personas: [Gestoría],        comandos: [informe, calendario, impuestos, panel, web], panel: [finanzas] }
+  trabajo_humano:   # lo único que no se automatiza; todo lo demás se automatiza alrededor para dejarle el tiempo
+    - { area: Actividad,  quien: tecnico,   que: "Construir y comprobar lo que se entrega (software o lo que haga la empresa): calidad, pruebas, decisiones técnicas", automatizado_alrededor: "estimación, avance mensual, horas, copias, altas de cliente" }
+    - { area: Comercial,  quien: comercial, que: "Tratar con el cliente y traducir lo que quiere en cosas reales y concretas", automatizado_alrededor: "presupuesto desde la reunión, propuesta, material de venta, renovaciones" }
+    - { area: Dirección,  quien: ceo,       que: "Visión, cómo crecer, contactos de mayor nivel y alianzas", automatizado_alrededor: "facturas, cobros, cuotas, informe mensual, KPI, calendario fiscal" }
+  traspaso_automatizaciones:   # lo que hoy lanzan Rafa y Paula lo hereda el CEO tal cual
+    hasta_fase_2: "Las lanzan Rafa y Paula con su Claude Code"
+    desde_fase_2: "Las lanza el CEO con su propio Claude Code; Rafa y Paula solo leen el informe mensual"
+    reglas:
+      - "Cada automatización es un comando con nombre (/presupuesto, /facturar, /cobros…) y su guía de una página: qué pide, qué genera y quién aprueba"
+      - "Nada depende del PC ni de las cuentas de Rafa: Drive, GitHub, Cliq y banco a nombre de la empresa; el CEO es administrador"
+      - "Las claves van en config.local.yaml de cada equipo, nunca en el repositorio; cambiar de CEO es darle su paquete y cambiar las claves"
+      - "Instalador por rol: el CEO instala el repositorio en su equipo y tiene las mismas automatizaciones en minutos"
+      - "Coste cero salvo la cuenta de Claude Code de cada persona"
+  departamentos:   # las tres áreas que usan la aplicación; cada una con su espacio, sus herramientas y lo que aprueba
+    - id: direccion
+      nombre: Dirección
+      quien: "Rafa y Paula → CEO desde la fase 2 · gestoría"
+      herramientas: ["Aplicación: panel de la empresa y aprobaciones", "Banco de la SL con API", "Mercury o Revolut Business (LLC)", "Facturación con Veri*factu", "Firma electrónica"]
+      aprueba: "Precios, liquidación del día 5, pagos (dos llaves), impuestos, altas y bajas de personas"
+    - id: comercial
+      nombre: Comercial
+      quien: "Miguel + comerciales"
+      herramientas: ["Aplicación: CRM, propuestas y comisiones", "Grabación de la primera reunión", "Firma electrónica", "Material de venta: dossier, vídeos, argumentario", "Correo y calendario"]
+      aprueba: "Envío de propuestas, material de venta, renovaciones con el cliente"
+    - id: operaciones
+      nombre: Operaciones
+      quien: "Christian + programadores"
+      herramientas: ["Claude Code", "GitHub: un repositorio por proyecto", "AWS (eu-west-1)", "Aplicación: proyectos, horas y tickets"]
+      aprueba: "Estimación técnica, OK de cada arreglo de mantenimiento, avance mensual, entregas"
+  herramientas:
+    - { area: Trabajo,       herramienta: "Claude Code",                         para: "Desarrollo, presupuestos, documentos y automatizaciones" }
+    - { area: Trabajo,       herramienta: "Aplicación interna (este repositorio)", para: "Usuarios, roles, aprobaciones, CRM, facturas" }
+    - { area: Código,        herramienta: "GitHub",                              para: "Repositorios a nombre de cada proyecto" }
+    - { area: Servidores,    herramienta: "AWS (eu-west-1)",                     para: "Aplicación interna y proyectos de clientes" }
+    - { area: Dinero,        herramienta: "Banco de la SL con API",               para: "Cobros, pagos preparados, lectura de movimientos" }
+    - { area: Dinero,        herramienta: "Mercury o Revolut Business (cuentas de la LLC)", para: "Pagos a Rafa, Paula, Christian, Miguel y programadores" }
+    - { area: Dinero,        herramienta: "Facturación propia con Veri*factu",    para: "Facturas legales enviadas a la AEAT" }
+    - { area: Legal,         herramienta: "Firma electrónica",                    para: "Contratos, propuestas y actas de aceptación" }
+    - { area: Archivos,      herramienta: "Google Drive de la empresa (rclone)",  para: "Facturas, presupuestos, contratos y material; las automatizaciones lo suben solas" }
+    - { area: Comunicación,  herramienta: "Zoho Cliq (gratis)",                   para: "Chat interno por área y avisos de las automatizaciones" }
+    - { area: Comunicación,  herramienta: "Correo y calendario de la empresa",    para: "Clientes, recordatorios, reuniones" }
+    - { area: Diagramas,     herramienta: "draw.io",                              para: "Este mapa, generado desde empresa.yaml" }
+    - { area: Externos,      herramienta: "Gestoría (desde la fase 2)",           para: "Contabilidad, impuestos, nóminas" }
+    - { area: Externos,      herramienta: "Asesor fiscal y abogado",              para: "Holding, pactos y contratos" }
+  integraciones: [Banco de la SL, Veri*factu, Gestoría, Precios de España, Claude Code, GitHub, Firma electrónica]
+
+personas:
+  - { id: rafa,      nombre: Rafa,      tipo: socio,   relacion: "Socio de la holding (50 %); no firma; cobra de la LLC",           al_principio: "Arquitectura de empresa: ideas de negocio, estructura y funcionamiento interno, nuevos productos, sistemas con Claude Code, parte legal con Paula" }
+  - { id: paula,     nombre: Paula,     tipo: socio,   relacion: "Socia y administradora de la holding (50 %); cobra de la LLC",   al_principio: "Arquitectura de negocio: visión de negocio, contactos y alianzas, dirección, plan financiero, administración, cobros y pagos (sin gestoría), parte legal con Rafa" }
+  - { id: christian, nombre: Christian, tipo: equipo,  relacion: "Responsable técnico; 25 % de la SL (16,67 % al entrar el CEO); cobra por la LLC",  al_principio: "Desarrollo, presupuestos técnicos, programadores, entregas; lleva AQO y el CRM de Ari" }
+  - { id: miguel,    nombre: Miguel,    tipo: equipo,  relacion: "Responsable comercial; 25 % de la SL (16,67 % al entrar el CEO); cobra por la LLC", al_principio: "Fichar y dirigir comerciales, clientes hasta la firma, contratos de clientes y comerciales" }
+  - { id: ceo,       nombre: CEO nuevo, tipo: equipo,  relacion: "Nómina + variable + 16,67 % de la SL en 4 años; lleva el día a día; la arquitectura sigue con Rafa y Paula",             al_principio: "Entra en la fase 2" }
+  - { id: comerciales, nombre: Comerciales, tipo: externo, relacion: "Agentes autónomos: 30 % de cada proyecto que traen", al_principio: "Traen clientes desde el mes 2" }
+
+# Quién lleva cada área en cada fase: así Paula y Rafa hacen el trabajo al principio y lo
+# van pasando hasta no aparecer en ninguna caja.
+transicion:
+  fases: ["Fase 0-1 · meses 1-9", "Fase 2 · meses 10-15", "Fase 3 · meses 16-27", "Fase 4 · mes 28+"]
+  areas:
+    - { area: Dirección,           quien: [Rafa, Rafa + CEO, CEO, CEO] }
+    - { area: "Arquitectura de empresa: ideas, estructura interna, productos, sistemas y legal", quien: [Rafa, Rafa, Rafa, Rafa] }
+    - { area: "Arquitectura de negocio: visión y contactos", quien: [Paula, Paula, Paula, Paula] }
+    - { area: Administración,      quien: [Paula + sistema (sin gestoría), CEO + gestoría, CEO + gestoría, CEO + gestoría] }
+    - { area: Cobros,              quien: [Paula + sistema, CEO + sistema, CEO + sistema, CEO + sistema] }
+    - { area: Pagos (aprobar),     quien: [Paula, Paula + CEO, CEO (socios si > 1.000 € extra), CEO (socios si > 1.000 € extra)] }
+    - { area: Ventas,              quien: [Miguel + red de Paula, Miguel + red del CEO, Miguel, Miguel] }
+    - { area: Marketing,           quien: [Rafa (material con Claude Code), Rafa → Miguel, Miguel, Miguel] }
+    - { area: Operaciones,         quien: [Christian, Christian + 2.º programador, Christian, Christian] }
+    - { area: Atención al cliente, quien: [Miguel → Christian, Miguel → Christian, Miguel → Christian, Miguel → Christian] }
+    - { area: Sistemas y automatización, quien: [Rafa, Rafa → CEO, CEO (Christian lo mantiene), CEO (Christian lo mantiene)] }
+    - { area: Legal y contratos,   quien: [Rafa + Paula + abogado, CEO + abogado, CEO + abogado, CEO + abogado] }
+  migrar:
+    - "Cada área que alguien deja sale con su manual escrito y sus skills de Claude Code."
+    - "Quien entra trabaja un mes al lado de quien sale antes de quedarse solo."
+    - "Se pasa de fase al cumplir la meta de facturación, no por fecha."
+    - "Fase 4 solo con la prueba de vacaciones superada."
+
+principios:
+  - { titulo: "Un nombre por área",       texto: "Cada una de las 7 áreas tiene un solo responsable, el que decide. «Entre todos» no vale." }
+  - { titulo: "Empresa, no autoempleo",   texto: "Si un nombre aparece en 4 áreas o más, es un puesto de trabajo con varios cargos." }
+  - { titulo: "Orden de salida",          texto: "Primero operaciones, luego administración y cobros, al final ventas y marketing." }
+  - { titulo: "Manual al 80 %",           texto: "Alguien con un manual delante hace el 80 % y devuelve 15 horas a la semana." }
+  - { titulo: "El CEO hereda a los socios", texto: "El CEO hereda el día a día; la arquitectura de empresa y de negocio se queda siempre con Rafa y Paula." }
+  - { titulo: "Todos con porcentaje",     texto: "Holding 50 %; el equipo otro 50 %: Christian y Miguel 25 % cada uno, a tercios cuando entra el CEO." }
+  - { titulo: "Todo legal y declarado",   texto: "La SL cobra con IVA y paga su impuesto; la LLC solo factura el trabajo real del equipo." }
+  - { titulo: "Dos llaves",               texto: "Quien prepara un pago nunca es quien lo aprueba." }
+  - { titulo: "Permisos con el rol",      texto: "Cambiar a una persona es cambiar quién ocupa el rol; los accesos se abren y cierran solos." }
+  - { titulo: "Prueba de vacaciones",     texto: "Un mes sin Rafa ni Paula en el día a día y la empresa sigue facturando y cobrando." }
+  - { titulo: "Empresa como código",      texto: "Toda la empresa está en empresa.yaml; para la siguiente se copia el repositorio." }
+  - { titulo: "Mínimo tiempo de todos",   texto: "Lo que se puede automatizar se automatiza; una persona solo aprueba lo que se sale de las reglas y lee los correos antes de que salgan." }
+  - { titulo: "Plantilla replicable",     texto: "Los números de cada empresa viven en empresa.yaml; el código y los comandos no cambian de una empresa a otra." }
+  - { titulo: "Lo humano, protegido",     texto: "Hacer bien el trabajo, entender al cliente y dirigir con visión no se automatiza: se automatiza todo lo de alrededor." }
+  - { titulo: "Proponen abajo, aprueban arriba", texto: "Comercial y técnico proponen; el CEO aprueba lo operativo; los socios lo estructural." }
+
+repositorio:
+  carpetas:
+    - { ruta: empresa.yaml,            que: "La empresa entera: personas, roles, porcentajes, procesos, herramientas" }
+    - { ruta: install.sh · install.ps1, que: "Instalación en Ubuntu o Windows; pregunta el rol y conecta solo lo suyo" }
+    - { ruta: app/,                    que: "Aplicación web: usuarios, roles, aprobaciones, CRM, facturas" }
+    - { ruta: roles/,                  que: "Manual y skills de Claude Code de cada rol" }
+    - { ruta: .claude/skills/,         que: "presupuesto, facturar, cobros, liquidación, pagos, impuestos, informes" }
+    - { ruta: precios/,                que: "Costes de referencia de España y script que los actualiza" }
+    - { ruta: legal/,                  que: "Plantillas de contratos, pacto de socios, cuentas en participación" }
+    - { ruta: diagramas/,              que: "Este draw.io, generado desde empresa.yaml" }
+    - { ruta: docs/,                   que: "Estructura fiscal y documentos para cada persona" }
+  nueva_empresa:
+    - "Copiar el repositorio."
+    - "Cambiar empresa.yaml: nombre, catálogo, personas, porcentajes."
+    - "Generar diagrama, documentos y accesos."
+    - "La holding pone el capital y nombra al CEO."
+
+fiscal:
+  palancas:
+    - { palanca: Holding,                       que: "Dividendos y plusvalías de las empresas tributan solo sobre el 5 %",                  base: "Art. 21 LIS" }
+    - { palanca: Tipo de microempresa,          que: "Menos del 25 % general si se factura menos de 1 millón; baja cada año hasta 2027",   base: "Ley 7/2024" }
+    - { palanca: Reserva de capitalización,     que: "Dejar el beneficio en la empresa reduce la base del impuesto",                       base: "Art. 25 LIS" }
+    - { palanca: Reserva de nivelación,         que: "Reduce la base de hoy para compensar pérdidas futuras",                              base: "Art. 105 LIS" }
+    - { palanca: Patent box,                    que: "Rentas de software propio registrado (CRM, Portal Doc) con reducción del 60 %",      base: "Art. 23 LIS" }
+    - { palanca: Innovación tecnológica,        que: "Parte del gasto en producto propio se descuenta de la cuota",                        base: "Art. 35 LIS" }
+    - { palanca: Gasto real deducible,          que: "Equipo, comisiones, herramientas y reinversión bajan el beneficio de forma legal",    base: "—" }
+    - { palanca: Sueldo justo,                  que: "Los socios no sacan dinero hasta que lo necesitan; tributa en la sociedad",          base: "—" }
+    - { palanca: Empresa emergente,             que: "15 % durante 4 años para empresas de producto innovador certificadas por ENISA",     base: "Ley 28/2022" }
+  llc_aparte:
+    - "La LLC factura a la SL solo trabajo real (horas de desarrollo) a precio de mercado; la SL se queda con su margen."
+    - "Factura sin IVA español: la SL lo autorrepercute (inversión del sujeto pasivo) y no le cuesta nada."
+    - "Contrato de servicios SL–LLC y documentación de operaciones vinculadas cada año."
+    - "El beneficio de la LLC tributa en el IRPF de sus dueños (atribución de rentas); no es un ahorro, es la forma de pagar al equipo."
+    - "La LLC paga a Rafa, Paula, Christian, Miguel y programadores por Mercury o Revolut Business; quien no es dueño de la LLC le factura como autónomo en España."
+    - "Nunca pasar el beneficio de la SL a la LLC: eso sería una sociedad pantalla."
+  asesor:
+    - "Constitución y estatutos de la holding."
+    - "Cuentas en participación entre la SL de Antonio y la holding."
+    - "Tipo de sociedades de Empresa 1 en su primer año."
+    - "Pacto de socios de cada empresa con el CEO."
+    - "Precio de mercado de la factura LLC → SL, contrato de servicios y operaciones vinculadas."
+    - "Encaje de la LLC con el IRPF de sus dueños."
+
+# Cómo evolucionan equipo, sueldos y porcentajes. Columnas = fases.
+evolucion:
+  fases: ["Fase 0 · meses 1-3 · montaje", "Fase 1 · meses 4-9 · ≈ 8.300 €/mes", "Fase 2 · meses 10-15 · ≈ 15.000 €/mes",
+          "Fase 3 · meses 16-27 · ≈ 23.000 €/mes", "Fase 4 · mes 28+"]
+  equipo:
+    - { quien: Rafa,          valores: ["Arquitectura de empresa: estructura, sistemas y legal", "Ideas de negocio, productos y sistemas", "Arquitectura de empresa; pasa los sistemas a Christian", "Arquitectura de empresa", "Arquitectura de empresa"] }
+    - { quien: Paula,         valores: ["Arquitectura de negocio: visión, contactos, plan financiero, legal", "Dirección, contactos, administración, cobros y pagos", "Arquitectura de negocio; pasa dirección y administración al CEO", "Arquitectura de negocio", "Arquitectura de negocio"] }
+    - { quien: Christian,     valores: ["Repositorios, bolsa de programadores; AQO y CRM de Ari", "Desarrollo y entregas", "Desarrollo + 2.º programador", "Operaciones y sistemas", "Operaciones y sistemas"] }
+    - { quien: Miguel,        valores: ["Ficha los 3 primeros comerciales", "Ventas y comerciales", "Ventas y marketing", "Ventas y marketing", "Ventas y marketing"] }
+    - { quien: CEO,           valores: ["—", "—", "Entra a media jornada: administración y cobros", "Jornada completa: dirección y finanzas", "Dirige el día a día"] }
+    - { quien: Comerciales,   valores: ["Se fichan los 3 primeros", "Traen clientes a comisión", "Más comerciales", "Más comerciales y sectores", "Según crecimiento"] }
+    - { quien: Programadores, valores: ["Bolsa preparada", "Por proyecto", "2.º programador fijo", "Según proyectos", "Según proyectos"] }
+    - { quien: Gestoría,      valores: ["—", "—", "Sí, al crear la SL propia", "Sí", "Sí"] }
+    - { quien: "Dónde se factura", valores: ["SL de Antonio (cuentas en participación)", "SL de Antonio", "SL propia", "SL propia", "SL propia"] }
+  sueldos:   # brutos al mes
+    - { quien: Rafa,        valores: ["0 €", "hasta 1.000 €", "1.500 €", "2.000 €", "2.000 € como máximo"] }
+    - { quien: Paula,       valores: ["0 €", "hasta 1.000 €", "1.500 €", "2.000 €", "2.000 € como máximo"] }
+    - { quien: Christian,   valores: ["0 €", "hasta 1.000 €", "1.500 €", "2.000 €", "2.000 € como máximo"] }
+    - { quien: Miguel,      valores: ["0 €", "hasta 1.000 €", "1.500 €", "2.000 €", "2.000 € como máximo"] }
+    - { quien: CEO,         valores: ["—", "—", "1.000 € + 16,67 % de la SL", "2.000 €", "2.000 € como máximo"] }
+    - { quien: Comerciales, valores: ["—", "30 % de cada cobro", "30 % de cada cobro", "30 % de cada cobro", "30 % de cada cobro"] }
+    - { quien: Programadores, valores: ["—", "por proyecto", "1.000 € fijo (2.º programador)", "1.000 € cada uno", "revisión trimestral"] }
+  porcentajes:
+    - { quien: "Rafa y Paula (holding)", valores: ["45 %", "45 %", "45 %", "45 %", "40,5 % (todos se diluyen igual)"] }
+    - { quien: "Antonio",   valores: ["5 % (10 % de la mitad de Rafa y Paula)", "5 %", "5 %", "5 %", "4,5 % (todos se diluyen igual)"] }
+    - { quien: Christian,   valores: ["25 %, empieza a consolidar", "25 %, consolidando", "16,67 % (entra el CEO)", "16,67 %, consolidando", "15 % (todos se diluyen igual)"] }
+    - { quien: Miguel,      valores: ["25 %, empieza a consolidar", "25 %, consolidando", "16,67 % (entra el CEO)", "16,67 %, consolidando", "15 % (todos se diluyen igual)"] }
+    - { quien: CEO,         valores: ["—", "—", "16,67 %, empieza a consolidar", "16,67 %, consolidando", "15 % (todos se diluyen igual)"] }
+    - { quien: "Nueva persona clave (ejemplo)", valores: ["—", "—", "—", "—", "10 %: todos bajan un 10 % de lo suyo"] }
+  mes_tipo:   # fases 1, 2 y 3
+    fases: ["Fase 1", "Fase 2", "Fase 3"]
+    filas:
+      - { concepto: "Cobrado a clientes (sin IVA)",  valores: [8300, 15000, 23000] }
+      - { concepto: "+ IVA 21 % que paga el cliente (se entrega a Hacienda, no es de la empresa)", valores: [1743, 3150, 4830], aparte: true }
+      - { concepto: "Comisiones (30 %)",            valores: [-2490, -4500, -6900] }
+      - { concepto: "Costes directos (17 %)",       valores: [-1411, -2550, -3910] }
+      - { concepto: "Sueldos",                      valores: [-4000, -7000, -10000] }
+      - { concepto: "Beneficio antes de impuestos",  valores: [399, 950, 2190], total: true }
+      - { concepto: "Impuesto de sociedades (≈ 20 %)", valores: [-80, -190, -438] }
+      - { concepto: "Fondo de la empresa para reinvertir", valores: [319, 760, 1752], total: true }
+  reglas:
+    - "Fase 1: lo que queda tras comisiones y costes se reparte a partes iguales entre los cuatro, hasta 1.000 € cada uno; lo que sobra va a reservas."
+    - "Mes flojo: se reparte lo que haya, a partes iguales."
+    - "Los sueldos solo suben en la revisión trimestral y si hay colchón."
+    - "Fase 2 (meses 10-15): Rafa, Paula, Christian y Miguel con 1.500 € al mes; en la fase 3, 2.000 €. Nadie cobra más de 2.000 € al mes, en ninguna fase."
+    - "No hay dividendos: todo lo que queda tras sueldos e impuesto se acumula en la empresa y los socios deciden dónde reinvertirlo. Los porcentajes valen en una venta o una ampliación."
+    - "Christian y Miguel empiezan con el 25 % cada uno, escrito en el pacto desde el mes 1; pasa a la SL propia cuando se crea."
+    - "Cláusula de dilución: el equipo tiene el 50 %; cuando entra el CEO se reparte en tres partes (16,67 % cada uno) y con cada persona clave nueva se vuelve a dividir a partes iguales. Hasta la fase 3 el 50 % de la holding no se diluye; en la fase 4 se diluyen todos por igual, cada uno en proporción a lo que tiene."
+    - "Antonio presta su SL en las fases 0 y 1; lo que se le dé sale siempre del 50 % de Rafa y Paula, nunca del equipo. Mientras tanto los porcentajes son un derecho escrito en el contrato de cuentas en participación y en el pacto; en la fase 2 se convierten en participaciones de la SL propia."
+    - "En las fases 0 y 1 la actividad va dentro de la SL de Antonio, que ya lleva su contabilidad; Paula prepara los datos con el sistema."
+
+presupuesto:
+  pasos:
+    - { paso: "1. Reunión grabada",   que: "Miguel y Christian con el cliente; se graba en vídeo" }
+    - { paso: "2. Tareas, horas y plazo", que: "La IA saca del vídeo las tareas, las horas por perfil (+ 20 % de colchón) y el plazo" }
+    - { paso: "3. Coste",             que: "Horas × coste por hora en España + servidores + IA + licencias" }
+    - { paso: "4. Precio mínimo",     que: "Coste ÷ (1 − 30 % comercial − 40 % margen) = coste × 3,33" }
+    - { paso: "5. Lista de precios",  que: "Se usa el mayor entre el precio mínimo y la lista; se redondea" }
+    - { paso: "6. Pagos",             que: "Siempre 40 % al firmar · 30 % en el hito intermedio · 30 % a la entrega" }
+    - { paso: "7. Mantenimiento",     que: "Plan según tamaño: < 5.000 € Básico · 5.000-15.000 € Estándar · > 15.000 € Pro" }
+    - { paso: "8. Revisión",          que: "Si cumple todo sale sola; si no, la aprueba el CEO" }
+  ejemplo:
+    - { concepto: "80 h de senior × 40 €/h",            importe: 3200 }
+    - { concepto: "+ 20 % de colchón",                  importe: 640 }
+    - { concepto: "+ IA del proyecto",                  importe: 200 }
+    - { concepto: "Coste total",                        importe: 4040, total: true }
+    - { concepto: "Precio mínimo (× 3,33)",             importe: 13467 }
+    - { concepto: "Precio final redondeado (sin IVA)",  importe: 13500, total: true }
+    - { concepto: "→ 30 % para el comercial",           importe: 4050 }
+    - { concepto: "→ coste",                            importe: 4040 }
+    - { concepto: "→ margen de la empresa (40 %)",      importe: 5410, total: true }
+    - { concepto: "Pagos del cliente: 40 % · 30 % · 30 %", importe: 13500, texto: "5.400 € · 4.050 € · 4.050 € (+ IVA)" }
+
+facturacion:
+  reglas:
+    - { que: "Quién factura al cliente",   como: "La SL, desde el sistema propio con Veri*factu (código QR en cada factura)" }
+    - { que: "Numeración",                 como: "F-AAAA-0001 facturas · R-AAAA-0001 rectificativas · LLC-AAAA-001 las de la LLC a la SL" }
+    - { que: "Cuándo",                     como: "40 % al firmar · 30 % en el hito intermedio · 30 % a la entrega · cuotas de mantenimiento el día 1 · horas extra a fin de mes" }
+    - { que: "Qué lleva",                  como: "Datos de la SL y del cliente, concepto, base, IVA, total, vencimiento y enlace de pago" }
+    - { que: "IVA",                        como: "España 21 % · empresa de la UE sin IVA (inversión del sujeto pasivo) · fuera de la UE sin IVA" }
+    - { que: "Vencimiento",                como: "15 días; recordatorio a los 7 y 15, llamada a los 30, corte del servicio a los 60" }
+    - { que: "Comerciales",                como: "Facturan a la SL su 30 % cuando el cliente ha pagado; el sistema lo comprueba" }
+    - { que: "LLC → SL",                   como: "Una factura al mes con las horas reales de desarrollo, sin IVA español" }
+    - { que: "Equipo → LLC",               como: "Rafa, Paula, Christian, Miguel y programadores facturan a la LLC cada mes, sin IVA" }
+    - { que: "Rectificar",                 como: "Una factura emitida nunca se borra: se hace una rectificativa" }
+    - { que: "Quién revisa",               como: "El sistema las emite solas; Paula (después el CEO) revisa el lote cada semana" }
+
+mantenimiento:
+  planes:
+    columnas: [Básico, Estándar, Pro]
+    filas:
+      - { que: "Cuota",                         valores: ["190 €/mes", "390 €/mes", "690 €/mes"] }
+      - { que: "Para proyectos de",             valores: ["menos de 5.000 €", "5.000 – 15.000 €", "más de 15.000 €"] }
+      - { que: "Horas incluidas al mes",        valores: ["2 h", "5 h", "10 h"] }
+      - { que: "Máximo por semana",             valores: ["1 h", "2 h", "4 h"] }
+      - { que: "Máximo por día",                valores: ["1 h", "1 h", "2 h"] }
+      - { que: "Horario de soporte",            valores: ["L-V 9:00-18:00", "L-V 9:00-18:00", "L-V 9:00-18:00 + urgencias graves"] }
+      - { que: "Respuesta a una consulta",      valores: ["48 h laborables", "24 h laborables", "8 h laborables"] }
+      - { que: "Incidencia grave (no funciona)", valores: ["24 h laborables", "8 h laborables", "4 h"] }
+      - { que: "Hora extra",                    valores: ["55 €/h", "55 €/h", "50 €/h"] }
+      - { que: "Servidor, copias y seguridad",  valores: ["incluido", "incluido", "incluido"] }
+      - { que: "IA incluida",                   valores: ["hasta 20 €/mes", "hasta 50 €/mes", "hasta 100 €/mes"] }
+      - { que: "Canal de soporte",              valores: ["correo y portal de tickets", "correo, portal y teléfono", "correo, portal, teléfono y chat directo"] }
+      - { que: "Monitorización 24 h",           valores: ["caídas del servicio", "caídas y rendimiento", "caídas, rendimiento y errores, con aviso inmediato"] }
+      - { que: "Copias de seguridad",           valores: ["diarias, 7 días", "diarias, 30 días", "diarias, 90 días + copia mensual"] }
+      - { que: "Informe mensual",               valores: ["horas y tickets", "horas, tickets y estado del sistema", "completo + propuestas de mejora"] }
+      - { que: "Reunión de seguimiento",        valores: ["—", "trimestral", "mensual"] }
+      - { que: "Permanencia",                   valores: ["sin permanencia · 30 días de preaviso", "sin permanencia · 30 días de preaviso", "sin permanencia · 30 días de preaviso"] }
+  severidad:
+    - { nivel: "Crítica",  que: "No funciona nada o hay datos en riesgo",         basico: "24 h", estandar: "8 h", pro: "4 h, también fuera de horario" }
+    - { nivel: "Grave",    que: "Una parte importante no funciona",               basico: "48 h", estandar: "24 h", pro: "8 h" }
+    - { nivel: "Normal",   que: "Error que tiene solución provisional",            basico: "5 días", estandar: "3 días", pro: "2 días" }
+    - { nivel: "Consulta", que: "Duda o cambio pequeño",                          basico: "48 h", estandar: "24 h", pro: "8 h" }
+  proceso:
+    - "El cliente abre un ticket (portal, correo o teléfono)"
+    - "La IA lo clasifica por gravedad, lo diagnostica y prepara la solución"
+    - "Christian la revisa, la prueba y da el OK (siempre)"
+    - "Se publica y se descuentan las horas"
+    - "El cliente confirma y se cierra"
+    - "Informe mensual automático: horas, tickets y estado"
+  incluye:
+    - "Corrección de errores de lo entregado."
+    - "Servidor, dominio, certificados y copias de seguridad diarias."
+    - "Actualizaciones de seguridad y de librerías."
+    - "Cambios pequeños dentro de las horas del plan."
+    - "Cambios legales obligatorios (por ejemplo, Veri*factu) dentro de las horas."
+  excluye:
+    - "Funciones nuevas: van con presupuesto aparte."
+    - "Errores causados por terceros o por cambios del cliente."
+    - "Formación y reuniones fuera de las horas del plan."
+    - "Soporte fuera de horario, salvo urgencias graves en el plan Pro."
+  contrato:
+    - "Objeto: el software entregado y su servidor; nada más."
+    - "Horas incluidas al mes, con máximo por día y por semana; no se acumulan de un mes a otro."
+    - "El sistema avisa al cliente al llegar al 80 % de las horas; para seguir hace falta su visto bueno a la hora extra."
+    - "Horario L-V 9:00-18:00, sin festivos nacionales; tiempos de respuesta según el plan."
+    - "Lo que no está incluido se presupuesta aparte antes de hacerlo."
+    - "Sin permanencia: baja con 30 días de preaviso; la cuota se actualiza con el IPC cada año."
+    - "Impago de más de 30 días: se pausa el soporte; más de 60 días: se para el servicio."
+    - "Responsabilidad limitada a las cuotas de los últimos 12 meses."
+    - "La SL es encargada del tratamiento de los datos del cliente (contrato de protección de datos)."
+    - "El código es del cliente cuando ha pagado todo; la SL puede reutilizar sus piezas genéricas."
+    - "El mantenimiento no lleva comisión: las cuotas son todas para la empresa."
+
+# Ciclos que se repiten en la empresa; el último paso vuelve al primero.
+ciclos:
+  - { ciclo: "Comercial",        cada: "continuo",      pasos: ["Miguel ficha comerciales", "Comercial trae cliente", "Primera reunión: Miguel + Christian, grabada", "IA: presupuesto, mantenimiento y contrato", "Se firma o se pierde", "La IA lo registra todo: precio, plazo, cliente, resultado y motivo", "La IA analiza: subir o bajar precios, qué se gana, qué se pierde y por qué, qué hacemos mal"] }
+  - { ciclo: "Proyecto",         cada: "cada cliente",  pasos: ["Firma + 40 %", "Arranque", "Desarrollo y reunión mensual de avance", "Hito + 30 %", "Entrega + 30 %", "Cierre y garantía 3 meses", "Pasa a mantenimiento"] }
+  - { ciclo: "Cobro",            cada: "cada factura",  pasos: ["Sistema factura (F-AAAA, IVA, Veri*factu, vence a 15 días)", "Cliente paga", "Sistema cruza con el banco", "Recordatorio día 7 y 15", "Llamada día 30", "Corte día 60", "Comercial: su 30 % entero del primer pago"] }
+  - { ciclo: "SL → LLC",         cada: "cada mes",      pasos: ["Clientes pagan a la SL con IVA", "Fin de mes: la LLC factura a la SL sueldos + programadores, servidores e IA, sin margen", "La SL aplica el IVA ella misma (inversión del sujeto pasivo): no le cuesta nada", "Aprobación con 2 llaves y la SL paga a la LLC", "La LLC paga por Mercury o Revolut a Rafa, Paula, Christian, Miguel, programadores y proveedores", "Quien no es dueño factura a la LLC como autónomo, sin IVA", "Cada año: contrato SL–LLC, operaciones vinculadas y 5472"] }
+  - { ciclo: "Dinero del mes",   cada: "cada mes",      pasos: ["Día 1: cuotas", "Día 1-4: facturas recibidas", "Día 5: liquidación", "LLC factura a la SL", "Aprobación (2 llaves)", "Día 10: pagos y sueldos", "Reservas e informe"] }
+  - { ciclo: "Mantenimiento",    cada: "cada mes",      pasos: ["Cuota día 1", "Cliente abre ticket", "La IA prepara la solución", "Christian prueba y da el OK", "Aviso al 80 %", "Hora extra o nuevo proyecto", "Renovación anual (IPC)"] }
+  - { ciclo: "Impuestos",        cada: "trimestre / año", pasos: ["Sistema prepara datos", "IVA 303 y retenciones 111 (abr · jul · oct · ene)", "Pagos a cuenta 202", "Sociedades 200 (25 de julio)", "Cuentas anuales (junio-julio)", "LLC: 5472 (15 abr) y annual report (1 jul)", "Sistema avisa 10 días antes"] }
+  - { ciclo: "Personas",         cada: "cuando hace falta", pasos: ["Responsable pide a alguien", "Aprueba CEO o socios", "Anuncio y prueba", "Contrato y accesos", "Onboarding con manual", "Revisión a 3 meses", "Sigue o sale: accesos cerrados"] }
+  - { ciclo: "Gobierno",         cada: "semana / mes / trimestre / año", pasos: ["Lunes: KPI", "Mes: reunión del equipo", "Trimestre: revisión con socios", "Ajuste de sueldos y variables", "Año: presupuesto", "Año: dividendos", "Arquitectura: nuevas ideas"] }
+  - { ciclo: "Crecimiento",      cada: "por fase",      pasos: ["Llegar a la meta de facturación", "Colchón de 3 meses", "Contratar (programador, marketing, comerciales)", "Subir sueldos", "Entra el CEO / nueva persona clave", "Dilución de porcentajes", "Siguiente fase"] }
+
+# Herramientas y coste al mes en cada fase. Precios orientativos de oct-2026, sin IVA (verificarlos al contratar).
+herramientas_por_fase:
+  fases: ["Fase 0 · meses 1-3", "Fase 1 · meses 4-9", "Fase 2 · meses 10-15", "Fase 3 · meses 16-27"]
+  filas:
+    - { area: Correo,               herramienta: "Dominio + Zoho Mail Lite",              para: "Buzones de quien no se reúne con clientes (≈ 1 €/buzón + dominio)",          valores: ["Rafa y Paula · 3 €", "3 €", "+ 2 comerciales · 5 €", "6 buzones · 7 €"] }
+    - { area: Reuniones,            herramienta: "Google Workspace Business Standard",    para: "Correo de quien se reúne con clientes; Meet graba sola cada reunión y la guarda en Drive con transcripción (≈ 14 €/licencia)", valores: ["Miguel y Christian · 28 €", "28 €", "+ CEO · 42 €", "+ 1 · 56 €"] }
+    - { area: Nube,                 herramienta: "Google Drive (2 TB por licencia) + rclone", para: "Todo lo de la empresa en un sitio; Claude lo lee con su conector y rclone lo sincroniza solo", valores: ["incluido", "incluido", "incluido", "incluido"] }
+    - { area: Transcripción,        herramienta: "La de Meet (incluida) · faster-whisper", para: "Meet la hace sola; faster-whisper, gratis, para llamadas fuera de Meet (./empresa grabar)", valores: ["incluido", "incluido", "incluido", "incluido"] }
+    - { area: Chat interno,         herramienta: "Zoho Cliq",                             para: "Canales por área y avisos de las automatizaciones",                        valores: ["gratis", "gratis", "gratis", "gratis"] }
+    - { area: IA,                   herramienta: "Claude Code (Max ≈ 100 € · Pro ≈ 18 €)", para: "Presupuestos, documentos, automatizaciones y desarrollo; cada licencia es de una persona; la IA de cada proyecto la paga el cliente", valores: ["Max · 100 €", "Max + Miguel Pro · 118 €", "+ CEO y programador Pro · 154 €", "+ 2.º Max · 254 €"] }
+    - { area: Código,               herramienta: "GitHub (organización gratuita)",        para: "Plantilla de la empresa y un repositorio por proyecto",                    valores: ["0 €", "0 €", "0 €", "0 €"] }
+    - { area: Firma electrónica,    herramienta: "DocuSeal (código abierto) o AutoFirma",  para: "Contratos, propuestas y actas de entrega",                                 valores: ["0 €", "0 €", "0 €", "0 €"] }
+    - { area: Facturación legal,    herramienta: "Programa con Veri*factu",               para: "Fases 0-1 el de la SL de Antonio; después el de la gestoría",              valores: ["0 €", "0 €", "con la gestoría", "con la gestoría"] }
+    - { area: Banco,                herramienta: "Cuenta de la SL · Mercury (LLC)",       para: "Cobros y pagos; la LLC paga al equipo",                                    valores: ["el de Antonio · 0 €", "el de Antonio · 0 €", "SL propia · 10 €", "10 €"] }
+    - { area: Gestoría,             herramienta: "Gestoría",                              para: "Contabilidad, impuestos y nóminas",                                        valores: ["—", "—", "200 €", "200 €"] }
+  totales: ["≈ 130 €/mes", "≈ 150 €/mes", "≈ 410 €/mes", "≈ 525 €/mes"]
+  reuniones:   # cómo se graba y se aprovecha cada reunión sin que nadie haga nada
+    - "Las reuniones con clientes se convocan por Google Meet desde una cuenta con licencia"
+    - "Meet graba sola (grabación automática activada) y avisa a todos de que se graba"
+    - "Vídeo y transcripción quedan en Drive; rclone los baja al equipo"
+    - "/presupuesto lee la transcripción y saca tareas, horas y precio"
+    - "PDF del presupuesto en Drive y aviso en Cliq"

@@ -1,0 +1,32 @@
+Asunto: Registro automático de facturas de proveedor
+Asunto: Automatización de la contabilidad de proveedores
+Asunto: Las horas dedicadas a registrar facturas
+
+Buenos días:
+
+Una cuestión concreta: qué dedicación mensual supone en su empresa el registro
+de las facturas de proveedor, y sobre qué persona recae.
+
+En Codeintime hemos desarrollado Contalia AI, una aplicación que procesa las
+facturas y tickets a medida que se reciben (PDF, fotografía o correo
+electrónico), extrae los datos y advierte de las incidencias: discrepancias de
+IVA, número de pedido ausente o datos del proveedor incompletos. Solo hay que
+revisar lo señalado; el resto queda preparado para la asesoría.
+
+Es una aplicación propia y en funcionamiento. En la demostración podrán verla
+operando con sus propias facturas, no con ejemplos.
+
+¿Cuántas facturas reciben al mes, aproximadamente? Con ese dato les digo sin
+rodeos si les compensa.
+
+Quedo a su disposición.
+
+Un cordial saludo,
+
+Rafael Orti
+Codeintime
+codeintime.com
+Tel. 634 629 900
+
+Si prefieren no recibir más comunicaciones nuestras, respóndanme indicándolo y
+no volveré a escribirles.

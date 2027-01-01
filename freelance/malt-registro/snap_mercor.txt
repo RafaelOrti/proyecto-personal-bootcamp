@@ -1,0 +1,10 @@
+uid=132_0 RootWebArea "Explore Opportunities | Mercor" url="https://work.mercor.com/explore"
+  uid=132_1 complementary
+    uid=132_2 dialog "We Value Your Privacy" modal
+      uid=132_3 button "Close" focusable focused
+      uid=132_4 StaticText "We and our vendors use cookies and similar technologies to enhance your experience, analyze site traffic, personalize content, and deliver targeted advertising. We need your consent to use non-essential cookies. You can choose which categories to allow below. For more details, please see our Cookie Policy."
+      uid=132_5 link "Cookie Policy" url="https://www.mercor.com/data-privacy-policy"
+        uid=132_6 StaticText "Cookie Policy"
+      uid=132_7 button "Accept All"
+      uid=132_8 button "Reject All"
+      uid=132_9 button "Customize My Choices"

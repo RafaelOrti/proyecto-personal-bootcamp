@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""
+Detecta quién ha respondido, para no mandarle seguimientos.
+
+Lee por IMAP el buzón donde llegan las respuestas y devuelve el conjunto de
+direcciones que han escrito alguna vez. Guarda el resultado en respondidos.txt,
+que también se puede editar a mano.
+
+    python3 respuestas.py            # actualiza respondidos.txt y lo muestra
+
+Si IMAP no está disponible se usa solo respondidos.txt. El enviador, ante la
+duda, NO manda seguimientos: es preferible perder un toque que escribir otra
+vez a alguien que ya contestó.
+"""
+
+import imaplib
+import pathlib
+import re
+import ssl
+import sys
+from email.utils import parseaddr
+
+BASE = pathlib.Path(__file__).parent
+CLAVE = pathlib.Path.home() / '.secrets' / 'zoho_smtp'
+ARCHIVO = BASE / 'respondidos.txt'
+
+# Buzones a revisar: el de envío y el que recibe las respuestas (Reply-To).
+CUENTAS = [
+    ('imap.zoho.eu', 'rafael.oriol@codeintime.com'),
+    ('imap.zoho.eu', 'info@codeintime.com'),
+]
+
+
+def del_archivo():
+    if not ARCHIVO.exists():
+        return set()
+    return {l.strip().lower() for l in ARCHIVO.read_text(encoding='utf-8').splitlines()
+            if l.strip() and not l.startswith('#')}
+
+
+def de_imap(verbose=False):
+    """Direcciones que han escrito al buzón. None si no se pudo consultar."""
+    if not CLAVE.exists():
+        return None
+    pw = CLAVE.read_text().strip()
+    encontrados, alguna_ok = set(), False
+
+    for host, user in CUENTAS:
+        try:
+            m = imaplib.IMAP4_SSL(host, 993, ssl_context=ssl.create_default_context())
+            m.login(user, pw)
+            alguna_ok = True
+            for carpeta in ('INBOX', 'Spam'):
+                try:
+                    if m.select(carpeta)[0] != 'OK':
+                        continue
+                    typ, datos = m.search(None, 'ALL')
+                    ids = datos[0].split()
+                    if not ids:
+                        continue
+                    # Solo cabeceras: rápido y suficiente.
+                    typ, res = m.fetch(b','.join(ids[-800:]),
+                                       '(BODY.PEEK[HEADER.FIELDS (FROM)])')
+                    for parte in res:
+                        if isinstance(parte, tuple):
+                            txt = parte[1].decode('utf-8', 'replace')
+                            m2 = re.search(r'From:\s*(.+)', txt, re.I)
+                            if m2:
+                                addr = parseaddr(m2.group(1))[1].strip().lower()
+                                if addr and '@' in addr:
+                                    encontrados.add(addr)
+                except Exception:
+                    continue
+            m.logout()
+        except Exception as e:
+            if verbose:
+                print(f'  {user}: {type(e).__name__}: {str(e)[:120]}', file=sys.stderr)
+
+    return encontrados if alguna_ok else None
+
+
+def quien_respondio(verbose=False):
+    """Unión de lo detectado por IMAP y lo apuntado a mano. None si IMAP falla
+    y tampoco hay archivo: en ese caso el enviador no debe mandar seguimientos."""
+    manual = del_archivo()
+    auto = de_imap(verbose)
+    if auto is None:
+        return manual if ARCHIVO.exists() else None
+    todos = auto | manual
+    cabecera = ('# Direcciones que ya han respondido: no reciben seguimientos.\n'
+                '# Se actualiza solo con respuestas.py; se puede añadir a mano.\n')
+    ARCHIVO.write_text(cabecera + '\n'.join(sorted(todos)) + '\n', encoding='utf-8')
+    return todos
+
+
+def imap_disponible():
+    """True si el último intento de IMAP funcionó (plan de pago). En Free es False."""
+    return de_imap() is not None
+
+
+def dias_desde_revision():
+    """Días desde la última vez que alguien actualizó respondidos.txt (a mano,
+    con ./revisado o con ./respondio). None si el archivo no existe."""
+    if not ARCHIVO.exists():
+        return None
+    from datetime import date
+    return (date.today() - date.fromtimestamp(ARCHIVO.stat().st_mtime)).days
+
+
+if __name__ == '__main__':
+    r = quien_respondio(verbose=True)
+    if r is None:
+        print('No se pudo consultar IMAP y no hay respondidos.txt.')
+        print('Activa IMAP en Zoho o crea el archivo a mano.')
+        sys.exit(1)
+    print(f'{len(r)} direcciones han respondido alguna vez.')
+    for a in sorted(r)[:20]:
+        print(' ', a)

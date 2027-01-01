@@ -1,0 +1,34 @@
+Asunto: Registro digital de inspecciones y retrabajos
+Asunto: Trazabilidad de defectos y horas de retrabajo
+Asunto: Los partes de inspección en planta
+
+Buenos días:
+
+En muchas plantas la inspección y el retrabajo se siguen registrando en papel o
+en hojas de cálculo, y eso obliga después a dedicar varias jornadas al mes a
+elaborar el informe que espera el cliente.
+
+En Codeintime hemos desarrollado Inspecheck, un sistema en el que el inspector
+registra directamente desde el móvil o la tableta: piezas conformes, no
+conformes y retrabajadas, el defecto concreto seleccionado de un catálogo que
+configuran ustedes, la fotografía asociada y las horas empleadas. El informe
+para el cliente se genera automáticamente.
+
+Es un sistema con años de funcionamiento en planta en control de calidad
+industrial, no un desarrollo en fase inicial.
+
+¿Cómo lo gestionan ustedes hoy, en papel o en Excel? Con ese dato les digo sin
+rodeos si les aporta valor. Y si lo prefieren, se lo mostramos en veinte minutos
+configurado con sus propios catálogos de defectos.
+
+Quedo a su disposición.
+
+Un cordial saludo,
+
+Rafael Orti
+Codeintime
+codeintime.com
+Tel. 634 629 900
+
+Si prefieren no recibir más comunicaciones nuestras, respóndanme indicándolo y
+no volveré a escribirles.

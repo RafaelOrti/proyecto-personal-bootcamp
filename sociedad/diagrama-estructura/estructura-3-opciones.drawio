@@ -1,0 +1,376 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="UYkbAHHjiOem3lFtnxSH">
+    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1870" pageHeight="1720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="&lt;b&gt;VELMEK / TECNICODE · cómo entra y cómo se reparte el dinero · 4 opciones&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="900" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Verde = sociedad o paso en España" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="30" width="230" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Rojo = fuera de España (zona de riesgo)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="30" width="250" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="Amarillo = peligros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1610" y="30" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="PUNTO DE PARTIDA" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fontSize=15;fontStyle=1;align=left;spacingLeft=12;rounded=1;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1790" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="Mercado mundial&lt;br&gt;=&lt;br&gt;CACA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c6">
+          <mxGeometry x="40" y="70" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="Mercado España&lt;br&gt;=&lt;br&gt;Posibilidades" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c6">
+          <mxGeometry x="210" y="70" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="Autónomo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c6">
+          <mxGeometry x="410" y="70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="José María" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c6">
+          <mxGeometry x="625" y="60" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="Ya paga autónomo y me ha comentado que el mantenimiento de la SL es casi igual.&lt;br&gt;Solo hay que pagar la creación: 1,5k (podemos sacar efectivo de Codeintime; son 3k más)." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c6">
+          <mxGeometry x="520" y="150" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="VELMEK&lt;br&gt;SL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c6">
+          <mxGeometry x="860" y="70" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="Comerciales" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c6">
+          <mxGeometry x="1120" y="60" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="truco de LinkedIn&lt;br&gt;&lt;br&gt;contactar a los que teníamos contrato con la SL" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c6">
+          <mxGeometry x="1075" y="145" width="125" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c6" source="c8" target="c9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c6" source="c9" target="c10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c6" source="c10" target="c12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c6" source="c13" target="c12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="OPCIÓN 1 · Vender con las marcas, facturar por Velmek SL y pasar a Tecnicode LLC la parte de los 3" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fontSize=15;fontStyle=1;align=left;spacingLeft=12;rounded=1;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="1790" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="Comerciales" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c19">
+          <mxGeometry x="55" y="80" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="truco de LinkedIn&lt;br&gt;&lt;br&gt;contactar a los que teníamos contrato con la SL" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c19">
+          <mxGeometry x="10" y="165" width="125" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="TECNICODE&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c19">
+          <mxGeometry x="170" y="65" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="VELMEK&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c19">
+          <mxGeometry x="170" y="125" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="&lt;b&gt;VELMEK SL&lt;/b&gt;&lt;br&gt;factura al cliente&lt;br&gt;(José María)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c19">
+          <mxGeometry x="370" y="75" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="&lt;b&gt;TECNICODE&lt;br&gt;LLC&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="c19">
+          <mxGeometry x="620" y="90" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="&lt;b&gt;70 % (tras el 30 % comercial)&lt;/b&gt;&lt;br&gt;se divide entre los 5&lt;br&gt;a partes iguales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c19">
+          <mxGeometry x="370" y="200" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="José María y Garín: 2/5&lt;br&gt;su parte se queda en Velmek" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c19">
+          <mxGeometry x="370" y="280" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="&lt;b&gt;A la LLC van 3/5 del 70 %&lt;/b&gt;&lt;br&gt;la parte de Rafa, Christian y Miguel&lt;br&gt;&lt;br&gt;Variante: Garín se queda fuera, José María entra como project manager y nosotros cobramos nuestra parte por la LLC." style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=8;" vertex="1" parent="c19">
+          <mxGeometry x="810" y="55" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c20" target="c22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="VENDER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c22" target="c24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c23" target="c24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="1 · FACTURA" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c24" target="c25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c25" target="c28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c24" target="c26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c19" source="c26" target="c27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="&lt;b&gt;PELIGROS&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Velmek SL es de 5 socios: seguramente habría que dividirlo entre 5.&lt;br&gt;&lt;br&gt;• La variante B deja fuera a Garín: conflicto con él y con José María.&lt;br&gt;&lt;br&gt;• José María es el administrador: él responde de esas facturas a la LLC.&lt;br&gt;&lt;br&gt;• Viviendo en España, lo que entra en la LLC se declara aquí igual. Sin declarar es lo más peligroso de todo el esquema." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c19">
+          <mxGeometry x="1110" y="50" width="340" height="305" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="&lt;b&gt;CON 100.000 € DE VENTA (IVA aparte: 21.000 a Hacienda)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Comercial 30 %: 30.000 · quedan 70.000&lt;br&gt;&lt;br&gt;• Entre 5: 14.000 por cabeza&lt;br&gt;&lt;br&gt;• José María y Garín (2/5): 28.000, se queda en Velmek&lt;br&gt;&lt;br&gt;• A la LLC (3/5): 42.000&lt;br&gt;&lt;br&gt;• &lt;b&gt;TOTAL COSTES FIJOS: ~2.200 €/año&lt;/b&gt; (LLC: renovación 1.700 + manager 499 $) → quedan 39.800&lt;br&gt;&lt;br&gt;• Por cabeza (÷3): ~13.270, antes del impuesto personal de cada uno" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c19">
+          <mxGeometry x="1470" y="50" width="300" height="305" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="OPCIÓN 2 · Operar por Velmek SL, guardar la parte de Tecnicode y montar después Tecnicode SL (la lleva Miguel)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fontSize=15;fontStyle=1;align=left;spacingLeft=12;rounded=1;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="770" width="1790" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="Comerciales" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c38">
+          <mxGeometry x="55" y="100" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="truco de LinkedIn&lt;br&gt;&lt;br&gt;contactar a los que teníamos contrato con la SL" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c38">
+          <mxGeometry x="10" y="185" width="125" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="TECNICODE&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="170" y="85" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="VELMEK&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="170" y="145" width="120" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="&lt;b&gt;VELMEK SL&lt;/b&gt;&lt;br&gt;&lt;br&gt;21 % IVA: no se cuenta&lt;br&gt;Sociedades: 25 % del beneficio&lt;br&gt;&lt;br&gt;30 % COMERCIAL&lt;br&gt;15 % VELMEK&lt;br&gt;55 % GUARDADO PARA TECNICODE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="360" y="50" width="190" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="&lt;b&gt;MANTENIMIENTO&lt;/b&gt;&lt;br&gt;Se pagan servidores.&lt;br&gt;El beneficio se queda guardado en la empresa.&lt;br&gt;&lt;br&gt;ESPERAR HASTA GANAR 2K" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="360" y="265" width="190" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="55 % guardado&lt;br&gt;&lt;br&gt;TECNICODE ES PROVEEDOR DE VELMEK" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="610" y="95" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="&lt;b&gt;TECNICODE SL&lt;/b&gt;&lt;br&gt;(Miguel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="810" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" value="DEJAR EL DINERO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="975" y="60" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="SE VAN CREANDO OTRAS SL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="975" y="125" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" value="SECTOR INMOBILIARIO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="975" y="185" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="&lt;b&gt;HOLDING&lt;/b&gt;&lt;br&gt;recibe el dinero: ~1,25 %&lt;br&gt;(el IRPF llega al sacarlo a tu cuenta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c38">
+          <mxGeometry x="950" y="250" width="150" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" value="PARAGUAY" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="c38">
+          <mxGeometry x="810" y="255" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" value="&lt;b&gt;TECNICODE&lt;br&gt;LLC&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="c38">
+          <mxGeometry x="810" y="345" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c39" target="c41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c41" target="c43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c42" target="c43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c43" target="c45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c43" target="c44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" value="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c45" target="c46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c44" target="c46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c46" target="c47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c47" target="c48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c48" target="c49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c49" target="c50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c46" target="c51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c38" source="c51" target="c52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" value="&lt;b&gt;PELIGROS&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Lo guardado en Velmek es de Velmek (5 socios) hasta que se traspase: hace falta un papel firmado.&lt;br&gt;&lt;br&gt;• Si Velmek cierra el año sin una factura real de Tecnicode, paga el 25 % también por ese 55 %.&lt;br&gt;&lt;br&gt;• Pasarlo después a Tecnicode SL exige facturas por trabajo real y a precio de mercado. Scala (Rosa, 9-nov) ya avisó de esto mismo con la SL de Ari.&lt;br&gt;&lt;br&gt;• Ceder clientes y mantenimientos: contrato de cesión y permiso de cada cliente.&lt;br&gt;&lt;br&gt;• Rojo (Paraguay → LLC): viviendo en España se declara aquí igual." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c38">
+          <mxGeometry x="1110" y="50" width="340" height="405" as="geometry" />
+        </mxCell>
+        <mxCell id="c67" value="&lt;b&gt;CON 100.000 € DE VENTA (IVA aparte: 21.000 a Hacienda)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Comercial 30.000 · Velmek 15.000 · guardado 55.000&lt;br&gt;&lt;br&gt;• &lt;b&gt;TOTAL COSTES FIJOS: 0 €&lt;/b&gt; para Tecnicode durante el puente (los de la SL los cubre Velmek con su 15 %)&lt;br&gt;&lt;br&gt;• Sin Tecnicode SL que facture: Sociedades 13.750 en Velmek → quedan 41.250, de los 5 socios&lt;br&gt;&lt;br&gt;• Repartido como dividendo de Velmek: Rafa 9.625 · Christian 6.190 · Miguel 6.190 · José María y Garín 19.250&lt;br&gt;&lt;br&gt;• En la cuenta de cada uno: Rafa ~7.720 · Christian ~5.010 · Miguel ~5.010&lt;br&gt;&lt;br&gt;• Con Tecnicode SL ya creada: números de la opción 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c38">
+          <mxGeometry x="1470" y="50" width="300" height="405" as="geometry" />
+        </mxCell>
+        <mxCell id="c68" value="OPCIÓN 3 · Empezar ya con Tecnicode SL (Velmek queda fuera)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fontSize=15;fontStyle=1;align=left;spacingLeft=12;rounded=1;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1270" width="1790" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="c69" value="Comerciales" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c68">
+          <mxGeometry x="55" y="80" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" value="truco de LinkedIn&lt;br&gt;&lt;br&gt;contactar a los que teníamos contrato con la SL" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c68">
+          <mxGeometry x="10" y="165" width="125" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" value="CLIENTE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="170" y="85" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c72" value="TECNICODE&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="330" y="85" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c73" value="&lt;b&gt;TECNICODE SL&lt;/b&gt;&lt;br&gt;Miguel administrador&lt;br&gt;Rafa 51 % socio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="510" y="70" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c74" value="DEJAR EL DINERO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="740" y="90" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c75" value="SE VAN CREANDO OTRAS SL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="905" y="50" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c76" value="SECTOR INMOBILIARIO" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="905" y="105" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="c77" value="&lt;b&gt;HOLDING&lt;/b&gt;&lt;br&gt;recibe el dinero: ~1,25 %&lt;br&gt;(el IRPF llega al sacarlo a tu cuenta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c68">
+          <mxGeometry x="905" y="160" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c78" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c69" target="c71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c71" target="c72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c80" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c72" target="c73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c73" target="c74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c74" target="c75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c83" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c74" target="c76">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c84" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c74" target="c77">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c85" value="Velmek queda fuera: no factura ni cobra nada de estas ventas." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c68">
+          <mxGeometry x="470" y="180" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c86" value="&lt;b&gt;EJEMPLO DE UN MES (tus números)&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" vertex="1" parent="c68">
+          <mxGeometry x="40" y="300" width="400" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c87" value="Cliente paga&lt;br&gt;&lt;b&gt;12K&lt;/b&gt; + % comerciales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="40" y="335" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c88" value="Entran&lt;br&gt;&lt;b&gt;10K&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="220" y="335" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c89" value="&lt;b&gt;600&lt;/b&gt;&lt;br&gt;autónomo de Miguel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="360" y="335" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c90" value="&lt;b&gt;6K&lt;/b&gt; equipo&lt;br&gt;2K por cabeza × 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="530" y="335" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c91" value="&lt;b&gt;3K beneficio&lt;/b&gt;&lt;br&gt;750 Hacienda (25 %)&lt;br&gt;2.250 en la empresa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="710" y="335" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c92" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c87" target="c88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c93" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c88" target="c89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c94" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c89" target="c90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c95" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c68" source="c90" target="c91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c96" value="Mantenimiento:&lt;br&gt;&lt;b&gt;1K&lt;/b&gt; · &lt;b&gt;500&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c68">
+          <mxGeometry x="910" y="335" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c97" value="Los 2K por cabeza salen por nómina o factura: cada uno paga su IRPF." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" vertex="1" parent="c68">
+          <mxGeometry x="530" y="405" width="350" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c98" value="&lt;b&gt;PELIGROS Y COSTES&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Cuesta desde el primer día aunque no haya ventas: crear ~1,5k, gestoría y el autónomo de Miguel (~600/mes).&lt;br&gt;&lt;br&gt;• Miguel es el administrador y responde él: pacto de socios firmado que recoja tu 51 %.&lt;br&gt;&lt;br&gt;• Con el 51 %, si trabajas en ella puede tocarte autónomo: preguntarlo al gestor.&lt;br&gt;&lt;br&gt;• A favor: no hay traspasos después, nada rojo, y posible 15 % de Sociedades los dos primeros años con beneficio (confirmar)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c68">
+          <mxGeometry x="1110" y="50" width="340" height="395" as="geometry" />
+        </mxCell>
+        <mxCell id="c99" value="&lt;b&gt;CON 100.000 € DE VENTA (IVA aparte: 21.000 a Hacienda)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• &lt;b&gt;TOTAL COSTES FIJOS: ~10.500 € el año 1&lt;/b&gt; (crear 1.500 + gestoría 1.800 + autónomo de Miguel 7.200). Después ~9.000 €/año&lt;br&gt;&lt;br&gt;• Comercial 30.000 · Tecnicode SL 70.000 (sin el 15 % de Velmek)&lt;br&gt;&lt;br&gt;• 70.000 − 10.500 − Sociedades 14.875 → quedan 44.625&lt;br&gt;&lt;br&gt;• Por cabeza (÷3): 14.875 → ~11.870 en su cuenta&lt;br&gt;&lt;br&gt;• Si se queda en la SL o en el holding: sin IRPF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c68">
+          <mxGeometry x="1470" y="50" width="300" height="395" as="geometry" />
+        </mxCell>
+        <mxCell id="c100" value="OPCIÓN 4 · Tecnicode SL y los tres cobramos como autónomos (cada uno factura su trabajo a la SL)" style="swimlane;whiteSpace=wrap;html=1;startSize=36;fontSize=15;fontStyle=1;align=left;spacingLeft=12;rounded=1;swimlaneFillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1770" width="1790" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c101" value="Comerciales" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="c100">
+          <mxGeometry x="55" y="80" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c102" value="truco de LinkedIn&lt;br&gt;&lt;br&gt;contactar a los que teníamos contrato con la SL" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=top;" vertex="1" parent="c100">
+          <mxGeometry x="10" y="165" width="125" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c103" value="CLIENTE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="170" y="85" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c104" value="TECNICODE&lt;br&gt;MARCA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="330" y="85" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c105" value="&lt;b&gt;TECNICODE SL&lt;/b&gt;&lt;br&gt;Miguel administrador" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="510" y="70" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c106" value="&lt;b&gt;VELMEK SL&lt;/b&gt;&lt;br&gt;(José María)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="510" y="215" width="170" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="c107" value="&lt;b&gt;Rafa&lt;/b&gt;&lt;br&gt;autónomo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="760" y="45" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="c108" value="&lt;b&gt;Christian&lt;/b&gt;&lt;br&gt;autónomo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="760" y="103" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="c109" value="&lt;b&gt;Miguel&lt;/b&gt;&lt;br&gt;autónomo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="c100">
+          <mxGeometry x="760" y="161" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="c110" value="&lt;b&gt;Cada uno paga&lt;/b&gt;&lt;br&gt;cuota de autónomo&lt;br&gt;su gestoría&lt;br&gt;su IRPF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="c100">
+          <mxGeometry x="940" y="70" width="145" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c111" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c101" target="c103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c112" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c103" target="c104">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c113" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c104" target="c105">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c114" value="factura real cada mes&lt;br&gt;si una vende lo de la otra" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;" edge="1" parent="c100" source="c105" target="c106">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c115" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c105" target="c107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c116" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c107" target="c110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c117" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c105" target="c108">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c118" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c108" target="c110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c119" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c105" target="c109">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c120" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="c100" source="c109" target="c110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c121" value="La SL reparte casi todo en facturas de los tres: apenas le queda beneficio y apenas paga Sociedades." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" vertex="1" parent="c100">
+          <mxGeometry x="510" y="300" width="575" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c122" value="&lt;b&gt;PELIGROS Y COSTES&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Cuota de autónomo sin descuentos: ~315 €/mes cada uno (3.780/año), haya ventas o no.&lt;br&gt;&lt;br&gt;• Gestoría: SL ~1.800/año, más ~600/año por cada autónomo.&lt;br&gt;&lt;br&gt;• Los tres de alta y facturando trabajo real cada mes, a precio de mercado (socio y SL son partes vinculadas).&lt;br&gt;&lt;br&gt;• Se paga IRPF por la escala general: sale más alto que el dividendo para quien ya tiene sueldo.&lt;br&gt;&lt;br&gt;• A favor: todo en España, se cotiza y el dinero llega cada mes." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c100">
+          <mxGeometry x="1110" y="50" width="340" height="345" as="geometry" />
+        </mxCell>
+        <mxCell id="c123" value="&lt;b&gt;CON 100.000 € DE VENTA (IVA aparte: 21.000 a Hacienda)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• &lt;b&gt;TOTAL COSTES FIJOS: ~16.440 € el año 1&lt;/b&gt;: SL 3.300 (crear 1.500 + gestoría 1.800) + 4.380 por cabeza × 3 (autónomo 3.780 + gestoría 600). Después ~14.940 €/año&lt;br&gt;&lt;br&gt;• VENDE VELMEK, 55.000: − 3.300 → 51.700 en facturas → 17.230 por cabeza − 4.380 = 12.850 antes de IRPF&lt;br&gt;&lt;br&gt;• VENDE TECNICODE DIRECTO, 70.000: 66.700 → 22.230 por cabeza − 4.380 = 17.850 antes de IRPF&lt;br&gt;&lt;br&gt;• Con IRPF del 37 %: ~8.100 y ~11.250 en la cuenta de cada uno" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="c100">
+          <mxGeometry x="1470" y="50" width="300" height="345" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

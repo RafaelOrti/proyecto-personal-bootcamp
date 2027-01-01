@@ -1,0 +1,35 @@
+uid=41_0 RootWebArea "freelancermap.com | Freelance IT projects, jobs and contract roles" url="https://www.freelancermap.com/registration?ref=navigation"
+  uid=41_1 banner
+    uid=41_2 link "logo" url="https://www.freelancermap.com/"
+  uid=41_3 main
+    uid=46_0 heading "Place of residence" level="1"
+    uid=46_1 StaticText "Postal code"
+    uid=46_2 textbox "Postal code" value="03700"
+    uid=46_3 StaticText "City"
+    uid=46_4 textbox "City" value="Dénia"
+    uid=46_5 StaticText "Country"
+    uid=46_6 StaticText " "
+    uid=46_7 StaticText "*"
+    uid=46_8 textbox
+    uid=46_9 log live="polite" relevant="additions text"
+    uid=47_0 StaticText "Spain"
+    uid=46_11 combobox autocomplete="list" expandable haspopup="menu"
+    uid=43_7 StaticText ""
+    uid=46_12 IframePresentational "reCAPTCHA"
+    uid=43_7 StaticText ""
+    uid=47_1 StaticText "Please confirm that you are not a robot."
+    uid=46_13 button "Cancel"
+    uid=46_14 button "Back"
+    uid=46_15 button "Complete registration"
+  uid=48_0 Iframe "recaptcha challenge expires in two minutes" focusable focused
+    uid=48_1 RootWebArea "reCAPTCHA" url="https://www.google.com/recaptcha/api2/bframe?hl=en&v=ox8dsmiqR62P1bqhciWOn7Fg&k=6LernhoUAAAAADFYG6GtGRbIxTi6DUpgIfKgpnvv&bft=0dAFcWeA4pK3Zh6I7UGRXxa9F0i2yZ7bDair_2Qo84W8K5t2PnZGK0a_E3Trz5Pb2X3O0dgKvchr76WVoiOuHjfQ0AxFvVz5X_EQ"
+      uid=48_2 dialog modal
+        uid=48_3 generic
+        uid=48_4 StaticText "Select all squares with"
+        uid=48_5 StaticText "bicycles"
+        uid=48_6 generic live="polite" relevant="additions text"
+        uid=48_7 button "Get a new challenge"
+        uid=48_8 button "Get an audio challenge"
+        uid=48_9 button "Help"
+        uid=48_10 button "SKIP"
+        uid=48_11 generic

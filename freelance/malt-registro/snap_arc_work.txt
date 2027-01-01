@@ -1,0 +1,329 @@
+uid=69_0 RootWebArea "Hire Top Remote Software Developers for Full-Time Positions" url="https://arc.dev/d/parsing/work-experiences"
+  uid=97_0 banner
+    uid=97_1 link "Arc homepage" url="https://arc.dev/talent"
+    uid=97_2 image "Rafael Oriol Ortí Carrió" url="https://ucarecdn.com/2f4d53c5-bd53-4f69-9292-ad28ab68feeb/-/scale_crop/32x32/smart/"
+  uid=97_3 heading "Work experience" level="3"
+  uid=97_4 StaticText "Add your complete work history to highlight your skills, accomplishments, and career growth."
+  uid=99_0 StaticText "Company"
+  uid=99_1 textbox required value="AKTRION (International UK Company)"
+  uid=99_2 StaticText "Job title"
+  uid=99_3 textbox required value="FULL STACK/BACKEND TECH LEAD"
+  uid=99_4 combobox expandable haspopup="listbox"
+    uid=99_5 button "MongoDB"
+    uid=99_6 button "Test driven development"
+    uid=99_7 button "Docker"
+    uid=99_8 button "TypeScript"
+    uid=99_9 button "RxJS"
+    uid=99_10 button "React"
+    uid=99_11 button "Jenkins"
+    uid=99_12 button "Kubernetes"
+    uid=99_13 button "Scalability"
+    uid=99_14 button "CI/CD"
+    uid=99_15 button "Design Patterns"
+    uid=99_16 button "Material Design"
+    uid=99_17 button "Query Optimization"
+    uid=99_18 button "Relational Database"
+    uid=99_19 button "Domain-Driven Design"
+    uid=99_20 button "Repository pattern"
+    uid=99_21 button "Agile"
+    uid=99_22 button "Hexagonal architecture"
+    uid=99_23 button "NgRx"
+    uid=99_24 button "Styled-Components"
+    uid=99_25 button "AWS"
+    uid=99_26 button "Express.js"
+    uid=99_27 textbox "Technical skills used" autocomplete="list" required
+  uid=99_28 StaticText "From"
+  uid=99_29 button "2024" haspopup="listbox"
+  uid=99_30 button "September" haspopup="listbox"
+  uid=99_31 StaticText "To"
+  uid=99_32 button "Year" disableable disabled haspopup="listbox"
+  uid=99_33 button "Month" disableable disabled haspopup="listbox"
+  uid=99_34 checkbox "I currently work here" checked
+  uid=99_35 StaticText "I currently work here"
+  uid=99_36 StaticText "Description"
+  uid=99_37 StaticText " *"
+  uid=99_38 button
+  uid=99_39 button
+  uid=99_40 button
+  uid=99_41 button
+  uid=99_42 button
+  uid=99_43 button
+  uid=99_44 textbox "description" multiline value="Frontend: React, RxJS, NgRx, Styled-components, Material Design, TypeScript, and modern optimization techniques.
+Backend: Development using Express.js, design patterns such as factory and repository, Business Logic Layer (BLL), MongoDB aggregates, agile methodologies, and orchestrated services.
+Architecture: Domain-Driven Design (DDD), Test-Driven Development (TDD), hexagonal architecture, and advanced design patterns.
+DevOps: Docker, Kubernetes, Jenkins, AWS, and CI/CD pipelines.
+Databases: Relational and non-relational databases, query optimization, and scalable structures.
+Key Contributions:Worked on the Belgium branch application, supporting the CTO and CEO in making critical business decisions.
+Designed the business logic and the application structure for an international platform.
+Conducted technical analyses of the application's current state to identify issues and improvement opportunities.
+Explored and addressed technical challenges, providing solutions and explaining the technical and economic implications of each.
+Delivered all client-requested features, ensuring high-quality implementation aligned with business needs.
+
+"
+    uid=99_45 list
+      uid=99_46 listitem level="1"
+        uid=99_47 generic
+          uid=99_48 StaticText "Frontend: React, RxJS, NgRx, Styled-components, Material Design, TypeScript, and modern optimization techniques."
+      uid=99_49 listitem level="1"
+        uid=99_50 generic
+          uid=99_51 StaticText "Backend: Development using Express.js, design patterns such as factory and repository, Business Logic Layer (BLL), MongoDB aggregates, agile methodologies, and orchestrated services."
+      uid=99_52 listitem level="1"
+        uid=99_53 generic
+          uid=99_54 StaticText "Architecture: Domain-Driven Design (DDD), Test-Driven Development (TDD), hexagonal architecture, and advanced design patterns."
+      uid=99_55 listitem level="1"
+        uid=99_56 generic
+          uid=99_57 StaticText "DevOps: Docker, Kubernetes, Jenkins, AWS, and CI/CD pipelines."
+      uid=99_58 listitem level="1"
+        uid=99_59 generic
+          uid=99_60 StaticText "Databases: Relational and non-relational databases, query optimization, and scalable structures."
+      uid=99_61 listitem level="1"
+        uid=99_62 generic
+          uid=99_63 StaticText "Key Contributions:Worked on the Belgium branch application, supporting the CTO and CEO in making critical business decisions.
+Designed the business logic and the application structure for an international platform.
+Conducted technical analyses of the application's current state to identify issues and improvement opportunities.
+Explored and addressed technical challenges, providing solutions and explaining the technical and economic implications of each.
+Delivered all client-requested features, ensuring high-quality implementation aligned with business needs.
+
+"
+  uid=99_64 StaticText "1231 / 2000"
+  uid=99_65 button "Delete"
+  uid=99_66 StaticText "Company"
+  uid=99_67 textbox required value="ALLFUNDS (International Netherlands Company)"
+  uid=99_68 StaticText "Job title"
+  uid=99_69 textbox required value="FULL STACK Programmer"
+  uid=99_70 combobox expandable haspopup="listbox"
+    uid=99_71 button "MongoDB"
+    uid=99_72 button "Test driven development"
+    uid=99_73 button "Docker"
+    uid=99_74 button "Webpack"
+    uid=99_75 button "Redux"
+    uid=99_76 button "TypeScript"
+    uid=99_77 button "React"
+    uid=99_78 button "Jenkins"
+    uid=99_79 button "Microservices"
+    uid=99_80 button "Babel"
+    uid=99_81 button "Kubernetes"
+    uid=99_82 button "Design Patterns"
+    uid=99_83 button "Relational Database"
+    uid=99_84 button "Repository"
+    uid=99_85 button "Domain-Driven Design"
+    uid=99_86 button "Materials science"
+    uid=99_87 button "Agile"
+    uid=99_88 button "Orchestration"
+    uid=99_89 button "Hexagonal architecture"
+    uid=99_90 button "Styled-Components"
+    uid=99_91 button "AWS"
+    uid=99_92 textbox "Technical skills used" autocomplete="list" required
+  uid=99_93 StaticText "From"
+  uid=99_94 button "2024" haspopup="listbox"
+  uid=99_95 button "September" haspopup="listbox"
+  uid=99_96 StaticText "To"
+  uid=99_97 button "Year" haspopup="listbox"
+  uid=99_98 button "Month" haspopup="listbox"
+  uid=99_99 checkbox "I currently work here"
+  uid=99_100 StaticText "I currently work here"
+  uid=99_101 StaticText "Description"
+  uid=99_102 StaticText " *"
+  uid=99_103 button
+  uid=99_104 button
+  uid=99_105 button
+  uid=99_106 button
+  uid=99_107 button
+  uid=99_108 button
+  uid=99_109 textbox "description" multiline value="Frontend: React, Styled-components, Redux, Material, Webpack, Babel, TypeScript.
+Backend: Factory pattern, repositories, BLL, datapool, MongoDB aggregates, agile methodologies, Docker, Kubernetes, microservices, orchestration services.
+Architecture: Domain-Driven Design (DDD), Test-Driven Development (TDD), hexagonal architecture, and advanced design patterns.
+DevOps: Docker, Jenkins, Kubernetes, AWS, and more.
+Databases: Relational and non-relational databases."
+    uid=99_110 list
+      uid=99_111 listitem level="1"
+        uid=99_112 generic
+          uid=99_113 StaticText "Frontend: React, Styled-components, Redux, Material, Webpack, Babel, TypeScript."
+      uid=99_114 listitem level="1"
+        uid=99_115 generic
+          uid=99_116 StaticText "Backend: Factory pattern, repositories, BLL, datapool, MongoDB aggregates, agile methodologies, Docker, Kubernetes, microservices, orchestration services."
+      uid=99_117 listitem level="1"
+        uid=99_118 generic
+          uid=99_119 StaticText "Architecture: Domain-Driven Design (DDD), Test-Driven Development (TDD), hexagonal architecture, and advanced design patterns."
+      uid=99_120 listitem level="1"
+        uid=99_121 generic
+          uid=99_122 StaticText "DevOps: Docker, Jenkins, Kubernetes, AWS, and more."
+      uid=99_123 listitem level="1"
+        uid=99_124 generic
+          uid=99_125 StaticText "Databases: Relational and non-relational databases."
+  uid=99_126 StaticText "516 / 2000"
+  uid=99_127 button "Delete"
+  uid=99_128 StaticText "Company"
+  uid=99_129 textbox required value="DECODITIVE (International Spanish Company)"
+  uid=99_130 StaticText "Job title"
+  uid=99_131 textbox required value="CTO/FREELANCE"
+  uid=99_132 combobox expandable haspopup="listbox"
+    uid=99_133 button "Python"
+    uid=99_134 button "Node.js"
+    uid=99_135 button "MongoDB"
+    uid=99_136 button "React"
+    uid=99_137 button "Computer Vision"
+    uid=99_138 button "MERN Stack"
+    uid=99_139 button "Neuromarketing"
+    uid=99_140 button "Heatmaps"
+    uid=99_141 button "Fastapi"
+    uid=99_142 button "Express.js"
+    uid=99_143 textbox "Technical skills used" autocomplete="list" required
+  uid=99_144 StaticText "From"
+  uid=99_145 button "2024" haspopup="listbox"
+  uid=99_146 button "September" haspopup="listbox"
+  uid=99_147 StaticText "To"
+  uid=99_148 button "Year" haspopup="listbox"
+  uid=99_149 button "Month" haspopup="listbox"
+  uid=99_150 checkbox "I currently work here"
+  uid=99_151 StaticText "I currently work here"
+  uid=99_152 StaticText "Description"
+  uid=99_153 StaticText " *"
+  uid=99_154 button
+  uid=99_155 button
+  uid=99_156 button
+  uid=99_157 button
+  uid=99_158 button
+  uid=99_159 button
+  uid=99_160 textbox "description" multiline value="MERN Team: Led the development of full-stack MERN applications as the sole developer, delivering high-quality solutions tailored to client needs.
+Artificial Intelligence Team: Managed a team of 3 developers to design and train an advanced artificial vision algorithm for neuromarketing purposes, generating attention heatmaps using Python and FastAPI."
+    uid=99_161 list
+      uid=99_162 listitem level="1"
+        uid=99_163 generic
+          uid=99_164 StaticText "MERN Team: Led the development of full-stack MERN applications as the sole developer, delivering high-quality solutions tailored to client needs."
+      uid=99_165 listitem level="1"
+        uid=99_166 generic
+          uid=99_167 StaticText "Artificial Intelligence Team: Managed a team of 3 developers to design and train an advanced artificial vision algorithm for neuromarketing purposes, generating attention heatmaps using Python and FastAPI."
+  uid=99_168 StaticText "377 / 2000"
+  uid=99_169 button "Delete"
+  uid=99_170 StaticText "Company"
+  uid=99_171 textbox required value="SENSOFRUITS (Agro Spanish Company)"
+  uid=99_172 StaticText "Job title"
+  uid=99_173 textbox required value="MERN Programmer/FREELANCE"
+  uid=99_174 combobox expandable haspopup="listbox"
+    uid=99_175 button "Python"
+    uid=99_176 button "SQL"
+    uid=99_177 button "OpenCV"
+    uid=99_178 button "Tkinter"
+    uid=99_179 button "Fastapi"
+    uid=99_180 textbox "Technical skills used" autocomplete="list" required
+  uid=99_181 StaticText "From"
+  uid=99_182 button "2024" haspopup="listbox"
+  uid=99_183 button "September" haspopup="listbox"
+  uid=99_184 StaticText "To"
+  uid=99_185 button "Year" haspopup="listbox"
+  uid=99_186 button "Month" haspopup="listbox"
+  uid=99_187 checkbox "I currently work here"
+  uid=99_188 StaticText "I currently work here"
+  uid=99_189 StaticText "Description"
+  uid=99_190 StaticText " *"
+  uid=99_191 button
+  uid=99_192 button
+  uid=99_193 button
+  uid=99_194 button
+  uid=99_195 button
+  uid=99_196 button
+  uid=99_197 textbox "description" multiline value="Developed AI and artificial vision solutions using Python, Tkinter, OpenCV, and FastAPI.
+Designed and implemented data-driven applications with SQL for agricultural sector innovations."
+    uid=99_198 list
+      uid=99_199 listitem level="1"
+        uid=99_200 generic
+          uid=99_201 StaticText "Developed AI and artificial vision solutions using Python, Tkinter, OpenCV, and FastAPI."
+      uid=99_202 listitem level="1"
+        uid=99_203 generic
+          uid=99_204 StaticText "Designed and implemented data-driven applications with SQL for agricultural sector innovations."
+  uid=99_205 StaticText "210 / 2000"
+  uid=99_206 button "Delete"
+  uid=99_207 StaticText "Company"
+  uid=99_208 textbox required value="AGROFRESH (International USA Company)"
+  uid=99_209 StaticText "Job title"
+  uid=99_210 textbox required value="MERN/PYTHON/C++ Programmer (Team Lead)"
+  uid=99_211 combobox expandable haspopup="listbox"
+    uid=99_212 button "Python"
+    uid=99_213 button "Node.js"
+    uid=99_214 button "MongoDB"
+    uid=99_215 button "Meteor"
+    uid=99_216 button "Docker"
+    uid=99_217 button "Redux"
+    uid=99_218 button "OpenCV"
+    uid=99_219 button "React"
+    uid=99_220 button "Azure"
+    uid=99_221 button "Computer Vision"
+    uid=99_222 button "Kubernetes"
+    uid=99_223 button "MATLAB"
+    uid=99_224 button "CI/CD"
+    uid=99_225 button "Machine Learning"
+    uid=99_226 button "Keras"
+    uid=99_227 button "High Profile client communication"
+    uid=99_228 textbox "Technical skills used" autocomplete="list" required
+  uid=99_229 StaticText "From"
+  uid=99_230 button "2024" haspopup="listbox"
+  uid=99_231 button "September" haspopup="listbox"
+  uid=99_232 StaticText "To"
+  uid=99_233 button "Year" haspopup="listbox"
+  uid=99_234 button "Month" haspopup="listbox"
+  uid=99_235 checkbox "I currently work here"
+  uid=99_236 StaticText "I currently work here"
+  uid=99_237 StaticText "Description"
+  uid=99_238 StaticText " *"
+  uid=99_239 button
+  uid=99_240 button
+  uid=99_241 button
+  uid=99_242 button
+  uid=99_243 button
+  uid=99_244 button
+  uid=99_245 textbox "description" multiline value="Leadership: Led two multidisciplinary teams:Full Stack Team: Focused on developing and maintaining applications using React, Node.js, MongoDB, and Redux.
+Artificial Intelligence Team: Built and deployed AI solutions with Python, OpenCV, Keras, and Matlab.
+
+
+Full Stack Development: Designed and implemented scalable applications with Node.js, React, and MongoDB, leveraging modern frameworks such as Meteor.
+Machine Learning: Supervised the development of computer vision models and machine learning algorithms for industrial and client-facing applications.
+DevOps: Streamlined CI/CD pipelines using Kubernetes, Docker, and Azure.
+Client Engagement: Maintained direct client communication, delivering tailored solutions aligned with business goals.
+Key Projects:Department management systems for purchasing, task tracking, and attendance.
+AI-driven models for operational automation and optimization.
+
+"
+    uid=99_246 list
+      uid=99_247 listitem level="1"
+        uid=99_248 generic
+          uid=99_249 StaticText "Leadership: Led two multidisciplinary teams:Full Stack Team: Focused on developing and maintaining applications using React, Node.js, MongoDB, and Redux.
+Artificial Intelligence Team: Built and deployed AI solutions with Python, OpenCV, Keras, and Matlab.
+
+"
+      uid=99_250 listitem level="1"
+        uid=99_251 generic
+          uid=99_252 StaticText "Full Stack Development: Designed and implemented scalable applications with Node.js, React, and MongoDB, leveraging modern frameworks such as Meteor."
+      uid=99_253 listitem level="1"
+        uid=99_254 generic
+          uid=99_255 StaticText "Machine Learning: Supervised the development of computer vision models and machine learning algorithms for industrial and client-facing applications."
+      uid=99_256 listitem level="1"
+        uid=99_257 generic
+          uid=99_258 StaticText "DevOps: Streamlined CI/CD pipelines using Kubernetes, Docker, and Azure."
+      uid=99_259 listitem level="1"
+        uid=99_260 generic
+          uid=99_261 StaticText "Client Engagement: Maintained direct client communication, delivering tailored solutions aligned with business goals."
+      uid=99_262 listitem level="1"
+        uid=99_263 generic
+          uid=99_264 StaticText "Key Projects:Department management systems for purchasing, task tracking, and attendance.
+AI-driven models for operational automation and optimization.
+
+"
+  uid=99_265 StaticText "974 / 2000"
+  uid=99_266 button "Delete"
+  uid=99_267 button "Add work experience"
+  uid=99_268 button "Back"
+  uid=99_269 button "Skip this step"
+  uid=99_270 button "Next"
+  uid=97_14 heading "Create your Arc profile" level="2"
+  uid=97_15 StaticText "Review the information parsed from your resume."
+  uid=97_16 StaticText "1"
+  uid=97_17 StaticText "Summary"
+  uid=97_18 StaticText "2"
+  uid=97_19 StaticText "Education"
+  uid=97_20 StaticText "3"
+  uid=97_21 StaticText "Work experience"
+  uid=97_22 StaticText "4"
+  uid=97_23 StaticText "Projects"
+  uid=85_33 alert atomic live="assertive" relevant="additions text"
+    uid=85_34 StaticText "Hire Top Remote Software Developers for Full-Time Positions"

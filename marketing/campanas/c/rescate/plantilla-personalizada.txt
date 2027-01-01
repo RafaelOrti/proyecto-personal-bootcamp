@@ -1,0 +1,37 @@
+Asunto: El programa de {empresa} lo hizo alguien que ya no está
+Asunto: ¿Quién mantiene el programa de gestión de {empresa} el día que falle?
+Asunto: El proveedor de software de {empresa} ya no es el de antes
+
+Buenos días((si empresa:, {empresa})):
+
+Muchas empresas trabajan cada día con un programa hecho a medida hace años: el
+que lleva los pedidos, el almacén, los partes o la facturación. Con el tiempo
+suele pasar una de estas tres cosas: quien lo programó ya no está, la empresa
+que lo hizo la ha comprado un grupo grande y ahora todo va por un portal de
+tickets, o sigue estando pero cada cambio tarda semanas y cuesta lo que digan.
+
+Mientras funciona no parece un problema. Lo parece el día que falla, el día que
+hay que cambiar algo por ley, o el día que alguien pregunta dónde está el
+código y si las copias de seguridad servirían para algo.
+
+En Codeintime hacemos una auditoría de esos sistemas. En una semana le
+entregamos un informe con qué tiene exactamente, en qué estado está, qué
+riesgos corre (accesos, copias, dependencias, cumplimiento) y qué costaría
+mantenerlo o sustituirlo, con números. Precio cerrado, 490 €, y el informe es
+suyo: sirve igual si decide seguir con quien lo lleva ahora.
+
+Somos un equipo de desarrollo en Valencia y Alicante, y llevamos años haciendo
+exactamente esto: coger sistemas que dejó otro y volver a ponerlos en marcha.
+
+Si tiene un programa así y quiere saber qué pasaría si mañana deja de
+funcionar, respóndame y le digo qué necesitamos ver para empezar.
+
+Un cordial saludo,
+
+Rafael Orti
+Codeintime
+codeintime.com
+Tel. 634 629 900
+
+Si prefiere no recibir más comunicaciones nuestras, respóndame indicándolo y no
+volveré a escribirle.

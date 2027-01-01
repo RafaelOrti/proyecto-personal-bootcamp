@@ -1,0 +1,53 @@
+Hola, Iván, Miguel. Hemos repasado punto por punto la guía de Mabel y los correos de Eva. Os resumimos cómo queda cada cosa y os proponemos una reunión los cuatro para definir los límites de lo que entra en enero.
+
+*1. DENTRO DEL PRESUPUESTO FIRMADO, YA EN LA PLATAFORMA*
+- Las facturas suben a A3 con el número de factura del proveedor.
+- Fecha contable aparte de la fecha de emisión; a A3 va la contable.
+- Al crear un emisor se elige si es proveedor o acreedor.
+- Ficha del proveedor con dirección fiscal y código postal, leídos de la factura, para el 347.
+- Factura de compra contable en A3.
+- Módulo de Eventos: presupuestos, personal, barras, caja y app de campo.
+
+*2. DENTRO DEL PRESUPUESTO FIRMADO, LISTO PARA ENERO*
+- Al dar de alta un proveedor nuevo en A3, su forma de pago y sus días de pago, no las condiciones generales de la empresa.
+- Retenciones con su modelo y su cuenta, eligiendo el tipo en cada factura.
+- Archivo de las facturas con el número de factura y el emisor en el nombre, en la ruta que acordéis.
+- Periodos medios de cobro y pago. Para los costes financieros por cliente necesitamos que nos concretéis qué queréis ver; lo hablamos en la reunión.
+
+*3. FUERA DEL PRESUPUESTO FIRMADO, YA HECHO SIN COSTE*
+_El presupuesto de mayo cubre las facturas recibidas y deja fuera de forma expresa la conciliación bancaria. Aun así, para que la herramienta os sirva en el día a día, ya hemos hecho:_
+- Conciliación bancaria de pagos a proveedores: subida de extractos y casado de cada pago con su factura.
+- Eliminar un extracto subido por error.
+- Un pago repartido entre varias facturas, eligiéndolas de la cartera viva.
+- Pagos de más como saldo a favor del proveedor, para descontarlo en el siguiente pago.
+- Cartera de proveedores en el panel, con su histórico.
+- Cada cuenta bancaria enlazada por su IBAN con su cuenta contable de A3, y envío a A3 de los pagos conciliados indicando qué factura se paga. Se enciende cuando A3 apunte a vuestra empresa real, estén enlazadas vuestras cuentas y Eva nos indique el tipo de apunte y el concepto de los pagos.
+- Contabilización de las nóminas en A3: lectura del resumen de la gestoría y del informe de coste por centros, en PDF y en Excel, asiento completo con vuestras subcuentas (incluidos anticipos y bonificaciones de la Seguridad Social) y reparto entre centros de coste.
+
+*4. FUERA DEL PRESUPUESTO FIRMADO, EN MARCHA PARA ENERO SIN COSTE*
+_Sujeto a lo que necesitamos de vosotros (punto 5):_
+- Nóminas a A3 con el asiento visible y modificable, por totales o por trabajador.
+- Cartera viva de proveedores a 31/12 cargada desde A3, para que los pagos de enero encuentren las facturas de 2026.
+- Cartera de clientes en el panel, en consulta, con los cobros pendientes leídos de A3.
+
+*5. LO QUE NECESITAMOS PARA LLEGAR A ENERO*
+- *El paso de A3 a vuestra empresa real.* Hoy todo lo que se sube va a la empresa de pruebas de SDi. ¿Cuándo queréis hacer el cambio? ¿Y a qué sociedad debe apuntar? Con eso lo pedimos nosotros a SDi.
+- *Eventos:* el módulo ya está en la plataforma. Si lo queréis en marcha para enero, os proponemos que quienes vayan a meter los presupuestos empiecen a usarlo ya, con vuestros eventos reales. Así lo tendréis rodado en enero y lo que haya que ajustar lo vemos ahora, sin prisas de última hora.
+- *De Eva:*
+   • el tipo de apunte y el concepto de los pagos a proveedores;
+   • la cuenta de las retenciones especiales de AQO;
+   • cómo tratar Oasis;
+   • quién valida las facturas en verano;
+   • confirmar dónde se archivan las facturas sin evento y los contratos.
+
+*6. FUERA DEL PRESUPUESTO FIRMADO, NO LLEGA PARA ENERO*
+_Estas dos partes no estaban en el presupuesto firmado y son mucho trabajo. No es una cuestión de coste sino de plazo: el equipo está entero en el arranque de enero y no llegan para esa fecha sin ponerlo en riesgo._
+- Gestión completa de clientes: casar los cobros con el extracto y subirlos a A3, cobros de más en cartera y cartera viva de clientes a 31/12.
+- Herramienta de chequeo que compruebe que el saldo contable cuadra con la cartera.
+
+Mientras tanto, los cobros de clientes se siguen llevando en A3 como hasta ahora. Una vez arrancado enero, vemos con vosotros cuándo abordarlas.
+
+*7. LO QUE PLANTEAMOS COMO AMPLIACIÓN, QUE NO ENTRA PARA ENERO Y TIENE UN COSTE EXTRA*
+- Resto de sociedades del grupo: en enero arranca AQO Producciones. La puesta en marcha de las demás sociedades, cada una con su A3, sus cuentas y sus buzones, es una ampliación con presupuesto propio.
+
+Nos gustaría tener una reunión los cuatro para definir estos límites y dejarlo cerrado. Miguel, sabemos que estás fuera hasta el día 8: ¿os va bien el *miércoles 9 a las 11:30*, justo antes de la reunión de seguimiento de las 12:00?

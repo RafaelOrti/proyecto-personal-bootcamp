@@ -1,0 +1,146 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Promotora que vende de noche · Puntos de dolor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 14mm 15mm 14mm;
+  @bottom-left { content: "Promotora que vende de noche · Puntos de dolor · Uso interno del comercial"; font: 600 7.2pt Inter, sans-serif; color: #949AA3; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 600 7.2pt Inter, sans-serif; color: #949AA3; } }
+:root { --ink: #15181D; --brand: #B4532A; --brand2: #8A3B1C; --soft: #F2D8CA; --softer: #FBF1EB; --bg: #F5F4F1; --line: #E0DDD6; --muted: #5F646C; --hi: #F0A47F;
+  --ok: #15803D; --ok-bg: #ECFDF3; --ok-line: #BBF7D0; --ko: #B42318; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 9.2pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+h1, h2, h3, .wm { font-family: 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -0.02em; }
+a { color: var(--brand2); text-decoration: none; word-break: break-all; }
+.hero { background: radial-gradient(120% 90% at 85% 0%, #5A2A16 0%, #0F172A 60%, #0A0F1C 100%); color: #fff; border-radius: 5mm; padding: 7.5mm 10mm 7mm; margin-bottom: 4.5mm; }
+.brandrow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5mm; }
+.wm { display: flex; align-items: center; gap: 2.6mm; font-weight: 700; font-size: 13pt; color: #fff; }
+.logo { width: 7.5mm; height: 7.5mm; flex: none; }
+.tag { font-size: 7.4pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+.eyebrow { display: inline-block; font-size: 7.6pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--hi); border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.07); padding: 3px 9px; border-radius: 99px; }
+h1 { font-size: 20pt; line-height: 1.12; font-weight: 700; margin: 3mm 0 2.5mm; color: #fff; }
+h1 em { font-style: normal; color: var(--hi); }
+.hero .lead { font-size: 10pt; color: rgba(255,255,255,.78); max-width: 168mm; }
+h2 { font-size: 13pt; font-weight: 700; margin: 4.2mm 0 2.2mm; display: flex; align-items: center; gap: 2.5mm; break-after: avoid; }
+h2 .n { display: inline-grid; place-items: center; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: var(--brand); color: #fff; font: 700 8.5pt Inter, sans-serif; letter-spacing: 0; }
+h2 .sub { font: 500 8.4pt Inter, sans-serif; color: var(--muted); letter-spacing: 0; margin-left: auto; }
+h3 { font-size: 10.4pt; font-weight: 700; }
+sup.f { font-size: 6.4pt; font-weight: 700; color: var(--brand2); margin-left: .3mm; }
+table.quien { width: 100%; border-collapse: separate; border-spacing: 0; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; font-size: 8.6pt; }
+table.quien th { background: var(--softer); color: var(--brand2); text-align: left; font-size: 7.1pt; text-transform: uppercase; letter-spacing: .1em; padding: 1.8mm 3mm; border-bottom: .3mm solid var(--line); }
+table.quien td { padding: 1.8mm 3mm; vertical-align: top; border-top: .3mm solid var(--line); }
+table.quien tr:nth-child(2) td { border-top: 0; }
+table.quien td:first-child { font-weight: 700; width: 44mm; }
+.nota { font-size: 8.3pt; color: var(--muted); margin-top: 1.8mm; }
+.dolor { border: .3mm solid var(--line); border-radius: 3.5mm; margin-bottom: 2.4mm; break-inside: avoid; overflow: hidden; }
+.dolor .cab { display: flex; gap: 3mm; align-items: baseline; padding: 2.4mm 4mm 2mm; background: var(--softer); border-bottom: .3mm solid var(--line); }
+.dolor .cab .k { flex: none; font: 800 9pt Inter, sans-serif; color: #fff; background: var(--brand); border-radius: 1.6mm; padding: .4mm 1.8mm; }
+.dolor .cab h3 { flex: 1; }
+.dolor .cab .app { font-size: 7.4pt; font-weight: 700; color: var(--brand2); text-transform: uppercase; letter-spacing: .1em; }
+.dolor .voz { font-style: italic; color: var(--brand2); font-weight: 500; padding: 2mm 4mm 0; }
+.dolor .filas { display: grid; grid-template-columns: 1fr 1fr; gap: 0 5mm; padding: 1.6mm 4mm 2.4mm; }
+.dolor .lbl { font-size: 6.9pt; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; margin-bottom: .6mm; }
+.dolor .cuesta .lbl { color: var(--ko); }
+.dolor .resuelve .lbl { color: var(--ok); }
+.dolor p { font-size: 8.7pt; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.box { border: .3mm solid var(--line); border-radius: 3.5mm; padding: 3.2mm 4mm; break-inside: avoid; }
+ul.l { list-style: none; }
+ul.l li { position: relative; padding-left: 4.5mm; margin-bottom: 1.3mm; font-size: 8.7pt; }
+ul.l li::before { content: ''; position: absolute; left: .5mm; top: 1.7mm; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--brand); }
+ol.preg { list-style: none; counter-reset: q; columns: 2; column-gap: 6mm; }
+ol.preg li { counter-increment: q; position: relative; padding-left: 6mm; margin-bottom: 1.7mm; break-inside: avoid; font-size: 8.8pt; }
+ol.preg li::before { content: counter(q); position: absolute; left: 0; top: .2mm; width: 4.3mm; height: 4.3mm; border-radius: 50%; background: var(--soft); color: var(--brand2); font: 800 6.8pt/4.3mm Inter, sans-serif; text-align: center; }
+.obj { break-inside: avoid; display: grid; grid-template-columns: 56mm 1fr; gap: 4mm; padding: 2mm 0; border-top: .3mm solid var(--line); font-size: 8.7pt; }
+.obj:first-of-type { border-top: 0; }
+.ok { background: var(--ok-bg); border-color: var(--ok-line); }
+.ok h3 { color: var(--ok); }
+.ok ul.l li::before { background: var(--ok); }
+.box h3 { margin-bottom: 1.8mm; font-size: 9.8pt; }
+.cifra { background: var(--ink); color: #fff; border-radius: 3.5mm; padding: 3.5mm 5mm; display: grid; grid-template-columns: auto 1fr; gap: 5mm; align-items: center; break-inside: avoid; }
+.cifra b { font-family: 'Plus Jakarta Sans'; font-size: 19pt; color: var(--hi); white-space: nowrap; }
+.cifra span { font-size: 8.8pt; color: rgba(255,255,255,.82); }
+ol.fuentes { padding-left: 5mm; font-size: 7.1pt; line-height: 1.35; color: var(--muted); }
+ol.fuentes li { margin-bottom: .8mm; break-inside: avoid; }
+ol.fuentes li b { color: var(--ink); font-weight: 600; }
+.cierre { margin: -1mm 0 2.2mm; font-size: 7.8pt; color: var(--muted); break-after: avoid; }
+</style></head><body>
+<section class="hero"><div class="brandrow"><span class="wm"><svg class="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#B4532A"/><path d="M9 31V17.5L19 10.5l10 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 31v-8h8v8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M33.5 7.2a4.6 4.6 0 1 1-5.4 5.9 3.6 3.6 0 0 0 5.4-5.9z" fill="#FFD9C4"/></svg>Promotora que vende de noche</span><span class="tag">Guía del comercial · 2027</span></div>
+<span class="eyebrow">Puntos de dolor</span>
+<h1>Su equipo atiende, vende y entrega.<br><em>El paquete le da una venta más y las noches cubiertas.</em></h1>
+<p class="lead">Para promotoras y gestoras de obra nueva con varias promociones en venta, sobre todo con compradores extranjeros o agencias colaboradoras. Tres herramientas en un paquete: Zaguán (comercial con IA 24/7, atender), Promora (CRM y web con visor 3D, vender) y Repasa (postventa LOE, entregar), con el control antiblanqueo de cada compraventa de serie.</p></section>
+
+<h2><span class="n">1</span>A quién se le vende</h2>
+<table class="quien"><tr><th>Dónde</th><th>Decide (firma)</th><th>Lo usa cada día</th></tr>
+<tr><td>Promotora con 2 o más promociones en venta</td><td>Director comercial</td><td>Comerciales, caseta y piso piloto, agencias colaboradoras</td></tr>
+<tr><td>Promotora que vende a extranjeros</td><td>Gerente o consejero delegado</td><td>Comerciales por idioma y administración (reservas y pagos)</td></tr>
+<tr><td>Promotora con entregas este año</td><td>Director técnico o de postventa</td><td>Técnico de postventa, jefe de obra y gremios</td></tr>
+<tr><td>Cualquier promotora desde julio de 2027</td><td>Responsable de cumplimiento</td><td>Administración y el responsable designado</td></tr>
+</table>
+<p class="nota">Dónde están: unas 800 promotoras y gestoras con cartera, con 231.587 viviendas previstas en 2026-2028 <sup class="f">[4]</sup>; más de 3.000 empresas en las asociaciones de promotores. Madrid lidera los inicios de obra, seguida de Barcelona, la Comunitat Valenciana y Andalucía <sup class="f">[5]</sup>.</p>
+
+<h2><span class="n">2</span>Los 6 puntos de dolor<span class="sub">en sus palabras · lo que cuesta · lo que hace el paquete</span></h2>
+<div class="dolor"><div class="cab"><span class="k">1</span><h3>El lead de la noche y del fin de semana se enfría</h3><span class="app">Zaguán</span></div>
+<p class="voz">«El lead de Idealista entra el viernes a las once de la noche y le llamamos el lunes.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>El comprador escribe a varias promotoras y se queda con la que contesta primero. Con 300 leads al mes y 10 minutos de primer contacto: <b>50 h al mes de comercial, 1.750 €</b> a 35 €/h.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Zaguán contesta en segundos, 24/7, por WhatsApp, chat, correo o voz; cualifica (presupuesto, hipoteca, plazo), agenda la visita en la agenda real y pasa el lead caliente al comercial con el resumen.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">2</span><h3>El comprador extranjero no recibe nada en su idioma</h3><span class="app">Zaguán · Promora · Repasa</span></div>
+<p class="voz">«Solo Sophie habla francés, y los noruegos los atendemos como podemos.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Ventas que dependen de quién está de turno y compradores que no saben cómo va su casa ni sus pagos. En la costa, buena parte de la demanda llega de fuera.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Zaguán conversa en 10 idiomas con datos del CRM; la web, el área privada, la reserva, el acta de llaves y el portal de postventa van en español, inglés, francés, alemán e italiano. El reparto de leads va por idioma del comercial.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">3</span><h3>La disponibilidad vive en un Excel</h3><span class="app">Promora · visor 3D</span></div>
+<p class="voz">«Enseñamos un ático que estaba reservado desde el martes.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Web, portales y caseta con datos distintos, el mismo comprador tres veces en tres sitios y dirección sin ver la cartera de un vistazo.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Una sola bandeja de leads sin duplicados y el edificio 3D con cada vivienda en su color real, en la web y en el CRM a la vez. La Cartera enseña todas las promociones, lo vendido y las reservas de cada mes.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">4</span><h3>Reservas en papel y pagos a cuenta a mano</h3><span class="app">Promora</span></div>
+<p class="voz">«Las personalizaciones van por correo y los pagos los cuadra administración en otra hoja.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Las cantidades anticipadas deben ir con aval o seguro y en cuenta especial (Ley 38/1999, disposición adicional primera) <sup class="f">[1]</sup>. Controlarlo a mano consume horas de administración.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Reserva con caducidad y firma en la tablet con certificado de evidencias; personalizaciones con precio desde el área del comprador; plan de pagos con avisos y alerta antes de que lo cobrado supere lo garantizado.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">5</span><h3>La postventa va por WhatsApp y fotos sueltas</h3><span class="app">Repasa</span></div>
+<p class="voz">«Cada incidencia es una cadena de llamadas entre el comprador, el jefe de obra y el fontanero.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Garantías de 1, 3 y 10 años desde la recepción (LOE, art. 17) <sup class="f">[1]</sup>, repasos que se reabren y la marca en juego en cada entrega. En una promotora tipo, <b>15 h al mes, 525 €</b>.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Pre-entrega en tablet sobre el plano, repasos por gremio cerrados con foto, acta de llaves firmada, incidencias clasificadas por garantía con plazo y aviso al comprador en su idioma, y Libro del Edificio digital.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">6</span><h3>El Reglamento europeo antiblanqueo llega el 10 de julio de 2027</h3><span class="app">Control AMLR (Diligens)</span></div>
+<p class="voz">«¿Quién revisa el origen del dinero en cada compraventa?»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>El Reglamento (UE) 2024/1624 armoniza la diligencia debida y el titular real <sup class="f">[2]</sup>, y la nueva ley española pide a las inmobiliarias nombrar un responsable de cumplimiento <sup class="f">[3]</sup>.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Cada pago registra su medio de cobro y cada compraventa pasa sola por el control: verde, ámbar o rojo con el motivo. Designación del responsable, autoevaluación y manual con los nombres de la promotora.</p></div></div></div>
+
+<div class="cifra"><b>3.025 €/mes</b><span>El número que vende: 50 h de primer contacto (1.750 €) + 15 h de postventa (525 €) + una venta más al año valorada por lo bajo en 9.000 € (750 €/mes) en una promotora tipo con dos promociones. Primer año del paquete: 16.600-23.000 €; se paga en 6-8 meses y, desde el segundo año, una sola venta paga la cuota.</span></div>
+
+<h2><span class="n">3</span>Preguntas para descubrir el dolor<span class="sub">primera reunión: pregunta y escucha</span></h2><ol class="preg">
+<li>¿Cuántas promociones tenéis en venta y cuántas entregáis este año?</li>
+<li>¿Cuántos leads os entran al mes y por qué canales?</li>
+<li>¿Qué pasa con el lead que entra un viernes por la noche?</li>
+<li>¿Cuánto tardáis de media en la primera respuesta?</li>
+<li>¿En qué idiomas os escriben los compradores? ¿Quién los atiende?</li>
+<li>¿Dónde está hoy la disponibilidad de cada promoción?</li>
+<li>¿Cómo controláis los pagos a cuenta y sus avales?</li>
+<li>¿Cómo os llegan las incidencias de postventa y quién avisa al gremio?</li>
+</ol>
+
+<h2><span class="n">4</span>Objeciones típicas y qué responder</h2><div class="box">
+<div class="obj"><b>«Ya tenemos CRM.»</b><span>Perfecto: Zaguán y Repasa se conectan a Inmovilla, Witei, Sooprema u otro CRM. Promora entra cuando la promotora quiere además la web con el visor 3D y la Cartera de dirección.</span></div>
+<div class="obj"><b>«Una IA puede dar un precio equivocado.»</b><span>Zaguán solo da cifras que lee del CRM en ese momento, cada respuesta guarda su fuente y un verificador comprueba cada importe, superficie y fecha antes de enviarla.</span></div>
+<div class="obj"><b>«Nuestros compradores quieren hablar con una persona.»</b><span>Y la tendrán: Zaguán avisa de que es una IA y pasa al comercial en cuanto el comprador lo pide, con el resumen. Cubre la noche, el fin de semana y el primer minuto.</span></div>
+<div class="obj"><b>«La postventa la lleva la constructora.»</b><span>Repasa da acceso a la constructora y a sus gremios: cierran los repasos desde el móvil y la promotora ve plazos, valoración y coste por promoción.</span></div>
+<div class="obj"><b>«Es mucho dinero.»</b><span>Con dos promociones, 10.000-14.000 € + 550-750 €/mes (+1.500 € y +90 €/mes por cada promoción más). Con 3.025 € al mes de retorno, se paga en 6-8 meses.</span></div>
+</div>
+
+<h2><span class="n">5</span>El cliente ideal</h2>
+<div class="grid2">
+<div class="box ok"><h3>Señales de que encaja</h3><ul class="l"><li>Dos o más promociones en venta a la vez.</li><li>Leads de portales y agencias a cualquier hora.</li><li>Compradores extranjeros o de otras provincias.</li><li>Entregas de llaves este año o el próximo.</li><li>Disponibilidad y pagos en hojas de cálculo.</li></ul></div>
+<div class="box"><h3>Lo que se enseña en la demo (Terraval Homes)</h3><ul class="l"><li>La Cartera en 3D, con la promoción de Madrid.</li><li>El comprador de Londres atendido a las 23:40.</li><li>Ingrid escribe en noruego y sale con cita.</li><li>El edificio 3D y la reserva con su aval.</li><li>La incidencia en el plano, cerrada con foto.</li></ul></div></div>
+</div>
+
+<h2><span class="n">6</span>Fuentes</h2>
+<p class="cierre">Datos consultados en octubre de 2026. Las cifras de retorno son el cálculo de una promotora tipo con la hora de comercial a 35 €.</p>
+<ol class="fuentes">
+<li><b>Ley 38/1999 de Ordenación de la Edificación (art. 17, garantías; disposición adicional primera, cantidades anticipadas)</b>. BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567">https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567</a></li>
+<li><b>Reglamento (UE) 2024/1624 relativo a la prevención del blanqueo de capitales (aplicación desde el 10-7-2027, art. 90)</b>. EUR-Lex. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1624">https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1624</a></li>
+<li><b>La nueva ley antiblanqueo y las operaciones inmobiliarias</b>. idealista, 2-9-2026. <a href="https://www.idealista.com/news/inmobiliario/vivienda/2026/09/02/912268-la-nueva-ley-antiblanqueo-salpica-a-las-operaciones-inmobiliarias-de-lujo">https://www.idealista.com/news/inmobiliario/vivienda/2026/09/02/912268-la-nueva-ley-antiblanqueo-salpica-a-las-operaciones-inmobiliarias-de-lujo</a></li>
+<li><b>Informe 2025 sobre las 231.000 viviendas que las promotoras construirán hasta 2028</b>. Alimarket. <a href="https://www.alimarket.es/construccion/informe/416978/informe-2025-sobre-las-231-000-viviendas-que-las-promotoras-inmobiliarias-construiran-en-espana-hasta-2028">https://www.alimarket.es/construccion/informe/416978/informe-2025-sobre-las-231-000-viviendas-que-las-promotoras-inmobiliarias-construiran-en-espana-hasta-2028</a></li>
+<li><b>Ranking de promotoras residenciales en España 2026</b>. Brains RE. <a href="https://brainsre.news/ranking-promotoras-residenciales-espana-2026/">https://brainsre.news/ranking-promotoras-residenciales-espana-2026/</a></li>
+
+</ol>
+</body></html>

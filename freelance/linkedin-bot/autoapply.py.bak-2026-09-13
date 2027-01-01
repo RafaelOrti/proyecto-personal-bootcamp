@@ -1,0 +1,465 @@
+#!/usr/bin/env python3
+"""Bot de auto-solicitud de empleo en LinkedIn (Easy Apply).
+
+Usa el perfil de Chrome del MCP (~/.cache/chrome-devtools-mcp/chrome-profile),
+que ya tiene la sesión de LinkedIn de Rafa iniciada. Busca ofertas remotas con
+"Solicitud sencilla", responde los formularios con los datos reales del perfil
+(CV ene-2025, inglés B2+, sin inventar experiencia: si preguntan por tecnologías
+que no domina o exigen C1, responde que no y la empresa descarta) y envía la
+solicitud. Registra todo en log.jsonl y manda un resumen a Telegram.
+
+Uso:
+  python3 autoapply.py            # headless, cap por defecto
+  python3 autoapply.py --headed   # con ventana visible
+  python3 autoapply.py --max 10   # cap de solicitudes de esta pasada
+
+Requisito: que no haya otro Chrome usando el perfil (Claude/MCP cerrado).
+"""
+import argparse
+import json
+import os
+import random
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+HERE = Path(__file__).resolve().parent
+PROFILE = Path.home() / ".cache/chrome-devtools-mcp/chrome-profile"
+LOG = HERE / "log.jsonl"
+
+# Dos niveles de búsqueda:
+#   main          — puesto principal senior (Node/React/TS, DevOps, IA/Python). Salario 55k.
+#   complementary — trabajo COMPLEMENTARIO: fácil, pocos requisitos, media jornada /
+#                   por proyecto / por horas, facturable vía Codeintime. Se acepta
+#                   soporte, QA, WordPress, mantenimiento, automatizaciones, chatbots.
+#                   Salario 30k (media jornada) o 50 €/h si preguntan tarifa.
+# Filtros LinkedIn: f_JT=P media jornada, f_JT=C contrato/por obra, f_JT=T temporal,
+# f_E=2,3 nivel junior/intermedio (para que salgan las ofertas de pocos requisitos).
+# (keywords, ubicación, extra_params, tier)
+SEARCHES = [
+    # --- principal ---
+    ("react node developer", "España", "", "main"),
+    ("full stack typescript", "España", "", "main"),
+    ("full stack developer", "España", "", "main"),
+    ("node.js developer", "European Union", "", "main"),
+    ("react developer", "European Union", "", "main"),
+    ("devops engineer", "España", "", "main"),
+    ("machine learning engineer", "España", "", "main"),
+    ("python developer", "España", "", "main"),
+    ("full stack developer", "European Union", "&f_JT=C", "main"),
+    ("freelance developer", "España", "&f_JT=C", "main"),
+    # --- complementario (media jornada / contrato / temporal) ---
+    ("desarrollador web media jornada", "España", "&f_JT=P", "complementary"),
+    ("programador", "España", "&f_JT=P", "complementary"),
+    ("developer part time", "España", "&f_JT=P", "complementary"),
+    ("ai trainer freelance", "España", "&f_JT=C,T", "complementary"),
+    ("mantenimiento web", "España", "&f_JT=P,C,T", "complementary"),
+    ("automatización n8n make zapier", "España", "&f_JT=P,C,T", "complementary"),
+    ("python scripts automatización", "España", "&f_JT=P,C,T&f_E=2,3", "complementary"),
+    ("chatbot", "España", "&f_JT=P,C,T", "complementary"),
+    ("integraciones api", "España", "&f_JT=P,C,T&f_E=2,3", "complementary"),
+    ("soporte técnico", "España", "&f_JT=P", "complementary"),
+    ("qa tester", "España", "&f_JT=P,C", "complementary"),
+    ("wordpress", "España", "&f_JT=P,C,T", "complementary"),
+    ("freelance colaboración desarrollador", "España", "&f_JT=C,T", "complementary"),
+    ("junior developer", "España", "&f_JT=P,C,T&f_E=2,3", "complementary"),
+]
+# f_AL=solicitud sencilla, f_WT=2 remoto, f_TPR=r604800 última semana
+SEARCH_URL = ("https://www.linkedin.com/jobs/search/?keywords={kw}&location={loc}"
+              "&f_AL=true&f_WT=2&f_TPR=r604800&start={start}{extra}")
+
+# Lo que nunca se visita (ningún nivel): tecnologías que Rafa no domina y no remoto.
+SKIP_COMMON = (
+    r"recruiter|talent|marketing|game\b|\bsap\b|salesforce|drupal|magento"
+    r"|\bruby\b|rails|\.net|c#|android|\bios\b|flutter|kotlin|swift|golang"
+    r"|\bgo\b developer|relocation|h[íi]brid|hybrid|presencial|on.?site"
+)
+SKIP_TITLE = {
+    # principal: además descarta lo "fácil", que no es su puesto objetivo
+    "main": re.compile(SKIP_COMMON + r"|\bqa\b|tester|customer support|wordpress|\bphp\b", re.IGNORECASE),
+    # complementario: acepta QA, soporte, WordPress, mantenimiento, AI trainer/evaluación.
+    # Descarta: PHP puro; roles comerciales/setter/creador de contenido/docencia;
+    # ofertas en italiano/alemán/francés; y perfiles senior/lead/architect (no son "fáciles").
+    "complementary": re.compile(
+        SKIP_COMMON
+        + r"|\bphp developer\b|desarrollador php"
+        + r"|comercial|commerciale|ventas|sales\b|setter|chatter|content creator|youtube|moderator"
+        + r"|insegnante|teacher|profesor|dozent|assistente|assistant|virtual"
+        + r"|business analyst|manager|architect|principal|\blead\b|\bhead\b|senior|\bsr\.?\b|tech lead"
+        + r"|\bjava\b(?!script)|spark|databricks|ansible|robotics|\berp\b|network|transformation|scientist"
+        + r"|\(m/w/d\)|\bund\b|d[ée]veloppeur|addetto|italian|german|french|deutsch|francese|tedesco|rif\.|s\.r\.l|srl\b|s\.p\.a"
+        + r"|vicenza|germany|portugal|france\b|belgium",
+        re.IGNORECASE),
+}
+
+# Respuestas específicas de cada nivel (se inyectan en el motor JS como window.__tier)
+TIER_ANSWERS = {
+    "main": {
+        "salary": "55000",
+        "rate": "55000",
+        "pitch_es": ("Desarrollador full stack senior (React/Node/TypeScript) con 8 años de experiencia y perfil de "
+                     "IA/visión artificial (Python, TensorFlow, OpenCV). Ex tech lead en fintech y agrotech. "
+                     "100% remoto, incorporación inmediata."),
+        "pitch_en": ("Senior full stack developer (React/Node/TypeScript) with 8 years of experience plus AI/computer "
+                     "vision background (Python, TensorFlow, OpenCV). Former tech lead in fintech and agritech. "
+                     "Fully remote, immediate availability."),
+    },
+    "complementary": {
+        "salary": "30000",   # bruto anual para media jornada / puesto de pocos requisitos
+        "rate": "50",        # €/h si preguntan tarifa
+        "pitch_es": ("Desarrollador senior (React/Node/TypeScript, Python, IA) con 8 años de experiencia. Busco una "
+                     "colaboración estable a tiempo parcial o por proyecto, orientada a objetivos, que pueda facturar "
+                     "a través de mi empresa (Codeintime). Resuelvo rápido y con autonomía: mantenimiento, "
+                     "automatizaciones, integraciones, chatbots, soporte técnico. 100% remoto, disponibilidad inmediata."),
+        "pitch_en": ("Senior developer (React/Node/TypeScript, Python, AI) with 8 years of experience. Looking for a "
+                     "stable part-time or project-based, goal-oriented collaboration that I can invoice through my "
+                     "company (Codeintime). Fast and autonomous: maintenance, automations, integrations, chatbots, "
+                     "technical support. Fully remote, immediate availability."),
+    },
+}
+
+# ---------- motor JS que recorre el modal de Easy Apply (probado en sesión 31-ago) ----------
+ENGINE_JS = r"""
+() => {
+  const S = ms => new Promise(r => setTimeout(r, ms));
+  const norm = s => (s || '').trim().replace(/\s+/g, ' ');
+  const setVal = (el, v) => {
+    const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+    Object.getOwnPropertyDescriptor(proto, 'value').set.call(el, v);
+    el.dispatchEvent(new Event('input', {bubbles: true}));
+    el.dispatchEvent(new Event('change', {bubbles: true}));
+  };
+  const vis = el => !!el && el.getBoundingClientRect().height > 10;
+  const YESNO = t => {
+    if (/\bc1\b|\bc2\b|biling|nativo|native/i.test(t)) return 'No';
+    if (/presencial|oficina|on.?site|h[ií]brid|hybrid|desplaz|reloc|mudar/i.test(t)) return 'No';
+    if (/kafka|\.net|c#|java(?!script)|\bphp\b|ruby|rails|golang|\bscala\b|salesforce|\bsap\b|flutter|android|\bios\b|swift|kotlin|laravel|symfony|spring|drupal|magento|wordpress/i.test(t)) return 'No';
+    return 'Sí';
+  };
+  // respuestas por nivel (main / complementary), inyectadas desde Python
+  const T = window.__tier || {salary: '55000', rate: '55000', pitch_es: '', pitch_en: ''};
+  const SALARY = t => (/hora|hour|tarifa|rate|€\/h|\/h\b/i.test(t) ? T.rate : T.salary);
+  const NUM = t => {
+    if (/salari|salary|remunera|compensa|bruto|expectativa|tarifa|\brate\b/i.test(t)) return SALARY(t);
+    if (/d[ií]as|days|preaviso|notice/i.test(t)) return '15';
+    if (/react|node|javascript|typescript|front|back|full.?stack|mongo|express|redux|\bweb\b|\bsql\b|software/i.test(t)) return '6';
+    if (/aws|cloud|docker|kubernetes|devops|ci\/?cd|jenkins/i.test(t)) return '4';
+    if (/python|machine|\bml\b|\bia\b|\bai\b|tensorflow|keras|opencv|visi[oó]n|vision|\bdata\b|fastapi/i.test(t)) return '3';
+    if (/c\+\+|matlab/i.test(t)) return '3';
+    if (/lider|lead|gesti[oó]n|manag|equipo|team/i.test(t)) return '4';
+    if (/angular|vue|nest|next|graphql|kafka|java(?!script)|php|\.net|golang|scala/i.test(t)) return '1';
+    return '3';
+  };
+  const TEXT = (t) => {
+    const en = /\b(you|your|how many|years|do you|what is)\b/i.test(t) && !/[áéíóñ¿]/.test(t);
+    if (/salari|salary|expectativa|remunera|tarifa|\brate\b/i.test(t)) return SALARY(t);
+    if (/ciudad|city|ubicaci|location|resides|vives/i.test(t)) return 'Valencia, España';
+    if (/cu[aá]ndo|when|incorpora|start date/i.test(t)) return en ? 'Immediately' : 'Inmediata';
+    if (/github|portfolio|\bweb\b/i.test(t)) return 'https://github.com/RafaelOrti';
+    if (/por qu[eé]|why|motiv|cover|carta|cu[eé]ntanos|tell us|describe/i.test(t)) return en ? T.pitch_en : T.pitch_es;
+    if (/nivel de ingl[eé]s|english level/i.test(t)) return 'B2';
+    if (/tel[eé]fono|phone/i.test(t)) return '634629900';
+    return NUM(t);
+  };
+  window.__applyHere = async () => {
+    const log = [];
+    // candado SOLO REMOTO: la cabecera de la oferta debe decir remoto y no híbrido/presencial
+    const topCard = document.querySelector('[class*="unified-top-card"]')?.innerText || document.body.innerText.slice(0, 2500);
+    if (/h[ií]brid|hybrid|presencial|\bon.?site\b/i.test(topCard) || !/remoto|remote/i.test(topCard)) return {status: 'not_remote'};
+    const modalEl = () => [...document.querySelectorAll('dialog, .artdeco-modal')].find(el => el.getBoundingClientRect().height > 100) || null;
+    let btn = null;
+    for (let i = 0; i < 8 && !btn; i++) {
+      btn = [...document.querySelectorAll('button')].find(b => vis(b) && /Solicitud sencilla|Easy Apply|Seguir con la solicitud/.test(b.innerText));
+      if (!btn) {
+        if (/Solicitado|Applied/.test(document.body.innerText)) return {status: 'already_applied'};
+        await S(900);
+      }
+    }
+    if (!btn) return {status: 'no_easy_apply'};
+    btn.click();
+    await S(2500);
+    let lastMark = '', stuck = 0;
+    for (let page = 0; page < 14; page++) {
+      const m = modalEl();
+      if (!m) {
+        if (/enviad|Has solicitado|application.*sent/i.test(document.body.innerText)) return {status: 'applied', log};
+        return {status: 'modal_closed', log};
+      }
+      const mText = m.innerText;
+      if (/enviad[ao]|Has solicitado|¡Listo!|application.*sent/i.test(mText) && ![...m.querySelectorAll('button')].some(b => /Enviar solicitud/.test(b.innerText))) {
+        (m.querySelector('button[aria-label*="Descartar"], button[aria-label*="Dismiss"]') || [...m.querySelectorAll('button')].find(b => /No, gracias|Listo|Hecho/.test(b.innerText)))?.click();
+        await S(1200);
+        return {status: 'applied', log};
+      }
+      for (const el of m.querySelectorAll('input[type="text"], textarea')) {
+        if (el.value || el.readOnly || (el.getAttribute('role') === 'combobox' && el.getAttribute('aria-autocomplete'))) continue;
+        let label = norm((el.id && m.querySelector(`label[for="${CSS.escape(el.id)}"]`)?.innerText) || el.getAttribute('aria-label') || '');
+        if (!label) continue;
+        const v = TEXT(label);
+        setVal(el, v);
+        log.push(label.slice(0, 70) + ' => ' + v.slice(0, 40));
+      }
+      for (const sel of m.querySelectorAll('select')) {
+        const cur = sel.options[sel.selectedIndex]?.text || '';
+        if (sel.selectedIndex > 0 && !/select|elige|selecciona/i.test(cur)) continue;
+        const label = norm((sel.id && m.querySelector(`label[for="${CSS.escape(sel.id)}"]`)?.innerText) || sel.getAttribute('aria-label') || sel.closest('div')?.innerText.split('\n')[0] || '');
+        const opts = [...sel.options].filter(o => o.value && !/select|elige|selecciona/i.test(o.text));
+        if (!opts.length) continue;
+        const want = YESNO(label);
+        let pick = opts.find(o => (want === 'Sí' ? /^(s[ií]|yes)$/i : /^no$/i).test(o.text.trim()));
+        if (!pick && /ingl[eé]s|english|idioma|language/i.test(label)) pick = opts.find(o => /profesional|professional|avanzado|advanced|b2|fluent/i.test(o.text));
+        if (!pick) pick = opts[0];
+        sel.value = pick.value;
+        sel.dispatchEvent(new Event('change', {bubbles: true}));
+        log.push(label.slice(0, 70) + ' => ' + pick.text.slice(0, 30));
+      }
+      for (const fs of m.querySelectorAll('fieldset')) {
+        const radios = [...fs.querySelectorAll('input[type="radio"]')];
+        if (!radios.length || radios.some(r => r.checked)) continue;
+        const legend = norm(fs.querySelector('legend')?.innerText || '');
+        const want = YESNO(legend);
+        const re = want === 'Sí' ? /^(s[ií]|yes)/i : /^no/i;
+        let target = radios.find(r => re.test(norm(fs.querySelector(`label[for="${CSS.escape(r.id)}"]`)?.innerText || '')));
+        if (!target) target = radios[0];
+        (fs.querySelector(`label[for="${CSS.escape(target.id)}"]`) || target).click();
+        log.push(legend.slice(0, 70) + ' => ' + want);
+      }
+      for (const cb of m.querySelectorAll('input[type="checkbox"]')) {
+        const label = norm(m.querySelector(`label[for="${CSS.escape(cb.id)}"]`)?.innerText || '');
+        if (!cb.checked && /privacidad|privacy|consent|acepto|agree|policy|t[eé]rminos|terms/i.test(label)) {
+          (m.querySelector(`label[for="${CSS.escape(cb.id)}"]`) || cb).click();
+          log.push('checkbox: ' + label.slice(0, 50));
+        }
+      }
+      await S(500);
+      const btns = [...m.querySelectorAll('button')];
+      const advance = btns.find(b => /Enviar solicitud/.test(b.innerText)) || btns.find(b => /^Revisar$/.test(b.innerText.trim())) || btns.find(b => /^(Siguiente|Next|Continuar|Continue)$/.test(b.innerText.trim()));
+      if (!advance) return {status: 'no_advance_button', log, modalText: mText.slice(0, 200)};
+      const wasSend = /Enviar solicitud/.test(advance.innerText);
+      advance.click();
+      await S(2200);
+      const m2 = modalEl();
+      if (wasSend && (!m2 || /enviad|Listo|solicitado/i.test(m2.innerText))) {
+        (m2?.querySelector('button[aria-label*="Descartar"]') || [...(m2?.querySelectorAll('button') || [])].find(b => /No, gracias|Listo|Hecho/.test(b.innerText)))?.click();
+        await S(1000);
+        return {status: 'applied', log};
+      }
+      const mark = (m2?.innerText.match(/\d+\/\d+ páginas/)?.[0] || '') + '|' + norm(m2?.innerText.slice(0, 120) || '');
+      if (mark === lastMark) {
+        stuck++;
+        const f = document.activeElement;
+        if (stuck === 1 && f && f.tagName === 'INPUT' && f.value) {
+          const digits = f.value.replace(/[^\d.,]/g, '') || '3';
+          setVal(f, digits);
+          log.push('fix numérico: ' + digits);
+        } else if (stuck >= 2) {
+          m2?.querySelector('button[aria-label*="Descartar"], button[aria-label*="Dismiss"]')?.click();
+          await S(1000);
+          [...document.querySelectorAll('button')].find(b => b.innerText.trim() === 'Descartar' && vis(b))?.click();
+          await S(800);
+          return {status: 'skipped_stuck', log};
+        }
+      } else { stuck = 0; }
+      lastMark = mark;
+    }
+    return {status: 'too_many_pages', log};
+  };
+  return true;
+}
+"""
+
+COLLECT_JS = r"""
+async () => {
+  const S = ms => new Promise(r => setTimeout(r, ms));
+  const seen = new Map();
+  const collect = () => {
+    for (const li of document.querySelectorAll('li[data-occludable-job-id]')) {
+      const id = li.getAttribute('data-occludable-job-id');
+      const a = li.querySelector('a[href*="/jobs/view/"]');
+      const title = a?.innerText?.trim().split('\n')[0] || '';
+      const company = li.querySelector('.artdeco-entity-lockup__subtitle')?.innerText?.trim() || '';
+      if (id && title && !seen.has(id)) seen.set(id, {title, company});
+    }
+  };
+  const scroller = [...document.querySelectorAll('div')].find(d => d.scrollHeight > d.clientHeight + 200 && d.querySelector('li[data-occludable-job-id]'));
+  for (let i = 0; i < 14; i++) {
+    collect();
+    if (scroller) scroller.scrollTop += 700; else window.scrollBy(0, 700);
+    await S(600);
+  }
+  collect();
+  return [...seen.entries()].map(([id, v]) => ({id, ...v}));
+}
+"""
+
+
+def load_env():
+    env = {}
+    for line in (HERE / ".env").read_text().splitlines():
+        if "=" in line and not line.startswith("#"):
+            k, v = line.split("=", 1)
+            env[k.strip()] = v.strip()
+    return env
+
+
+def telegram(env, text):
+    try:
+        data = urllib.parse.urlencode({"chat_id": env["TELEGRAM_CHAT_ID"], "text": text,
+                                       "disable_web_page_preview": "true"}).encode()
+        urllib.request.urlopen(urllib.request.Request(
+            f"https://api.telegram.org/bot{env['TELEGRAM_TOKEN']}/sendMessage", data=data), timeout=30).read()
+    except Exception as exc:
+        print("telegram:", exc)
+
+
+def load_done():
+    done = set()
+    if LOG.exists():
+        for line in LOG.read_text().splitlines():
+            try:
+                done.add(json.loads(line)["jobId"])
+            except Exception:
+                pass
+    return done
+
+
+def log_entry(entry):
+    with LOG.open("a") as fh:
+        fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--max", type=int, default=20)
+    ap.add_argument("--headed", action="store_true")
+    ap.add_argument("--pages", type=int, default=2, help="páginas de resultados por búsqueda")
+    ap.add_argument("--tier", choices=["main", "complementary", "all"], default="all",
+                    help="qué nivel de búsquedas ejecutar (por defecto los dos)")
+    ap.add_argument("--max-complementary", type=int, default=8,
+                    help="cap de solicitudes complementarias dentro de --max")
+    ap.add_argument("--dry-run", action="store_true", help="solo listar candidatas, sin solicitar")
+    args = ap.parse_args()
+
+    env = load_env()
+    done = load_done()
+    applied, skipped, errors = [], [], []
+
+    with sync_playwright() as p:
+        try:
+            ctx = p.chromium.launch_persistent_context(
+                str(PROFILE), channel="chrome", headless=not args.headed,
+                viewport={"width": 1500, "height": 950},
+                args=["--disable-blink-features=AutomationControlled", "--hide-crash-restore-bubble"],
+            )
+        except Exception as exc:
+            print("No se pudo abrir el perfil (¿otro Chrome/MCP usándolo?):", exc)
+            sys.exit(1)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+
+        # sesión viva?
+        page.goto("https://www.linkedin.com/feed/", timeout=60000)
+        page.wait_for_timeout(4000)
+        if "/login" in page.url or "authwall" in page.url:
+            telegram(env, "⚠️ linkedin-bot: la sesión de LinkedIn ha caducado. Hay que volver a iniciar sesión en el perfil del Chrome automatizado.")
+            ctx.close()
+            sys.exit(2)
+
+        # 1) recolectar candidatos
+        by_tier, seen_ids = {"main": [], "complementary": []}, set()
+        for kw, loc, extra, tier in SEARCHES:
+            if args.tier != "all" and tier != args.tier:
+                continue
+            for start in range(0, args.pages * 25, 25):
+                url = SEARCH_URL.format(kw=urllib.parse.quote(kw), loc=urllib.parse.quote(loc), start=start, extra=extra)
+                try:
+                    page.goto(url, timeout=60000)
+                    page.wait_for_timeout(4500)
+                    jobs = page.evaluate(COLLECT_JS)
+                except Exception as exc:
+                    print(f"búsqueda {kw}/{loc}/{start}: {exc}")
+                    continue
+                if not jobs:
+                    break
+                for j in jobs:
+                    if j["id"] in done or j["id"] in seen_ids or SKIP_TITLE[tier].search(j["title"]):
+                        continue
+                    seen_ids.add(j["id"])
+                    j["tier"] = tier
+                    by_tier[tier].append(j)
+            time.sleep(random.uniform(3, 6))
+        # alternar niveles para que el complementario tenga hueco aunque el principal traiga más
+        candidates = []
+        for pair in zip_longest_lists(by_tier["main"], by_tier["complementary"]):
+            candidates.extend(pair)
+        print(f"candidatas nuevas: {len(candidates)} "
+              f"(main {len(by_tier['main'])}, complementary {len(by_tier['complementary'])})")
+        if args.dry_run:
+            for j in candidates:
+                print(f"  [{j['tier']}] {j['title']} — {j.get('company','')}  {j['id']}")
+            ctx.close()
+            return
+
+        # 2) aplicar
+        n_compl = 0
+        for j in candidates:
+            if len(applied) >= args.max:
+                break
+            if j["tier"] == "complementary" and n_compl >= args.max_complementary:
+                continue
+            try:
+                page.goto(f"https://www.linkedin.com/jobs/view/{j['id']}/", timeout=60000)
+                page.wait_for_timeout(4000)
+                page.evaluate("t => { window.__tier = t; }", TIER_ANSWERS[j["tier"]])
+                page.evaluate(ENGINE_JS)
+                res = page.evaluate("async () => await window.__applyHere()")
+            except Exception as exc:
+                res = {"status": "js_error", "err": str(exc)[:200]}
+            entry = {"ts": datetime.now(timezone.utc).isoformat(), "jobId": j["id"],
+                     "title": j["title"], "company": j.get("company", ""), "tier": j["tier"],
+                     "url": f"https://www.linkedin.com/jobs/view/{j['id']}/", **res}
+            log_entry(entry)
+            status = res.get("status")
+            print(f"[{status}] [{j['tier']}] {j['title']} — {j.get('company','')}")
+            if status == "applied":
+                applied.append(entry)
+                if j["tier"] == "complementary":
+                    n_compl += 1
+            elif status in ("js_error", "modal_closed", "too_many_pages"):
+                errors.append(entry)
+            else:
+                skipped.append(entry)
+            time.sleep(random.uniform(8, 18))
+
+        ctx.close()
+
+    n_main = sum(1 for e in applied if e.get("tier") == "main")
+    lines = [f"🤖 linkedin-bot: {len(applied)} solicitudes enviadas "
+             f"({n_main} principal, {len(applied) - n_main} complementario), "
+             f"{len(skipped)} saltadas, {len(errors)} errores."]
+    for e in applied[:15]:
+        icon = "✅" if e.get("tier") == "main" else "🧩"
+        lines.append(f"{icon} {e['title']} — {e['company']}")
+    telegram(env, "\n".join(lines))
+
+
+def zip_longest_lists(a, b):
+    """Alterna elementos de dos listas (a1, b1, a2, b2, ...) sin rellenar huecos."""
+    out = []
+    for i in range(max(len(a), len(b))):
+        pair = []
+        if i < len(a):
+            pair.append(a[i])
+        if i < len(b):
+            pair.append(b[i])
+        out.append(pair)
+    return out
+
+
+if __name__ == "__main__":
+    main()

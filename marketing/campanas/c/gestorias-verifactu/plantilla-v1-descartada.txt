@@ -1,0 +1,37 @@
+Asunto: Verifactu en sus clientes con programa propio o antiguo
+Asunto: Qué hacer con los clientes que facturan con un programa a medida
+Asunto: Colaboración para la adaptación a Verifactu de sus clientes
+
+Buenos días:
+
+A partir del 1 de enero de 2027 las sociedades, y del 1 de julio los
+autónomos, tendrán que facturar con un sistema que cumpla Verifactu. Para la
+mayoría de sus clientes bastará con actualizar el programa comercial que ya
+usan. El problema está en los otros: los que facturan con un ERP a medida, un
+programa antiguo sin soporte, un TPV propio o una hoja de cálculo con macros.
+A esos nadie les va a mandar una actualización.
+
+En Codeintime adaptamos esos sistemas para que cumplan: registros encadenados
+e inalterables, código QR en cada factura y envío a la AEAT, sin que la
+empresa tenga que cambiar de programa ni volver a formar al personal. Somos un
+equipo de desarrollo en Valencia y Alicante con más de diez años en sistemas
+de facturación y gestión.
+
+Lo que le proponemos es sencillo: cuando detecten un cliente en esa situación,
+nos lo derivan y nosotros nos encargamos de la parte técnica. Ustedes siguen
+siendo su asesoría de referencia, y por cada adaptación que se contrate
+reciben una comisión del 10 %.
+
+Si tienen clientes así, dígame cuántos aproximadamente y le mando una hoja con
+lo que hacemos, plazos y precios para que la tengan a mano cuando les
+pregunten.
+
+Un cordial saludo,
+
+Rafael Orti
+Codeintime
+codeintime.com
+Tel. 634 629 900
+
+Si prefieren no recibir más comunicaciones nuestras, respóndanme indicándolo y
+no volveré a escribirles.

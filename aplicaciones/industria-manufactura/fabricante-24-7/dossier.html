@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fabricante 24/7 · Dossier comercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #15181D; --p: #D9541E; --p2: #A63C10; --t1: #F8DCCB; --t2: #FDF1EA; --hi: #F5A06E;
+    --az: #2F6FDE; --az2: #1F4FA8; --az-bg: #E3ECFB; --vd: #1F8A70; --vd2: #146351; --vd-bg: #DFF2EC;
+    --bg: #F5F4F1; --line: #DAD7D0; --muted: #5F646C; --ok: #2F7D4F; --ok-bg: #E2F1E7;
+    --dark-bg: radial-gradient(120% 80% at 85% 0%, #5B2A12 0%, #15181D 58%, #0D0F12 100%);
+    --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D9541E' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E");
+    --check-hi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5A06E' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E"); }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2, h3, h4, .display { font-family: 'Familjen Grotesk', Inter, sans-serif; letter-spacing: -0.015em; }
+  .mono { font-family: 'Spline Sans Mono', monospace; }
+
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 18mm 17mm 16mm; background: #fff; }
+  .page:last-child { page-break-after: auto; }
+  .page.soft { background: var(--bg); }
+  .page.dark { background: var(--dark-bg); color: #fff; }
+
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-weight: 600; margin-bottom: 8mm; }
+  .top .brand { display: flex; align-items: center; gap: 6px; color: var(--ink); letter-spacing: 0; text-transform: none; font-family: 'Familjen Grotesk'; font-weight: 700; font-size: 10.5pt; }
+  .foot { position: absolute; left: 17mm; right: 17mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #9A978F; }
+  .dark .foot, .dark .top { color: rgba(255,255,255,.55); }
+  .dark .top .brand { color: #fff; }
+  .logo { width: 22px; height: 22px; flex: none; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--p); background: var(--t2); border: 1px solid var(--t1); padding: 4px 10px; border-radius: 99px; }
+  .eyebrow.az { color: var(--az2); background: var(--az-bg); border-color: #C9D9F6; }
+  .eyebrow.vd { color: var(--vd2); background: var(--vd-bg); border-color: #BFE3D7; }
+  .dark .eyebrow { color: var(--hi); background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.18); }
+  h2 { font-size: 25pt; line-height: 1.1; font-weight: 700; margin: 4mm 0 3mm; }
+  h2 em { font-style: normal; color: var(--p); }
+  h2 em.az { color: var(--az); }
+  h2 em.vd { color: var(--vd); }
+  .dark h2 em { color: var(--hi); }
+  .lead { font-size: 11.5pt; color: var(--muted); max-width: 168mm; }
+  .dark .lead { color: rgba(255,255,255,.74); }
+  h3 { font-size: 12.5pt; font-weight: 700; margin-bottom: 1.5mm; }
+  p { margin-bottom: 2mm; }
+  .muted { color: var(--muted); }
+  .small { font-size: 9pt; }
+
+  .browser { border-radius: 3mm; overflow: hidden; background: #fff; box-shadow: 0 20px 45px -18px rgba(21,24,29,.45), 0 0 0 .3mm var(--line); }
+  .browser .bar { height: 6.5mm; background: #ECEAE5; display: flex; align-items: center; gap: 1.6mm; padding: 0 3mm; border-bottom: .3mm solid var(--line); }
+  .browser .bar i { width: 2.2mm; height: 2.2mm; border-radius: 50%; background: #C9C5BC; display: block; }
+  .browser .bar span { margin-left: 3mm; font-size: 6.5pt; color: var(--muted); background: #fff; border-radius: 99px; padding: .4mm 4mm; }
+  .crop { overflow: hidden; position: relative; }
+  .crop img { display: block; width: 100%; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+  .card { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 5mm; }
+  .soft .card { box-shadow: 0 6px 18px -10px rgba(21,24,29,.2); }
+  .dark .card { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); }
+  .ico { width: 9mm; height: 9mm; border-radius: 2.4mm; background: var(--t2); color: var(--p); display: grid; place-items: center; margin-bottom: 3mm; }
+  .ico.az { background: var(--az-bg); color: var(--az); }
+  .ico.vd { background: var(--vd-bg); color: var(--vd); }
+  .ico svg { width: 5mm; height: 5mm; }
+  ul.check { list-style: none; }
+  ul.check li { position: relative; padding-left: 6mm; margin-bottom: 1.8mm; }
+  ul.check li::before { content: ''; position: absolute; left: 0; top: 1.2mm; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--t1) var(--check) center / 2.2mm no-repeat; }
+  .inv ul.check li::before, .dark ul.check li::before { background-color: rgba(255,255,255,.16); background-image: var(--check-hi); }
+  .feature { display: flex; gap: 3.5mm; margin-bottom: 4mm; }
+  .feature .n { flex: none; width: 7mm; height: 7mm; border-radius: 50%; background: var(--p); color: #fff; font-weight: 700; font-size: 9pt; display: grid; place-items: center; font-family: 'Familjen Grotesk'; }
+  .feature.az .n { background: var(--az); }
+  .feature.vd .n { background: var(--vd); }
+  .feature h3 { font-size: 11.2pt; margin-bottom: .6mm; }
+  .feature p { color: var(--muted); font-size: 9.4pt; margin: 0; }
+  .chip { display: inline-flex; align-items: center; gap: 1.5mm; font-size: 8pt; font-weight: 600; padding: .8mm 2.6mm; border-radius: 99px; }
+  .chip.t { background: var(--t1); color: var(--p2); }
+  .chip.b { background: var(--az-bg); color: var(--az2); }
+  .chip.v { background: var(--vd-bg); color: var(--vd2); }
+  .chip.g { background: var(--ok-bg); color: var(--ok); }
+  .chip.n { background: #ECEAE5; color: var(--ink); }
+  .caption { font-size: 8.3pt; color: var(--muted); margin-top: 2.5mm; line-height: 1.45; }
+  .caption b { color: var(--ink); font-weight: 600; }
+  .dark .caption { color: rgba(255,255,255,.6); }
+  .dark .caption b { color: #fff; }
+  .inv { background: var(--ink) !important; color: #fff; border-color: var(--ink) !important; }
+  .inv .muted, .inv p { color: rgba(255,255,255,.8); }
+  .price { font-family: 'Familjen Grotesk'; font-weight: 700; font-size: 26pt; letter-spacing: -.02em; line-height: 1; }
+  table.cmp { width: 100%; border-collapse: collapse; table-layout: fixed; background: #fff; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; font-size: 9.2pt; }
+  table.cmp th, table.cmp td { padding: 2.1mm 4mm; text-align: left; vertical-align: top; border-top: .3mm solid var(--line); }
+  table.cmp thead th { border-top: 0; background: var(--ink); color: #fff; font-size: 7.8pt; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+  table.cmp thead th:last-child { color: var(--hi); }
+  table.cmp td:first-child { font-weight: 600; }
+  table.cmp td.r, table.cmp th.r { text-align: right; }
+  table.cmp tr:nth-child(even) td { background: var(--bg); }
+  table.cmp tr.tot td { background: var(--t2); font-weight: 700; color: var(--p2); }
+
+  .fechas { display: flex; flex-direction: column; gap: 2.4mm; }
+  .fecha { display: block; background: #fff; border: .3mm solid var(--line); border-left: 1.4mm solid var(--vd); border-radius: 2mm; padding: 2.6mm 4mm; }
+  .fecha > b { display: block; font-family: 'Spline Sans Mono', monospace; font-size: 10.5pt; color: var(--vd2); margin-bottom: .6mm; }
+  .fecha span { font-size: 9.6pt; }
+
+  .tuberia { display: grid; grid-template-columns: 1fr 8mm 1fr 8mm 1fr; align-items: stretch; }
+  .tuberia .nodo { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 4mm; border-top: 1.4mm solid var(--p); }
+  .tuberia .nodo.vd { border-top-color: var(--vd); }
+  .tuberia .nodo.az { border-top-color: var(--az); }
+  .tuberia .nodo .k { font-size: 7.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .tuberia .nodo h4 { font-size: 14pt; margin: .6mm 0 1mm; }
+  .tuberia .nodo small { display: block; font-size: 8.6pt; color: var(--muted); line-height: 1.4; }
+  .tuberia .tubo { align-self: center; height: 1mm; background: repeating-linear-gradient(90deg, var(--p) 0 2.5mm, transparent 2.5mm 4mm); }
+
+  .momento { display: grid; grid-template-columns: 11mm 1fr; gap: 4mm; align-items: start; padding: 4mm 0; border-top: .3mm solid var(--line); }
+  .momento:first-child { border-top: 0; }
+  .momento .num { font-family: 'Familjen Grotesk'; font-weight: 700; font-size: 22pt; line-height: 1; color: var(--p); }
+  .momento.vd .num { color: var(--vd); }
+  .momento.az .num { color: var(--az); }
+  .momento h3 { font-size: 12.5pt; margin-bottom: 1mm; }
+  .momento p { font-size: 9.6pt; color: var(--muted); margin: 0; }
+
+  .wa { background: #ECE5DD; border-radius: 3mm; padding: 3mm; font-size: 8.2pt; line-height: 1.4; }
+  .wa .msg { background: #fff; border-radius: 2mm; padding: 2.2mm 3mm; margin-bottom: 2.2mm; max-width: 88%; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+  .wa .msg.me { background: #DCF8C6; margin-left: auto; }
+  .wa .msg small { display: block; font-size: 7pt; color: #7A7A7A; margin-top: 1mm; }
+  .perfil { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 4.5mm; }
+  .perfil .tag { font-size: 7pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--p2); }
+  .perfil h3 { font-size: 11.5pt; margin: 1mm 0 2mm; }
+  .perfil dl { display: grid; grid-template-columns: 1fr auto; gap: 1mm 3mm; font-size: 8.8pt; }
+  .perfil dt { color: var(--muted); }
+  .perfil dd { font-weight: 600; text-align: right; }
+  .perfil .res { margin-top: 2.5mm; padding-top: 2.5mm; border-top: .3mm dashed var(--line); font-size: 9pt; }
+  .perfil .res b { color: var(--p2); }
+  .paso { display: grid; grid-template-columns: 9mm 1fr; gap: 3.5mm; margin-bottom: 4.2mm; }
+  .paso .n { width: 9mm; height: 9mm; border-radius: 50%; background: var(--p); color: #fff; display: grid; place-items: center; font-family: 'Familjen Grotesk'; font-weight: 700; }
+  .dark .paso .n { background: var(--hi); color: var(--ink); }
+  .paso h3 { font-size: 12pt; margin-bottom: .6mm; }
+  .paso p { font-size: 9.6pt; margin: 0; }
+  .dark .paso p { color: rgba(255,255,255,.75); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="lg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#D9541E"/><path d="M45.5 20.5A18 18 0 1 1 18.2 21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M32 21v12l8 5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.2" cy="21" r="4.5" fill="#FFD3B8"/></symbol>
+</svg>
+
+<!-- ============================================================ 1. PORTADA -->
+<section class="page dark" style="padding-top: 22mm;">
+  <div style="margin-bottom: 14mm; display:flex; align-items:center; gap:10px;"><svg class="logo" style="width:34px;height:34px"><use href="#lg"/></svg><span class="display" style="font-size:18pt;font-weight:700">Fabricante 24/7</span></div>
+  <span class="eyebrow">Para fabricantes de maquinaria y equipos</span>
+  <h1 style="font-size: 32pt; line-height: 1.06; font-weight: 700; margin: 5mm 0 5mm; max-width: 176mm;">Cada máquina, vendida en minutos, con su marcado CE <span style="color:var(--hi)">y atendida a cualquier hora.</span></h1>
+  <p class="lead" style="font-size: 12pt; max-width: 160mm;">Un configurador 3D que hace la oferta mientras su cliente mira, el expediente CE del nuevo Reglamento de Máquinas unido a cada número de serie y un servicio técnico con IA que responde por WhatsApp, en el idioma del cliente, con las páginas de su propio manual.</p>
+
+  <div style="position:absolute; left: 17mm; right: -20mm; bottom: 19mm; height: 122mm;">
+    <div class="browser" style="position:absolute; left: 0; top: 0; width: 160mm; background:#111;">
+      <div class="bar"><i></i><i></i><i></i><span>Configurador 3D · Horno túnel modular FT · Fornival</span></div>
+      <div class="crop" style="height: 96mm"><img src="img/ofertec-cfg-01-horno-3-camaras-gas.jpg" alt=""></div>
+    </div>
+    <div class="browser" style="position:absolute; left: 118mm; top: 44mm; width: 76mm;">
+      <div class="bar"><i></i><i></i><i></i><span>Servicio técnico · WhatsApp</span></div>
+      <div class="crop" style="height: 62mm"><img src="img/averix-02-whatsapp-foto-e217-frances.jpg" alt="" style="width: 210%; margin-left: -46%; margin-top: -4%;"></div>
+    </div>
+  </div>
+  <div class="foot"><span>Ofertas con configurador 3D · Marcado CE (Reglamento UE 2023/1230) y ciberresiliencia · Servicio técnico con IA</span><span>2027</span></div>
+</section>
+
+<!-- ============================================================ 2. EL RETO -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>01 · El día a día del fabricante</span></div>
+  <span class="eyebrow">Tres momentos de cada máquina</span>
+  <h2>Vender, certificar y atender.<br><em>Hoy, los tres pasan por las mismas personas.</em></h2>
+  <p class="lead">En un fabricante mediano de maquinaria, la oficina técnica hace las ofertas, mantiene el expediente CE y resuelve las dudas del servicio técnico. Es el equipo que más sabe de la máquina y el que más horas dedica a tareas que se repiten.</p>
+
+  <div style="display:grid; grid-template-columns: 1.1fr .9fr; gap: 8mm; margin-top: 8mm; align-items: start;">
+    <div>
+      <div class="momento"><div class="num">1</div><div><h3>La oferta de una máquina a medida</h3><p>Cada configuración (medidas, energía, opciones) pasa por la oficina técnica: plano, lista de materiales, precio con las tarifas del momento y documento. Son <b>2-3 días</b> por oferta, y el cliente compara con quien responde antes.</p></div></div>
+      <div class="momento vd"><div class="num">2</div><div><h3>El marcado CE con el nuevo Reglamento</h3><p>Desde el <b>20 de enero de 2027</b> cada máquina que sale de fábrica lleva expediente técnico, declaración e instrucciones según el Reglamento (UE) 2023/1230, con requisitos nuevos de ciberseguridad e instrucciones digitales, en la lengua de cada país de destino.</p></div></div>
+      <div class="momento az"><div class="num">3</div><div><h3>El servicio técnico, a cualquier hora</h3><p>El cliente llama por el mismo código de error, en francés o en alemán, cuando la línea está parada. El técnico senior responde de memoria y, cuando no se resuelve por teléfono, sale de viaje.</p></div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap: 4mm;">
+      <div class="fechas">
+        <div class="fecha"><b>11 sep 2026</b><span><b style="font-family:Inter;color:var(--ink)">Ciberresiliencia (CRA).</b> Una vulnerabilidad explotada en el software de la máquina se comunica a ENISA en 24 horas.</span></div>
+        <div class="fecha"><b>20 ene 2027</b><span><b style="font-family:Inter;color:var(--ink)">Reglamento de Máquinas.</b> Sustituye a la Directiva 2006/42/CE para todas las máquinas nuevas.</span></div>
+        <div class="fecha"><b>11 dic 2027</b><span><b style="font-family:Inter;color:var(--ink)">CRA completo.</b> Requisitos de ciberseguridad y periodo de soporte por modelo.</span></div>
+      </div>
+      <div class="card inv" style="padding: 5mm 6mm;">
+        <p class="small" style="text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--hi); margin-bottom: 1mm;">Lo que vale el tiempo del técnico</p>
+        <div class="price" style="font-size: 28pt">4.220 €/mes</div>
+        <p class="small" style="margin: 2mm 0 0">en un fabricante tipo: 60 horas de primer nivel del SAT, 4 viajes y 32 horas de ofertas al mes que pasan a hacerse solas. El cálculo, en la página 11.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>2</span></div>
+</section>
+
+<!-- ============================================================ 3. LA SOLUCIÓN -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>02 · La solución</span></div>
+  <span class="eyebrow">Qué es Fabricante 24/7</span>
+  <h2>Tres herramientas, un solo número de serie.<br><em>De la oferta al último recambio.</em></h2>
+  <p class="lead">Fabricante 24/7 une tres aplicaciones que comparten los datos de su máquina: lo que se vende en el configurador abre su expediente CE, el manual del expediente es el que usa el servicio técnico y cada consulta del cliente llega con su número de serie, su revisión y su garantía.</p>
+
+  <div class="tuberia" style="margin: 6mm 0 6mm;">
+    <div class="nodo"><span class="k">Vender</span><h4>Ofertec + Configurador 3D</h4><small>La máquina a medida, en 3D, con precio al momento y la oferta en PDF en el idioma del cliente. También las peticiones que llegan por correo con planos.</small></div>
+    <div class="tubo"></div>
+    <div class="nodo vd"><span class="k">Certificar</span><h4>Conformia</h4><small>Expediente técnico por modelo y número de serie, evaluación de riesgos, declaración UE en 5 idiomas, placa con QR y ciberresiliencia.</small></div>
+    <div class="tubo" style="background: repeating-linear-gradient(90deg, var(--vd) 0 2.5mm, transparent 2.5mm 4mm);"></div>
+    <div class="nodo az"><span class="k">Atender</span><h4>Averix</h4><small>El cliente manda la foto del error por WhatsApp y recibe los pasos de su manual, en su idioma, con la página. Si hace falta, el parte se abre solo.</small></div>
+  </div>
+
+  <h3 style="font-size: 13pt; margin-bottom: 4mm;">Lo que se comparten entre ellas</h3>
+  <div class="grid2" style="gap: 5mm;">
+    <div class="card" style="background: var(--t2); border-color: var(--t1);">
+      <span class="chip t">La oferta ganada</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>Pasa a fabricación con su lista de materiales</li>
+        <li>Abre el expediente CE de esa máquina en Conformia</li>
+        <li>Guarda la configuración exacta: lo que el cliente compró, pieza a pieza</li>
+      </ul>
+    </div>
+    <div class="card" style="background: var(--vd-bg); border-color: #BFE3D7;">
+      <span class="chip v">El expediente CE</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>El QR de la placa abre el manual de ese número de serie</li>
+        <li>Ese manual es la misma fuente que usa Averix para responder</li>
+        <li>Averix enseña la declaración UE en la ficha de cada máquina</li>
+      </ul>
+    </div>
+    <div class="card" style="background: var(--az-bg); border-color: #C9D9F6;">
+      <span class="chip b">La consulta del cliente</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>Llega con número de serie, revisión del cuadro y garantía</li>
+        <li>El recambio que se propone es el de su revisión, con stock</li>
+        <li>Las averías frecuentes por modelo vuelven a la oficina técnica</li>
+      </ul>
+    </div>
+    <div class="card inv">
+      <span class="chip" style="background: rgba(255,255,255,.1); color:var(--hi)">Para todo el paquete</span>
+      <ul class="check small" style="margin-top:3mm; color: rgba(255,255,255,.88)">
+        <li>Español, inglés, francés, alemán e italiano: pantallas, documentos y correos</li>
+        <li>IA que cita el documento y la página de donde sale cada dato</li>
+        <li>Roles para dirección, oficina técnica, calidad, comerciales, SAT y cliente final</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>3</span></div>
+</section>
+
+<!-- ============================================================ 4. VENDER: CONFIGURADOR 3D -->
+<section class="page dark">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>03 · Vender</span></div>
+  <span class="eyebrow">Configurador 3D de producto</span>
+  <h2>Su cliente añade una cámara al horno.<br><em>El horno crece en pantalla y el precio se recalcula.</em></h2>
+  <p class="lead">El comercial configura la máquina delante del cliente: medidas, energía, opciones y accesorios. El modelo 3D se reconstruye en vivo, el precio sale con sus tarifas y sus márgenes, y con un clic tiene la oferta técnica y económica en PDF.</p>
+
+  <div class="browser" style="margin-top: 5mm; background:#111;">
+    <div class="bar"><i></i><i></i><i></i><span>Configurador 3D · Horno túnel modular FT · vista interior</span></div>
+    <div class="crop" style="height: 74mm"><img src="img/ofertec-cfg-02-interior-horno.jpg" alt=""></div>
+  </div>
+  <p class="caption"><b>Demo de Fornival Hornos Industriales.</b> El horno túnel pasa de 2 a 3 cámaras y a quemadores de gas: la línea se alarga, las cotas cambian y el precio sube de 144.187 € a unos 255.000 € con la cinta de salida. La vista interior enseña los quemadores encendidos.</p>
+
+  <div class="grid3" style="margin-top: 4mm; gap: 4mm;">
+    <div class="card"><h3 style="font-size:11pt">Reglas en lenguaje llano</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">Una combinación imposible se bloquea y explica por qué: «la cinta de teflón aguanta hasta 260 °C y junto al quemador de gas se pasa de esa temperatura».</p></div>
+    <div class="card"><h3 style="font-size:11pt">La oferta con un clic</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">PDF con su marca: vistas 3D con cotas, lo elegido, partidas con precio y la lista de materiales. En el idioma del cliente y con versiones.</p></div>
+    <div class="card"><h3 style="font-size:11pt">Su cliente, desde su web</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">Un enlace público con su marca para que el cliente configure y pida la oferta. Llega a la bandeja como petición ya estructurada.</p></div>
+  </div>
+  <div class="grid2" style="margin-top: 4mm; gap: 5mm;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Oferta OF-2026 · PDF en alemán</span></div><div class="crop" style="height: 27mm"><img src="img/ofertec-cfg-05-oferta-pdf.jpg" alt="" style="margin-top:-6%"></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Administración del catálogo · sin programar</span></div><div class="crop" style="height: 27mm"><img src="img/ofertec-cfg-07-administracion.jpg" alt="" style="margin-top:-3%"></div></div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>4</span></div>
+</section>
+
+<!-- ============================================================ 5. VENDER: PETICIONES POR CORREO -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>04 · Vender</span></div>
+  <span class="eyebrow">Ofertas técnicas con IA</span>
+  <h2>La petición llega con planos.<br><em>La oferta sale en horas, con su plantilla.</em></h2>
+  <p class="lead">No todas las ventas empiezan en el configurador. Cuando un cliente manda un correo con planos, una lista de equipos o un pliego privado, Ofertec lo lee, saca las partidas y prepara la oferta con los precios de la empresa.</p>
+
+  <div class="browser" style="margin: 7mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>Ofertec · Oferta con el origen de cada precio</span></div>
+    <div class="crop" style="height: 82mm"><img src="img/ofertec-03-oferta-origen-precio.jpg" alt=""></div>
+  </div>
+  <p class="caption"><b>Cada partida enseña de dónde sale su precio:</b> la tarifa vigente del proveedor, una oferta anterior o la estimación de la IA, con el margen objetivo de la empresa por familia y por cliente.</p>
+
+  <div class="grid2" style="margin-top: 7mm; gap: 8mm;">
+    <div>
+      <div class="feature"><div class="n">1</div><div><h3>Lee la petición</h3><p>Correo con adjuntos, planos y pliegos en PDF, listas en Excel. Partidas, equipos y cantidades con la cita al documento y la página.</p></div></div>
+      <div class="feature"><div class="n">2</div><div><h3>Busca las 3 ofertas más parecidas</h3><p>Del histórico de la empresa, con su precio y si se ganaron o se perdieron, aunque la petición venga en inglés o en francés.</p></div></div>
+      <div class="feature"><div class="n">3</div><div><h3>Pone el precio con sus reglas</h3><p>Tarifa vigente y margen objetivo. Señala los precios fuera de rango y las tarifas vencidas antes de que salga la oferta.</p></div></div>
+    </div>
+    <div>
+      <div class="feature"><div class="n">4</div><div><h3>Redacta lo que falta por definir</h3><p>La pregunta al cliente en su idioma y el supuesto que va en la oferta.</p></div></div>
+      <div class="feature"><div class="n">5</div><div><h3>Entrega la oferta</h3><p>Word y PDF con la plantilla de la empresa (también Excel y BC3), en el idioma del cliente y con el IVA de su país. Aprobación del técnico y, por encima del umbral, de dirección.</p></div></div>
+      <div class="feature"><div class="n">6</div><div><h3>Sigue cada oferta</h3><p>Enviada, ganada o perdida con el motivo y el competidor, recordatorios y previsión de ventas ponderada.</p></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>5</span></div>
+</section>
+
+<!-- ============================================================ 6. CERTIFICAR -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>05 · Certificar</span></div>
+  <span class="eyebrow vd">Marcado CE · Reglamento (UE) 2023/1230</span>
+  <h2>Cada máquina sale con su expediente.<br><em class="vd">Unido a su número de serie.</em></h2>
+  <p class="lead">Conformia lleva el expediente técnico de cada modelo y variante, con versiones: lo hecho con la Directiva se aprovecha y se marca lo nuevo del Reglamento. Al aprobarlo, la declaración y la placa salen solas.</p>
+
+  <div class="browser" style="margin: 6mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>Conformia · Panel de conformidad de Fornival</span></div>
+    <div class="crop" style="height: 74mm"><img src="img/conformia-01-panel.jpg" alt=""></div>
+  </div>
+  <p class="caption"><b>El panel de dirección:</b> modelos listos, en curso y por empezar, tareas, vulnerabilidades abiertas y máquinas que piden instrucciones en otra lengua.</p>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 6mm;">
+    <div>
+      <div class="feature vd"><div class="n">1</div><div><h3>Requisitos esenciales con evidencias</h3><p>La IA lee la memoria técnica en Word o PDF y propone la evidencia de cada requisito con su página. Una persona la acepta y queda firmada a su nombre.</p></div></div>
+      <div class="feature vd"><div class="n">2</div><div><h3>Evaluación de riesgos guiada</h3><p>Peligro, fase, estimación, medidas en tres pasos y riesgo residual, con borrador de la IA que revisa la oficina técnica.</p></div></div>
+      <div class="feature vd"><div class="n">3</div><div><h3>Declaración UE y placa</h3><p>En PDF en español, inglés, francés, alemán e italiano con las frases del anexo V; placa con marcado CE y QR. Conservación de 10 años con huella SHA-256.</p></div></div>
+    </div>
+    <div class="browser" style="align-self:start"><div class="bar"><i></i><i></i><i></i><span>Expediente FC-10 · Declaración UE y placa</span></div><div class="crop" style="height: 76mm"><img src="img/conformia-04-declaracion-placa.jpg" alt="" style="width: 175%; margin-left: -72%; margin-top: -3%;"></div></div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>6</span></div>
+</section>
+
+<!-- ============================================================ 7. CERTIFICAR: QR Y CRA -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>06 · Certificar</span></div>
+  <span class="eyebrow vd">Instrucciones digitales y ciberresiliencia</span>
+  <h2>El QR abre el manual de esa máquina.<br><em class="vd">Y el software queda vigilado.</em></h2>
+  <p class="lead">El Reglamento permite entregar las instrucciones en formato digital. Conformia publica una página por número de serie, en la lengua del cliente, y vigila el software de las máquinas conectadas según el Reglamento de Ciberresiliencia.</p>
+
+  <div class="grid2" style="margin-top: 7mm; gap: 7mm; align-items: start;">
+    <div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Página del QR · FT1200-24-0187</span></div><div class="crop" style="height: 70mm"><img src="img/conformia-05-pagina-qr-instrucciones.jpg" alt="" style="width: 160%; margin-left: -2%;"></div></div>
+      <h3 style="margin-top: 5mm;">Instrucciones por número de serie</h3>
+      <ul class="check small">
+        <li>Página pública y ligera: el cliente escanea la placa y descarga su manual</li>
+        <li>Elige su idioma; Conformia indica qué lenguas pide cada país de destino</li>
+        <li>Solicitud del manual en papel con su plazo de un mes, controlado</li>
+        <li>El mismo manual que usa Averix: una sola fuente para todo</li>
+      </ul>
+    </div>
+    <div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Conformia · Notificación CRA con cuenta atrás</span></div><div class="crop" style="height: 70mm"><img src="img/conformia-07-cra-notificacion-enisa.jpg" alt="" style="width: 150%; margin-left: -1%;"></div></div>
+      <h3 style="margin-top: 5mm;">Ciberresiliencia (CRA)</h3>
+      <ul class="check small">
+        <li>Lista de componentes del software (SBOM CycloneDX o SPDX) por modelo</li>
+        <li>Cruce diario con los catálogos públicos de vulnerabilidades explotadas</li>
+        <li>Notificación a ENISA con la cuenta atrás de 24 h, 72 h y el informe final</li>
+        <li>Periodo de soporte de cada modelo, a la vista</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card inv" style="margin-top: 7mm; display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 6mm; padding: 5mm 6mm;">
+    <div><div class="price" style="font-size: 20pt; color: var(--hi)">5 idiomas</div><p class="small" style="margin:1.5mm 0 0">Declaración, placa e instrucciones en la lengua de cada cliente.</p></div>
+    <div><div class="price" style="font-size: 20pt; color: var(--hi)">10 años</div><p class="small" style="margin:1.5mm 0 0">De conservación del expediente y la declaración, con su huella.</p></div>
+    <div><div class="price" style="font-size: 20pt; color: var(--hi)">24 horas</div><p class="small" style="margin:1.5mm 0 0">Para la alerta temprana a ENISA, con el reloj en pantalla.</p></div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>7</span></div>
+</section>
+
+<!-- ============================================================ 8. ATENDER: WHATSAPP -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>07 · Atender</span></div>
+  <span class="eyebrow az">Servicio técnico con IA · WhatsApp y portal</span>
+  <h2>Una panadería de Lyon manda la foto del error.<br><em class="az">Averix responde en francés, con su manual.</em></h2>
+  <p class="lead">El cliente envía por WhatsApp la foto de la pantalla con la alarma. Averix lee el código y el número de serie, contesta en su idioma con los pasos literales del manual, aunque el manual esté en español, y cita la página.</p>
+
+  <div style="display:grid; grid-template-columns: 1.35fr .65fr; gap: 6mm; margin-top: 4mm; align-items: start;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Averix · Conversación con Boulangerie Industrielle Lefèvre</span></div><div class="crop" style="height: 74mm"><img src="img/averix-02-whatsapp-foto-e217-frances.jpg" alt="" style="width: 118%; margin-left: -1%;"></div></div>
+    <div class="wa">
+      <div class="msg me">Photo · Alarme à l'écran du four.<small>Claire · 06:12</small></div>
+      <div class="msg">E-217 · FT1200-24-0187. Voici les 3 étapes de votre manuel (p. 13), avec le schéma 9.3 de la révision 3 de votre armoire.<small>Averix · 06:12</small></div>
+      <div class="msg me">Non, toujours la même alarme.<small>Claire · 06:19</small></div>
+      <div class="msg">J'ouvre une intervention. Votre four est sous garantie jusqu'au 12 mars 2027.<small>Averix · 06:19</small></div>
+    </div>
+  </div>
+  <p class="caption"><b>Demo de Fornival:</b> la alarma E-217 del horno túnel FT-1200 de un cliente de Lyon. Los pasos de técnico (consignación y gas) los retiene Averix y los pasa a una persona.</p>
+
+  <div class="grid3" style="margin-top: 4mm; gap: 4mm;">
+    <div class="card"><div class="ico az"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg></div><h3 style="font-size:11pt">Lee la foto</h3><p class="muted small" style="margin:0">Código de error y número de serie, de la pantalla o de la placa. Sabe qué revisión del cuadro tiene esa máquina.</p></div>
+    <div class="card"><div class="ico az"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3 style="font-size:11pt">Solo su manual</h3><p class="muted small" style="margin:0">Cada paso es texto citado del manual, con el original debajo. Lo que exige técnico (alta tensión, gas, presión) va a una persona.</p></div>
+    <div class="card"><div class="ico az"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4h4"/><path d="M18 7v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6z"/><path d="M9 13h6M9 17h4"/></svg></div><h3 style="font-size:11pt">Abre el parte</h3><p class="muted small" style="margin:0">Con número de serie, garantía calculada y el recambio de su revisión con stock. Aviso por correo al técnico y al cliente.</p></div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>8</span></div>
+</section>
+
+<!-- ============================================================ 9. ATENDER: EQUIPO TÉCNICO -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>08 · Atender</span></div>
+  <span class="eyebrow az">El saber del técnico senior, para todo el equipo</span>
+  <h2>«¿Qué cambió en la revisión 3 del cuadro?»<br><em class="az">La respuesta, con el boletín y la página.</em></h2>
+  <p class="lead">Los técnicos tienen su propio chat con los manuales, los boletines internos, el archivo de averías resueltas y las entrevistas al técnico senior. Lo que sabe una persona pasa a ser de toda la empresa.</p>
+
+  <div class="browser" style="margin: 6mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>Averix · Chat técnico</span></div>
+    <div class="crop" style="height: 74mm"><img src="img/averix-04-chat-tecnico-revision-3.jpg" alt=""></div>
+  </div>
+
+  <div class="grid2" style="margin-top: 6mm; gap: 6mm; align-items: start;">
+    <div>
+      <div class="feature az"><div class="n">1</div><div><h3>Base de conocimiento por máquina</h3><p>Por modelo, revisión, número de serie e idioma, con versiones y marcas de peligro revisables.</p></div></div>
+      <div class="feature az"><div class="n">2</div><div><h3>Entrevistas al técnico senior</h3><p>Lo que explica de viva voz, una vez aprobado, entra en la base y responde a partir de ese día.</p></div></div>
+      <div class="feature az"><div class="n">3</div><div><h3>Portal del cliente</h3><p>Sus máquinas, garantías, partes, manuales y el chat web con Averix.</p></div></div>
+      <div class="feature az"><div class="n">4</div><div><h3>Panel de dirección</h3><p>Consultas resueltas sin técnico, viajes evitados, horas ahorradas, retorno frente a la cuota y averías frecuentes por modelo para mejorar el diseño.</p></div></div>
+    </div>
+    <div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Averix · Panel del servicio técnico</span></div><div class="crop" style="height: 58mm"><img src="img/averix-08-panel-direccion.jpg" alt="" style="width: 135%; margin-left: -18%; margin-top: -1%;"></div></div>
+      <p class="caption"><b>Registro de cada respuesta,</b> encadenado y verificable: qué preguntó el cliente, qué leyó Averix y qué página citó.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>9</span></div>
+</section>
+
+<!-- ============================================================ 10. CÓMO SE IMPLANTA -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>09 · Cómo funciona</span></div>
+  <span class="eyebrow">Implantación</span>
+  <h2>Partimos de lo que ya tiene:<br><em>sus manuales, sus expedientes y sus ofertas.</em></h2>
+  <p class="lead">No hay que escribir nada desde cero. La implantación carga la documentación que la empresa ya tiene y la deja trabajando en las tres herramientas, con su marca y en sus idiomas.</p>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 8mm;">
+    <div>
+      <div class="paso"><div class="n">1</div><div><h3>Sus modelos y su catálogo</h3><p class="muted">Familias de producto, opciones, reglas, fórmulas de precio y modelo 3D paramétrico de cada familia. Después, el catálogo se mantiene desde Administración, sin programar.</p></div></div>
+      <div class="paso"><div class="n">2</div><div><h3>Tarifas e histórico de ofertas</h3><p class="muted">Importación de tarifas de proveedores, plantilla de la empresa, reglas de margen y buzón de peticiones.</p></div></div>
+      <div class="paso"><div class="n">3</div><div><h3>Expedientes CE</h3><p class="muted">Carga de los expedientes actuales y paso del primer modelo al Reglamento, con sus números de serie.</p></div></div>
+      <div class="paso"><div class="n">4</div><div><h3>Manuales y número de WhatsApp</h3><p class="muted">Indexación de manuales en 2-3 idiomas, revisión de los pasos de operador y de técnico, traducciones revisadas y el número de WhatsApp de empresa.</p></div></div>
+      <div class="paso"><div class="n">5</div><div><h3>Formación y puesta en marcha</h3><p class="muted">Usuarios por rol, enlace público del configurador en su web y QR en las placas.</p></div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap: 5mm;">
+      <div class="card">
+        <h3>Se conecta con lo que ya usa</h3>
+        <ul class="check small" style="margin-top: 2mm;">
+          <li>Oferta ganada a fabricación, con su lista de materiales</li>
+          <li>Datos de planta, stock de recambios y lotes cuando la empresa los tiene en nuestras apps de planta</li>
+          <li>Exportación a Word, PDF, Excel y BC3</li>
+          <li>Firma avanzada de la declaración UE con sello verificable</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>IA que trabaja con citas</h3>
+        <ul class="check small" style="margin-top: 2mm;">
+          <li>Cada dato que propone trae su documento y su página</li>
+          <li>Los borradores (riesgos, evidencias, ofertas) los aprueba una persona</li>
+          <li>Datos de la empresa anonimizados antes de llegar al modelo</li>
+          <li>Registro de cada respuesta, con su coste y su autor</li>
+        </ul>
+      </div>
+      <div class="card inv">
+        <h3 style="color:#fff">Y en su idioma</h3>
+        <p class="small" style="margin:0">Pantallas, documentos, correos y respuestas al cliente en español, inglés, francés, alemán e italiano. Cada persona trabaja en el suyo.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>10</span></div>
+</section>
+
+<!-- ============================================================ 11. RETORNO -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>10 · Retorno</span></div>
+  <span class="eyebrow">El retorno, cuenta a cuenta</span>
+  <h2>Horas de técnico que vuelven a la ingeniería.<br><em>Unos 4.220 € al mes.</em></h2>
+  <p class="lead">Cálculo con un fabricante tipo y la hora de técnico a 35 €. El panel de Averix y el de Ofertec lo recalculan cada mes con los datos reales de la empresa.</p>
+
+  <table class="cmp" style="margin-top: 5mm;">
+    <colgroup><col style="width: 42%"><col style="width: 38%"><col style="width: 20%"></colgroup>
+    <thead><tr><th>Partida</th><th>Cálculo</th><th class="r">Al mes</th></tr></thead>
+    <tbody>
+      <tr><td>Primer nivel del SAT que resuelve Averix</td><td>60 h × 35 €</td><td class="r">2.100 €</td></tr>
+      <tr><td>Viajes de técnico que se resuelven a distancia</td><td>4 viajes × 250 €</td><td class="r">1.000 €</td></tr>
+      <tr><td>Horas de oficina técnica en ofertas</td><td>20 ofertas × 4 h × 40 % = 32 h × 35 €</td><td class="r">1.120 €</td></tr>
+      <tr class="tot"><td>Total</td><td>al año: 50.640 €</td><td class="r">4.220 €</td></tr>
+    </tbody>
+  </table>
+
+  <div class="card inv" style="margin-top: 4mm; display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; padding: 3.5mm 5mm;">
+    <div><p class="small" style="margin:0">Primer año</p><div class="price" style="font-size:16pt">25.000-43.000 €</div></div>
+    <div><p class="small" style="margin:0">Se paga en</p><div class="price" style="font-size:16pt; color: var(--hi)">6-10 meses</div></div>
+    <div><p class="small" style="margin:0">Cuota desde el 2.º año</p><div class="price" style="font-size:16pt">9.000-16.800 €</div></div>
+  </div>
+
+  <h3 style="margin: 5mm 0 1.5mm; font-size: 12.5pt;">Además, lo que suma en ventas</h3>
+  <ul class="check small" style="columns: 2; column-gap: 8mm;">
+    <li>La oferta de una máquina a medida pasa de 2-3 días a minutos, delante del cliente</li>
+    <li>Responder antes sube la tasa de acierto: en la demo, de 7,8 a 1,3 días de respuesta</li>
+    <li>Cada máquina sale con expediente, declaración y manual en la lengua del cliente</li>
+    <li>El cliente extranjero recibe respuesta a las 6 de la mañana, en su idioma</li>
+  </ul>
+
+  <h3 style="margin: 4mm 0 2.5mm; font-size: 12.5pt;">Tres perfiles tipo <span class="muted" style="font: 500 9pt Inter">(perfiles orientativos, no son clientes)</span></h3>
+  <div class="grid3" style="gap: 4mm;">
+    <div class="perfil"><span class="tag">Perfil A</span><h3>Hornos industriales, 60 personas</h3>
+      <dl><dt>Modelos</dt><dd>5</dd><dt>Consultas SAT/mes</dt><dd>60 h</dd><dt>Viajes evitados/mes</dt><dd>4</dd><dt>Ofertas/mes</dt><dd>20</dd></dl>
+      <div class="res">Ahorro: <b>4.220 €/mes</b><br>Inversión: 16.000 € + 750 €/mes</div></div>
+    <div class="perfil"><span class="tag">Perfil B</span><h3>Maquinaria cerámica con PLC, 90 personas</h3>
+      <dl><dt>Modelos</dt><dd>12</dd><dt>Consultas SAT/mes</dt><dd>40 h</dd><dt>Viajes evitados/mes</dt><dd>3</dd><dt>Ofertas/mes</dt><dd>30</dd></dl>
+      <div class="res">Ahorro: <b>3.830 €/mes</b><br>Inversión: unos 21.000 € + 1.100 €/mes</div></div>
+    <div class="perfil"><span class="tag">Perfil C</span><h3>Envasadoras a medida, exportador, 180 personas</h3>
+      <dl><dt>Modelos</dt><dd>20+</dd><dt>Consultas SAT/mes</dt><dd>100 h</dd><dt>Viajes evitados/mes</dt><dd>8</dd><dt>Ofertas/mes</dt><dd>40</dd></dl>
+      <div class="res">Ahorro: <b>7.740 €/mes</b><br>Inversión: 26.000 € + 1.400 €/mes</div></div>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial</span><span>11</span></div>
+</section>
+
+<!-- ============================================================ 12. PRECIO Y CÓMO EMPEZAR -->
+<section class="page dark">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Fabricante 24/7</span><span>11 · Precio y cómo empezar</span></div>
+  <span class="eyebrow">Precio del paquete</span>
+  <h2>Un proyecto, tres herramientas,<br><em>un solo precio.</em></h2>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; margin-top: 6mm;">
+    <div class="card"><p class="small" style="color:rgba(255,255,255,.6); margin-bottom:1mm">Implantación</p><div class="price" style="font-size:17pt">16.000-26.000 €</div></div>
+    <div class="card"><p class="small" style="color:rgba(255,255,255,.6); margin-bottom:1mm">Cuota</p><div class="price" style="font-size:17pt">750-1.400 €/mes</div></div>
+    <div class="card" style="border-color: var(--hi);"><p class="small" style="color:var(--hi); margin-bottom:1mm">Primer año</p><div class="price" style="font-size:17pt; color: var(--hi)">25.000-43.000 €</div></div>
+  </div>
+
+  <div class="grid2" style="margin-top: 5mm; gap: 5mm;">
+    <div class="card">
+      <h3 style="color:#fff; font-size:11.5pt">Incluye</h3>
+      <ul class="check small" style="margin-top:2mm; color: rgba(255,255,255,.85)">
+        <li>Ofertec con el configurador 3D de sus familias de producto</li>
+        <li>Conformia con sus expedientes y el primer modelo pasado al Reglamento</li>
+        <li>Averix con sus manuales indexados y su número de WhatsApp</li>
+        <li>Servidor, IA, mantenimiento, actualizaciones y soporte en la cuota</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="color:#fff; font-size:11.5pt">El precio se ajusta a</h3>
+      <ul class="check small" style="margin-top:2mm; color: rgba(255,255,255,.85)">
+        <li>Número de modelos y variantes con expediente CE</li>
+        <li>Familias del configurador 3D</li>
+        <li>Idiomas de los manuales y volumen de consultas</li>
+        <li>Conexiones con sus sistemas de planta y de recambios</li>
+      </ul>
+    </div>
+  </div>
+  <p class="caption" style="margin-top: 3mm;"><b>Por separado:</b> Conformia 10.000-18.000 €, Averix 15.000-20.000 € y Ofertec 12.800-16.800 € el primer año, más el configurador 3D. En paquete, el fabricante tiene las tres por el precio de poco más de dos. Proyecto de digitalización industrial apto para las líneas de ayuda a la industria 4.0 y la IA, como Digitaliza-CV del IVACE en la Comunitat Valenciana; le acompañamos con la memoria del proyecto.</p>
+
+  <h3 style="color:#fff; margin: 5mm 0 3.5mm; font-size: 14pt;">Cómo empezar</h3>
+  <div class="grid2" style="gap: 2mm 8mm;">
+    <div class="paso"><div class="n">1</div><div><h3 style="color:#fff">Demo de 30 minutos</h3><p>Con Fornival, un fabricante de hornos: el configurador, el expediente y la foto del error por WhatsApp, en directo.</p></div></div>
+    <div class="paso"><div class="n">2</div><div><h3 style="color:#fff">Sesión con su oficina técnica</h3><p>Vemos sus modelos, un manual, un expediente y tres ofertas recientes.</p></div></div>
+    <div class="paso"><div class="n">3</div><div><h3 style="color:#fff">Propuesta cerrada</h3><p>Precio fijo, alcance por herramienta y fecha de arranque.</p></div></div>
+    <div class="paso"><div class="n">4</div><div><h3 style="color:#fff">Primera máquina en marcha</h3><p>Su modelo estrella configurado en 3D, con expediente y respondiendo por WhatsApp.</p></div></div>
+  </div>
+
+  <div class="card" style="margin-top: 5mm; border-color: var(--hi); display:flex; gap: 5mm; align-items:center;">
+    <svg class="logo" style="width:34px;height:34px"><use href="#lg"/></svg>
+    <p style="margin:0; font-size: 11pt;">{{CONTACTO}}</p>
+  </div>
+  <div class="foot"><span>Fabricante 24/7 · Dossier comercial · Demo con datos de ejemplo de Fornival Hornos Industriales (empresa ficticia)</span><span>12</span></div>
+</section>
+</body>
+</html>

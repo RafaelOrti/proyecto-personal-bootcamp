@@ -1,0 +1,27 @@
+Para: SCALA VALUE <hello@scalavalue.com>
+Asunto: Re: Estructura operativa en España a través de SL – Propuesta de sesión de consultoría
+En-respuesta-a: <N0ZS7LDXLUU4.5XBYETAMGZSK2@mailcore-587889c76c-5ndq9>
+
+Hola Rosa:
+
+Retomamos el tema, como te dijimos en octubre. Hemos avanzado en el planteamiento y, antes de contratar la sesión, queremos que nos orientéis sobre una cosa.
+
+Montar una SL propia ahora nos resulta muy caro, entre la constitución, el administrador de alta como autónomo y la gestoría. Por eso el plan ha quedado así:
+
+- Una empresa amiga, con una SL activa en España y su propio negocio, nos ofrece operar a través de ella: la SL firmaría con los clientes, facturaría con IVA, contrataría a los comerciales a comisión y llevaría la contabilidad con su gestoría.
+
+- Codeintime LLC sería proveedora de esa SL: desarrollo y mantenimiento del software. La LLC le facturaría cada mes y de la LLC saldrían los pagos a los programadores y la retribución de los socios, como hasta ahora. El beneficio que quede en la SL se acumularía ahí.
+
+- Más adelante, cuando ese beneficio llegue a una cifra razonable (50.000-100.000 €), la idea sería constituir una SL propia, facturar desde la SL nueva a la SL amiga para recuperar ese beneficio y pasar a la SL nueva todos los contratos de clientes y de mantenimiento. En la SL amiga quedaría solo un producto concreto que compartimos con su titular. En esa SL propia el administrador sería otra persona, no los socios de la LLC.
+
+- La marca: la LLC se llama Codeintime y la marca también. Nos preocupa que, al facturar la LLC a la SL amiga, la SL parezca una empresa pantalla. No sabemos si convendría cambiar el nombre de la LLC, o cerrarla y abrir otra para este proceso.
+
+Como veis, hay dos fases: operar ahora con la SL amiga (contrato entre la SL y la LLC, qué firmar para que el beneficio acumulado sea del proyecto, el tema de la marca) y migrar después a la SL propia (recuperar el beneficio, pasar los contratos, quién administra). La sesión queremos pagarla una sola vez. De ahí nuestra pregunta:
+
+¿Vale más la pena hacer la sesión en este momento, de forma que sirva para montar bien la operativa con la SL amiga y, de paso, dejar ya todo preparado para cuando migremos a la empresa que montemos nosotros? ¿O es mejor hacerla cuando vayamos a crear nuestra propia SL?
+
+Por vuestra propuesta entendemos que incluye el análisis previo, la sesión, el modelo de contrato entre sociedades, el acuerdo de confidencialidad y el seguimiento por correo durante un año. Si la hacemos ahora, nos gustaría saber si cubriría también la segunda fase, la migración a la SL propia.
+
+Gracias de antemano.
+
+Un saludo.

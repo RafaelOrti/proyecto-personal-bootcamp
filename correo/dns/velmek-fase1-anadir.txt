@@ -1,0 +1,25 @@
+; velmek.com - FASE 1: registros nuevos. No tocan el correo actual.
+mail.velmek.com. 300 IN A 46.137.125.80
+webmail.velmek.com. 300 IN A 46.137.125.80
+envios.velmek.com. 300 IN A 46.137.125.80
+
+v1-ed25519-20261229._domainkey.velmek.com. 300 IN TXT "v=DKIM1; k=ed25519; h=sha256; p=CkYROGbReL38Vcz19HQ6erhtNCKuX9fEFnCZq2iUPlU="
+v1-rsa-20261229._domainkey.velmek.com. 300 IN TXT (
+    "v=DKIM1; k=rsa; h=sha256; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAra+qVdVW/Ws5+QFYNBDXh1UQqvW7xGyXlcqh7FGtnjZAY8dZnnvOqdANa+ZF63VYiMdNtt3QKeahHFzyR7NE024iYBPki1fv0/FpphHYm+SKY+4np2ZkJvDMRYFhye3BxJ70o3baKFRoJQ51kxV913iSvc1LV++qb+yoN5wRTEMGoMX5onv50PI"
+    "y2j9ULzjs0RPSELTujOw+ia4F/Uohy5L/GbEap0KtfpoK2OTHGgCL6NDROhmkLHex+1MCjw0F71OUI8eKyzIYbf9SE9dBhs6QtJ13IluQ8pz0xUNp+NKNsHZfJA+hJ01Awn66puO9md7JenRVXhNXyL4tXdrmYQIDAQAB"
+)
+
+lypdcoy7z2nyinqbqodesrmaosupslfi._domainkey.velmek.com. 300 IN CNAME lypdcoy7z2nyinqbqodesrmaosupslfi.dkim.amazonses.com.
+p3hg5rcnboa6gu56nhbvkkyngr5nqy43._domainkey.velmek.com. 300 IN CNAME p3hg5rcnboa6gu56nhbvkkyngr5nqy43.dkim.amazonses.com.
+gna5v4e7ifuixz2mzxards2wxng2azrg._domainkey.velmek.com. 300 IN CNAME gna5v4e7ifuixz2mzxards2wxng2azrg.dkim.amazonses.com.
+
+envio.velmek.com. 300 IN MX 10 feedback-smtp.eu-west-1.amazonses.com.
+envio.velmek.com. 300 IN TXT "v=spf1 include:amazonses.com ~all"
+
+_caldavs._tcp.velmek.com. 300 IN SRV 0 1 443 mail.velmek.com.
+_carddavs._tcp.velmek.com. 300 IN SRV 0 1 443 mail.velmek.com.
+_imaps._tcp.velmek.com. 300 IN SRV 0 1 993 mail.velmek.com.
+_jmap._tcp.velmek.com. 300 IN SRV 0 1 443 mail.velmek.com.
+_submissions._tcp.velmek.com. 300 IN SRV 0 1 465 mail.velmek.com.
+autoconfig.velmek.com. 300 IN CNAME mail.velmek.com.
+autodiscover.velmek.com. 300 IN CNAME mail.velmek.com.

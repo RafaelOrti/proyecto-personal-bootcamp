@@ -1,0 +1,1308 @@
+[00:00:04] Vale, aquí es...
+[00:00:20] Van a dejar de dar facturas, lectura, van a dejar de la elección con el departamento.
+[00:00:24] Aquí realmente comentamos que para el tema de facturas tenía más sentido...
+[00:00:30] Bueno, esto es el juego que decidimos, no es un momento de que llegue la factura,
+[00:00:35] luego se decide el de contabilidad, a que...
+[00:00:41] Lo decidimos así, Rafa, pero nos hemos dado cuenta que a contabilidad...
+[00:00:48] Contabilidad no tiene la información para saber de qué eventos cada factura,
+[00:00:54] porque son muchas facturas.
+[00:00:57] Yo propuse, en el IMEQ os puse el otro día, no sé si es así correcto,
+[00:01:02] si lo se puede hacer, si no se puede hacer.
+[00:01:04] Es decir, que llegue la factura, llegue a algún sitio, a una central,
+[00:01:15] y desde esa central podamos definir a quién corresponde validar esa factura,
+[00:01:21] hacia producción, a marketing, a hostelería, porque son ellos los que hacen las compras.
+[00:01:30] ¿Y quién y cómo se decidiría?
+[00:01:34] Pues eso es un poco lo que te comentaba, es decir, yo no sé si vamos a poder educar al proveedor,
+[00:01:40] para que la factura ponga el código, que algunos lo van a hacer y otros no.
+[00:01:47] Y si no, pues va a tocar esa factura, que no lleve el código y automáticamente no vaya a producción,
+[00:01:55] pues va a tocar a mano, es que no lo sé cómo se acesa.
+[00:01:59] No se puede tener un correo, lo digo por su conocimiento, correo de facturas de cada departamento,
+[00:02:05] es decir, a este correo llevan las facturas de, que sé, contabilidad.
+[00:02:13] Sí, el problema es que si imagínate, llega al correo de producción,
+[00:02:18] llega una factura de marketing, pero ya te llegas de producción,
+[00:02:21] y luego la reembia sale de marketing.
+[00:02:25] Bueno, ¿podemos poner que desde la aplicación se reasigne a otro departamento manualmente?
+[00:02:33] Y si, no es que se reasigne manualmente, hay que le llega,
+[00:02:45] que no sea suya que la mande al departamento que corresponda, porque eso sí se va a saber.
+[00:02:53] Yo no sé si voy a hacer una normalidad en el correo,
+[00:02:59] cuando a ti te llega un correo, tú puedes renombrar ese documento en el correo,
+[00:03:03] que a mí me llega una factura, me llega un documento y digo, no sé lo que es,
+[00:03:09] la abro y veo que es una factura de un equipo de sonido,
+[00:03:12] y yo pongo, o en el asunto del correo o en la factura, una notación que pueda poner,
+[00:03:17] esto es de este evento y que eso ya de la OCR lo coja del correo.
+[00:03:23] Habría que reembiarlo, porque es que estoy pensando a ver,
+[00:03:31] vosotros sí que tenés la posibilidad de que haya un correo para cada departamento y ya se sean las facturas.
+[00:03:37] Yo creo que es lo más sencillo, como de esta forma pasa por el OCR,
+[00:03:43] si alguien le llega de manera incorrecta, lo que haría es reembiar al departamento X,
+[00:03:49] si se reembíe, se pasa por la información de la OCR, el tema es,
+[00:03:52] si también queréis que se arrenvía un correo nuevo a ese otro correo,
+[00:03:57] vosotros queréis que internamente de toda la aplicación se mueva.
+[00:03:59] O otra opción es, imagínemos, llega al correo,
+[00:04:06] porque al correo de producción o de marketing llegarán mil cosas que no tienen nada que ver con facturas,
+[00:04:13] pues si llega al correo de producción y esa factura es correcta,
+[00:04:18] lo archiva dentro de su correo en una carpeta que se llama producción
+[00:04:22] y que el OCR supe solamente de esa carpeta concreta del correo, no de todo el correo.
+[00:04:32] No, a ver, no preferiría que este fuese todo interno dentro de la misma plataforma.
+[00:04:38] O sea, que sea una persona de contabilidad que le llega una factura y no suya,
+[00:04:42] que puede decir, vale, pues lo envío a comerciarlo, o sea, porque si...
+[00:04:47] No, porque entonces si ya tengo enfada la de contabilidad,
+[00:04:53] esto es ya ponerle bien el cuello.
+[00:04:56] ¿Y quién va a hacer esto de que cuando se ha hecho el correo te falla otro?
+[00:05:02] O sea, si va...
+[00:05:04] ¿El qué? Perdona.
+[00:05:05] O sea, ¿quién va a ser una persona entonces que diga, vale,
+[00:05:08] este correo nos ha enviado el departamento que toca, voy a enviarlo a este otro.
+[00:05:15] A ver, es que no lo sé, tío.
+[00:05:17] O sea, la gestión es la que más o menos conoce el grueso de toda la empresa.
+[00:05:25] Entonces, si ahí podemos hacer algo, un filtro,
+[00:05:29] que si son 300 facturas, que por lo menos no tenga que ver las 300,
+[00:05:33] sino que solo sean 100, porque 200 ya se van automáticamente
+[00:05:37] a través del código este.
+[00:05:42] A ver, que os parece esta opción.
+[00:05:44] Hay un correo para cada uno de las facturas que vaya automáticamente a cada departamento,
+[00:05:48] pero si a ti no te ha llegado, no es tuya esa factura,
+[00:05:54] tú lo mandas a una carpeta y esa carpeta es como pendientes.
+[00:06:00] Y ahí o el gestor y a la distribuya quién sea,
+[00:06:03] o tú puedes hacer a pendientes para coger si ves que hay alguno tuyo.
+[00:06:08] Por qué a lo mejor el de contabilidad no sabe si esa factura de quién es,
+[00:06:13] me acuerdo si que lo sabrá, pero a lo mejor lo sabe, a lo mejor era a la factura
+[00:06:16] de dónde ir, o sea, en ápices, o sea, dice esto, que no pedí.
+[00:06:19] Lo que dijimos ayer es que se llevaba esa carpeta y Tanya
+[00:06:22] y entraba en esa carpeta y distribuye.
+[00:06:24] Sí, pero eso es una vez que ya ha llegado aquí,
+[00:06:28] pero si el OCR ya pilla esa factura,
+[00:06:31] imagínate que el OCR pilla la factura de producción y la lleva a producción
+[00:06:37] y luego producción reenvía el correo a pendientes
+[00:06:41] y entonces el OCR la coge de pendientes y deja en pendientes,
+[00:06:44] pero también la llevaba a producción porque estaban en el correo de producción.
+[00:06:49] No, no, o sea, hacemos que cuando ha llegado a un sitio,
+[00:06:53] cuando tú la mandas a la carpeta general, te lo borre de dónde estaba antes
+[00:06:57] y eso se mantiene los datos de OCR,
+[00:07:00] pero el campo que asigna el departamento se queda en blanco
+[00:07:05] y cuando se vuelve a resignar se transmite otra vez
+[00:07:08] toda esa información ya guardada al nuevo departamento
+[00:07:12] y ya se clasifica como toca.
+[00:07:14] Pero no digamos...
+[00:07:16] Así es, ¿cómo os dijimos cómo estaba en el flujo ese que mandé el otro día en la foto?
+[00:07:21] Vale.
+[00:07:22] Claro, eso lo añade en instancia a la factura
+[00:07:25] y eso lo que comentan es que si no hay identificador
+[00:07:28] el sistema no sabe a quién reendíársela
+[00:07:31] pues que sea la persona que cuenta, es que decida que departamento va.
+[00:07:37] Claro, por eso en ese panel yo comentaba decir
+[00:07:41] que ese panel, por así decir, lo que sea el de pendientes
+[00:07:46] lo puede haber gestión porque si gestión ve
+[00:07:49] que hay 20 facturas pendientes o 30 pues ella las abre
+[00:07:53] y ya preguntará, oye, a quién corresponde esto, si lo sabe la asigna
+[00:07:57] pero ella tiene que ver lo que está pendiente y lo que está validado.
+[00:08:01] Vale, vale, vale, sí, yo lo veo bien
+[00:08:06] y que luego haya responsable y que les salte al arma si tiene pendientes
+[00:08:12] y si hay muchos apuntonados que digan, oye, mirad, es que tiene 300...
+[00:08:17] Claro, por ejemplo, producción, oye, que dependientes se te han asignado
+[00:08:22] a ti producción pero yo las tienes sin validar sino las validas
+[00:08:25] no llegan a contabilidad. Exacto, vale, yo eso lo veo lo mejor
+[00:08:29] y ya estáis y nos... y ponemos correos para cada una de las esto
+[00:08:33] y avanzamos un mes, vale. O sea, el panel dependiente, como hemos dicho
+[00:08:37] el panel dependientes y que gestión distribuyan.
+[00:08:40] Es el panel, el flujo que mandamos el otro día, lo podemos ver?
+[00:08:46] Sí, pero y un correo por cada departamento.
+[00:08:49] Sí, si, cada uno tiene su correo. Por departamento o por persona.
+[00:08:55] Eh, bien, es igual al final.
+[00:09:01] ¿Es lo mismo? Por departamento.
+[00:09:03] No, por departamento no, porque entonces en el departamento de comercial
+[00:09:08] hay dos, ¿a quién leen los correos? Uno a otra.
+[00:09:15] En producción, en el mesagno, hay tres o cuatro personas, ¿quién leen el correo?
+[00:09:19] Pero también hay un tema que es imagen de que uno de los dos se pone malo
+[00:09:23] y por lo que sea, y por lo que no está disponible, entonces el otro que hacer a su usuario
+[00:09:28] supongo que es un problema también.
+[00:09:31] Yo eso no lo veo.
+[00:09:33] Bueno, pero es que así, si es así, que existe la opción de redireccionar el correo.
+[00:09:40] Claro, pero tener que redigir a la persona que le ha llevado
+[00:09:43] y si la persona no está enferma o no puede al puesto de trabajo, no lo puede redigir.
+[00:09:49] Sí, pero tú imaginas, Terafa, que dentro de tu correo hay otra persona más
+[00:09:53] y hay alguien que coge un correo importante, lo lee y lo borra.
+[00:09:57] Ya, ya, ya, eso sí que es una cutada.
+[00:09:59] Pero aunque se borra el correo, ya está registrado en la plataforma.
+[00:10:03] Sí, la factura, pero si el correo dice que el evento se suspende, ¿qué hacemos?
+[00:10:09] Vale, bueno, de todas formas también os digo, aparte de registrar la factura
+[00:10:15] también registramos el correo.
+[00:10:17] Tenemos un panel que se llama, creo que...
+[00:10:20] Sí, es verdad, hablamos, todos los correos que se mandan, los...
+[00:10:24] Por mucho que se borran del sistema deberían.
+[00:10:27] Cada persona tiene que tener, es que hay datos, hay algunos datos que son sensibles,
+[00:10:31] luego a nivel comercial, ¿quién han diado esto?
+[00:10:34] ¿Tuyo o mío? ¿La comisión es mía, es tuya?
+[00:10:37] ¿Puedes tener acceso a...?
+[00:10:39] Pues mira, más sencillo, si alguien no puede acender
+[00:10:42] que lo que hay que pago un cheque, que está enfermo y que a partir de ahí
+[00:10:47] le le dicen, ¿un rato es que tampoco podemos reivigir los correos?
+[00:10:50] Porque como si te ha dicho que hay algo crítico y pendiente,
+[00:10:53] no lo podemos reivigir la otra persona para que lo hacién.
+[00:10:55] A ver, si lo que podemos hacer es que a lo mejor estamos hablando lo mismo.
+[00:11:00] Creamos un correo por departamento,
+[00:11:03] pero ese correo no entra nadie, simplemente es como una nube
+[00:11:06] por la que tiene que pasar.
+[00:11:08] Es decir, me voy al comercial que es donde hay dos personas,
+[00:11:13] Susana y Alba. A Susana le llega una factura,
+[00:11:17] la abre, es correcta ya, la reenvía a comercial,
+[00:11:21] al correo de comercial y al OCR chupadall,
+[00:11:24] se le llega a Susana, la reenvía comercial y al OCR chupadall,
+[00:11:27] pero ellas no se tienen que meter a ese correo.
+[00:11:32] Al final lo mismo me da que le envíe en un correo
+[00:11:35] que las envíe a que las metan en una carpeta, en el NAS.
+[00:11:39] Claro.
+[00:11:42] Claro.
+[00:11:44] A ver, esto es como lo que escribís.
+[00:11:47] No me está quedando muy claro el flujo.
+[00:11:50] O sea, porque si vos entiendes un periodo bien,
+[00:11:52] y dices, vale, pues es para contabilidad,
+[00:11:55] lo indico con los identificadores.
+[00:11:57] Pero luego contabilidad va a tener por cada persona un correo aparte, ¿no?
+[00:12:02] Voy a compartir el flujo del otro día,
+[00:12:05] porque creo que nos va a ayudar a tratar este tema.
+[00:12:08] A ver, yo...
+[00:12:53] Esto como me lo saca a Mil, los acochas GPT,
+[00:12:57] es decir, aquí llega...
+[00:12:59] Hay una bandeja central donde llegan todos los correos, ¿vale?
+[00:13:05] La OCR, con las reglas de clasificación que le hemos puesto,
+[00:13:10] siempre que el proveedor nos haya hecho caso,
+[00:13:14] lo lee y lo lleva a cada departamento.
+[00:13:18] Y luego cada departamento, en el caso de que valide,
+[00:13:22] pues valida y ya una vez que valida pasa a contabilidad.
+[00:13:26] Ahora bien, imaginemos que esa factura está en la bandeja central,
+[00:13:32] pero el proveedor no ha puesto el código.
+[00:13:34] Entonces, en vez de la OCR no lo va a poder leer,
+[00:13:38] ¿y dónde va? A sin clasificar.
+[00:13:41] Y aquí en sin clasificar es donde entra gestión
+[00:13:44] y mirará lo que está sin clasificar
+[00:13:47] y ella será entregada a averiguar a ver a quién corresponde esa factura.
+[00:13:50] Vale, lo único que cambiaría es que en vez de una bandeja central,
+[00:13:56] una bandeja cada una de las personas,
+[00:14:00] los fuales y las fuales están en un departamento en concreto.
+[00:14:08] A ver, ¿segura el diagrama es correo por departamento o por persona?
+[00:14:12] Claro, ahora mismo porque imaginaros,
+[00:14:15] vamos a ponernos en la causística siguiente,
+[00:14:18] que llega aquí a comercial una factura que no es de comercial.
+[00:14:24] Vale.
+[00:14:25] Vale.
+[00:14:27] ¿Qué ocurre?
+[00:14:30] Pues, en la personalidad...
+[00:14:32] Esto es una carpeta, Miguel, no es un correo.
+[00:14:35] Esto es una carpeta.
+[00:14:37] Esto es una carpeta, no es un correo.
+[00:14:40] Esto que pone aquí comercial es una carpeta
+[00:14:44] donde ya llega la factura validada.
+[00:14:46] Aquí no puede llegar nunca una factura que no es de comercial porque es una carpeta.
+[00:14:50] Vale, pues entonces aquí habría...
+[00:14:53] ¿No es una bandeja central?
+[00:14:55] Sí.
+[00:14:56] ¿Habría varias?
+[00:14:57] A ver, por encima de la central,
+[00:14:59] cada uno tiene su correo propio de la empresa.
+[00:15:02] Claro.
+[00:15:03] Entonces, ¿ya se envía aquí?
+[00:15:05] O sea, el tema es el siguiente.
+[00:15:07] Mira, hay cinco personas,
+[00:15:11] y tres de departamento y dos de otra.
+[00:15:14] Cada uno tiene su correo con sus cosas personales
+[00:15:17] para que no se me siga y que no vaya un cruzado de datos.
+[00:15:21] Entonces, llega un correo, todo va bien,
+[00:15:24] todo recibe bien, de repente una persona de departamento A
+[00:15:27] recibe una factura que no es suele.
+[00:15:29] ¿Qué hacen? Le da a botón de no es mía,
+[00:15:32] se deja en la nube,
+[00:15:34] y todos continuan funcionando.
+[00:15:36] ¿Qué pasa? Que la nube ahí salta una alarma
+[00:15:39] y dice, la persona responsable le dice,
+[00:15:42] oye, este correo ha sido malrasignado.
+[00:15:45] ¿Aduro que rasignar?
+[00:15:47] Pues al departamento B.
+[00:15:49] Y al departamento B le va a llegar
+[00:15:52] a una de las tareas, al tema,
+[00:15:55] cuando le dijimos, bueno,
+[00:15:57] me imagino que esa persona tendrá que elegir el departamento
+[00:15:59] y a la persona que quiere que le envíe,
+[00:16:01] porque a lo mejor era algo privado para esa persona,
+[00:16:04] que se hayan equivocado y se hayan enviado a otra,
+[00:16:07] que puede pasar también.
+[00:16:09] Pero bueno, al final sería, te llega una cosa mal,
+[00:16:12] lo subes a la nube, la gente lo rasina
+[00:16:14] y le llega a la persona correcta, continúa el flujo,
+[00:16:16] se acabó.
+[00:16:18] Pasas al contrario, también se arregla, signa y ya está.
+[00:16:20] Y ahí puedes añadir a toda la gente que quieras
+[00:16:22] o a todo el departamento si quieras.
+[00:16:24] Pero ese funcionamiento es,
+[00:16:26] todo se redistribuye correctamente
+[00:16:29] y cuando hay un fallo se queda en la nube
+[00:16:31] hasta que se reasime junto a la pelota.
+[00:16:34] O sea, yo escuadra así.
+[00:16:37] Según he entendido, yo no termino de verlo.
+[00:16:39] No termino de verlo de otra manera.
+[00:16:41] Ya, es un poco oligoso, pero no lo veo.
+[00:16:43] Porque, y va...
+[00:16:45] Yo creo que es un poco, es que lo que estamos viendo,
+[00:16:47] es decir, imaginemos que la bandeja central
+[00:16:49] se llama facturación a roba a apu.
+[00:16:52] ¿Vale?
+[00:16:54] Pues a mí me llega una factura y yo digo
+[00:16:57] que la reenvío a facturación a roba a apu.
+[00:17:00] Es que esa misma factura, si me llega a mí,
+[00:17:03] incluso yo ya la puedo renombrar y decir
+[00:17:05] esto es de comercial.
+[00:17:07] Y la envío aquí y el OCR ya lee directamente
+[00:17:09] que es de comercial y le va a comercial.
+[00:17:11] Pero pasa siempre por la bandeja central.
+[00:17:14] Es la que va a filtrar.
+[00:17:18] Vale.
+[00:17:20] Pero aquí vamos, entonces,
+[00:17:22] aquí al principio de lo que...
+[00:17:25] de principio de los principios.
+[00:17:28] Entonces, ya no me va a coger de mi correo
+[00:17:31] automáticamente ni me los va...
+[00:17:33] Tengo que estar yo leyendo el correo
+[00:17:35] todos los días ir redideccionando, ¿eh?
+[00:17:38] Es eso o lo que comentaste es que
+[00:17:41] educar a los proveedores para que
+[00:17:43] el ambiente en código ya para que el sistema
+[00:17:45] sepa...
+[00:17:47] Si no, el sistema como sabe
+[00:17:49] el departamento...
+[00:17:51] No, como el sistema puede saber los errores
+[00:17:53] que han cometido.
+[00:17:55] A ver, puede detectarlo y si vosotros nos dais
+[00:17:57] unos patrones sí, pero...
+[00:17:59] Claro, si la acabada de hacer el proveedor
+[00:18:01] no es eso...
+[00:18:03] Imagínate que envía factura
+[00:18:05] de una cosa genérica, lápices,
+[00:18:07] que es una tontella, ¿vale?
+[00:18:09] Pero es que el departamento lo ha pedido.
+[00:18:11] Eso la ya no... o sea, ni la ya ni nada
+[00:18:13] y lo puede saber.
+[00:18:15] Porque pregunto yo,
+[00:18:17] si yo envío una factura genérica
+[00:18:19] y en el cuerpo del correo,
+[00:18:21] ¿sabe?
+[00:18:23] Escrito.
+[00:18:25] Escrito.
+[00:18:27] Yo pongo el evento, ¿qué es?
+[00:18:29] Vale.
+[00:18:31] ¿Eso lo detecta?
+[00:18:33] ¿Se detecta la IA?
+[00:18:35] Sí, el evento sí, pero claro,
+[00:18:37] el evento puede afectar
+[00:18:39] al sistema de departamentos.
+[00:18:41] Vale.
+[00:18:43] Si en el cuerpo del correo
+[00:18:45] yo... vamos a ver,
+[00:18:47] yo recibo una factura,
+[00:18:49] la abro y veo que es de unos equipos,
+[00:18:51] pero que pone equipos
+[00:18:53] y ya está, ¿vale?
+[00:18:55] No sé.
+[00:18:57] Pero yo sé que esos equipos
+[00:18:59] es de
+[00:19:01] Melendi en Albacete.
+[00:19:03] Si yo cojo y le pongo,
+[00:19:05] esto es de Melendi en Albacete y lo reenvío,
+[00:19:07] ¿eso lo detecta?
+[00:19:09] Lo detecta.
+[00:19:13] Me la va a llevar a Melendi
+[00:19:15] Albacete.
+[00:19:18] Pero el problema no es Melendi,
+[00:19:20] el problema es que el departamento va,
+[00:19:22] porque, ¿sabes?
+[00:19:24] Si lo de Melendi en Albacete va a ir
+[00:19:26] más abajo como hemos hablado
+[00:19:28] y lo va a clasificar al momento, pero el problema que tenemos aquí es
+[00:19:30] que el departamento lo aprueba, es en Melendi en Albacete.
+[00:19:32] Porque tu Melendi en Albacete
+[00:19:34] es de comercial de producción
+[00:19:36] de marketing, porque
+[00:19:38] puede ser un gasto de marketing,
+[00:19:40] un gasto de comercial o un gasto de producción.
+[00:19:42] ¿Entiendes?
+[00:19:44] Es que se va movida, o sea,
+[00:19:46] es que...
+[00:19:48] es que eso que son, pero en última vida
+[00:19:50] decía, pasaría, quiero decir.
+[00:19:52] Si alguien lo mía mal, ¿sabes?
+[00:19:58] Ya, es quien...
+[00:20:00] Yo estoy quedando una vuelta.
+[00:20:02] Vale, si eso
+[00:20:04] lo pensamos y tal, pero...
+[00:20:06] Sobretodo porque
+[00:20:08] en agosto sé que
+[00:20:10] todas las tensiones están en agosto.
+[00:20:12] Por ejemplo, producción recibirá
+[00:20:14] yo que se cientos de correos.
+[00:20:16] Y el pobre está viendo símo también
+[00:20:18] escenarios, llega la artista, el correo no lo puede ver.
+[00:20:20] Y si él no ve el correo, claro,
+[00:20:22] claro, todo se bloquea.
+[00:20:24] Ya a contabilidad, paraliza y se paraliza
+[00:20:26] todo porque hasta que ese hombre
+[00:20:28] no se meta revisarlos
+[00:20:30] yo creo que hay que poner
+[00:20:32] que se retire del correo personal
+[00:20:34] de cada uno.
+[00:20:36] Pero una pregunta, realmente
+[00:20:38] vosotros decís que tiene que estar revisando
+[00:20:40] las facturas, pero claro,
+[00:20:42] ellos van a tener que aprobar las facturas,
+[00:20:44] no les van a tener que reivindicar.
+[00:20:46] Sí, pero te ahorras un paso,
+[00:20:48] ya no tienes que estar leyendo el correo,
+[00:20:50] te vas simplemente al ERP
+[00:20:52] y lo haces desde el ERP.
+[00:20:54] Claro, no, desde el ERP
+[00:20:56] si es una factura que no te cuadra a ti
+[00:20:58] puedes redirigir esa factura
+[00:21:00] a otro departamento tú o a la bolsa
+[00:21:02] de indecisos.
+[00:21:04] Ah, vale, o sea que tú
+[00:21:06] decías de hacerlo ya desde el ERP
+[00:21:08] no reenviarlo desde tu correo.
+[00:21:10] Claro, claro, claro.
+[00:21:12] Una locura, sí, sí.
+[00:21:14] Pero a pesar de que el correo
+[00:21:16] es reenviar de...
+[00:21:18] Está reenviando correos
+[00:21:20] para el turma de este empleo también, así.
+[00:21:22] Mira, si queréis
+[00:21:24] no sirvís mi pantalla, ya sí también.
+[00:21:26] A ver...
+[00:21:30] Mira, imaginaos que hay
+[00:21:32] cada uno un correo, vale,
+[00:21:34] de producción comercial y marketing.
+[00:21:36] Vale.
+[00:21:38] Entonces, llega
+[00:21:40] al parque de marketing
+[00:21:42] vale, a ver...
+[00:21:44] Teniendo...
+[00:21:46] Y te dice
+[00:21:48] mira, a comprobarlo
+[00:21:50] hay uno que dice que pues
+[00:21:52] hay un error, vale.
+[00:21:54] Y ese error
+[00:21:56] lo que hace es
+[00:21:58] hay una...
+[00:22:00] vamos a poner...
+[00:22:02] Errores, bolsa de errores
+[00:22:04] vale.
+[00:22:07] Y el error por lo que hará la bolsa de errores
+[00:22:09] vale. Y luego va
+[00:22:11] la persona responsable
+[00:22:13] y esta persona aquí
+[00:22:15] pues, lo que hace es
+[00:22:17] dice, pues mira, esto está de marketing
+[00:22:19] voy a enviarlo, pero no al correo
+[00:22:21] sino ya directamente a comercial.
+[00:22:23] Ah, sí, sí.
+[00:22:25] Sí, sí, así lo haríamos y ya está.
+[00:22:27] Lo único...
+[00:22:29] Lo único que el correo
+[00:22:31] se quedaría como enviado
+[00:22:33] al de marketing, pero bueno, así también
+[00:22:35] está bien documentado, que había un error
+[00:22:37] y podía decirle a la persona, mira, que lo hemos reenviado a comercial, pero que...
+[00:22:39] que se pague
+[00:22:41] eso está bien interesante, la bolsa de errores enviable
+[00:22:43] al...
+[00:22:45] a la gente que está enviando la factura para decir, mira, esto lo habéis dicho mal
+[00:22:47] lo habéis mandado al departamento
+[00:22:49] que nos toca.
+[00:22:51] Claro, claro. Así está guay
+[00:22:53] porque así el AOC rebatirá
+[00:22:55] del correo de cada uno y las personas
+[00:22:57] que en la oficina pueden seguir trabajando
+[00:22:59] no están esperando a ver si nosotros lo quieren leer.
+[00:23:01] Ahí se manda la bolsa de errores
+[00:23:03] y se va a tener una alarma cada vez
+[00:23:05] de que, oye, que hay
+[00:23:07] muchos... no sé cuántos, lo dejamos así.
+[00:23:09] Y luego detesta también porque hay proveedores
+[00:23:11] y imagínate, me envían la factura a mí
+[00:23:13] se la envían a NEM, se la envían a Contabilidad
+[00:23:15] y al de Producción, porque dicen
+[00:23:17] así no fallamos, eso lo detesta también.
+[00:23:19] Creo que lo duplicado sí que estaban, Udils.
+[00:23:21] Sí, sí.
+[00:23:23] Eso está desde el principio.
+[00:23:25] Hay gente que solo hace... vamos.
+[00:23:27] Sí, la mayoría ponen en cogir a varios.
+[00:23:29] Eso está
+[00:23:31] desde el principio, sí, eso está claro.
+[00:23:33] Vale.
+[00:23:35] Ok, vale, entonces
+[00:23:37] continuemos.
+[00:23:39] Filmar, electrónica, de contratos
+[00:23:41] tipo Docus Sign, vale.
+[00:23:43] Aquí es un poco lo que comentamos.
+[00:23:45] O sea, aquí no hay problema
+[00:23:47] de meterlos para firmar eso, pero
+[00:23:49] tenemos que...
+[00:23:51] Aquí no me explicaba bien yo.
+[00:23:53] Vale, no hay.
+[00:23:55] Esto me refiero a, por ejemplo
+[00:23:59] hacemos un presupuesto
+[00:24:01] y se envía
+[00:24:03] al presupuesto
+[00:24:05] y se envía un documento,
+[00:24:07] un presupuesto y enviamos
+[00:24:09] un contrato que por lo general
+[00:24:11] nunca nos firman.
+[00:24:13] O te lo devuelvo a firmar una vez que pasa el evento.
+[00:24:15] Vale.
+[00:24:17] Yo lo que quiero es si podemos hacer
+[00:24:19] lo podemos hacer nosotros
+[00:24:21] o a través de una herramienta que ya exista
+[00:24:23] en el que ese documento
+[00:24:25] se mande a través de una herramienta
+[00:24:27] y esa herramienta te diga
+[00:24:29] que el receptor ha leído ese documento.
+[00:24:31] Para que yo me asegure
+[00:24:33] de decir, tío,
+[00:24:35] no me has contestado, no me has
+[00:24:37] dicho que... si me aceptan
+[00:24:39] la oferta y el concierto es mañana
+[00:24:41] y yo tengo que ir a montar.
+[00:24:43] Lo que no puede pasar es que yo haga
+[00:24:45] el evento y luego me digas no, es que
+[00:24:47] esa oferta no me parece bien.
+[00:24:49] Que esta plataforma
+[00:24:51] diga no, no, perdona. El correo lo leíste,
+[00:24:53] lo leíste antes de hacer el evento
+[00:24:55] y dás por aceptar las condiciones.
+[00:24:57] A ver, yo creo que
+[00:24:59] aquí las formas más fáciles de hacerlo, Cris
+[00:25:01] sería crear un
+[00:25:03] enlace abierto de la aplicación
+[00:25:05] que se pudiera
+[00:25:07] juntar en un correo
+[00:25:09] y que ellos lo acuden
+[00:25:11] cuando entren.
+[00:25:13] ¿Vosotros conocís Docusin, Rafa?
+[00:25:15] Sí.
+[00:25:17] Ah, pues es que puede hacer
+[00:25:19] esa función.
+[00:25:21] Claro, pero lo que usan es que
+[00:25:23] te firmarán bien.
+[00:25:25] Yo no creo que se firme,
+[00:25:27] que te quieres... A ver, yo lo voy
+[00:25:29] a enviar firmado.
+[00:25:31] No, seguramente no me lo
+[00:25:33] devuelvo a un firmado.
+[00:25:35] Por lo menos lo he enviado y sé que lo han leído.
+[00:25:37] Tú quieres la parte del receptor.
+[00:25:39] Sí, yo eso no hay problema. Vamos a estudiar
+[00:25:41] en diferentes maneras, pero lo más seguro
+[00:25:43] es hacer un enlace de nuestra aplicación.
+[00:25:45] Que eso se adjunta...
+[00:25:47] es un enlace que te cojas en el correo
+[00:25:49] y decir por ejemplo, en enlace
+[00:25:51] tienes el comacicom.com.tocusac
+[00:25:53] en el plan de que en el siguiente enlace
+[00:25:55] tienes clic aquí para poder firmar el contrato.
+[00:25:57] Eso lo envías al cliente y al momento
+[00:25:59] que el cliente entra, ese enlace
+[00:26:01] está registrando continuamente
+[00:26:03] si alguien entra y cuando entra hace el check
+[00:26:05] y te dice, he visto, tal día, tal hora, tal.
+[00:26:07] Algo así.
+[00:26:09] Porque cuando haces alguna otra herramienta aparte
+[00:26:11] de DocuSign, conocéis vosotros
+[00:26:13] para este tipo
+[00:26:15] de necesidad que tenemos.
+[00:26:17] A ver, hay miles así.
+[00:26:19] El tema es
+[00:26:21] depende de lo que queráis hacer.
+[00:26:23] Si queréis solamente hacer esto...
+[00:26:25] Solo queremos eso.
+[00:26:27] Si, porque ahora mismo para firmar es que...
+[00:26:29] No, es que pasa mucho de...
+[00:26:31] es que te dije o es que me dijiste.
+[00:26:33] O se pone por un whatsapp
+[00:26:35] y luego sabemos que los historiales del whatsapp
+[00:26:37] se borran.
+[00:26:39] Puedes comprobar eso Chris, o lo convidado que sería hacerlo
+[00:26:41] si esa forma comentado yo sería plausible
+[00:26:43] y...
+[00:26:45] Lo del tema es si una persona ha vivido el link
+[00:26:47] o el tema de firma...
+[00:26:49] No, el único tema que hay aquí
+[00:26:51] es que hay un documento
+[00:26:53] que hay que firmar
+[00:26:55] y que ese documento suele
+[00:26:57] estar subido en su NAS, por ejemplo.
+[00:26:59] Y nosotros
+[00:27:01] tendremos el link de ese NAS
+[00:27:03] y eso se enviará por correo.
+[00:27:05] Y la piscina por tiene que verificar
+[00:27:07] que alguien ha clicado en ese link
+[00:27:09] para verlo.
+[00:27:11] O por whatsapp.
+[00:27:13] O lo que sea.
+[00:27:15] Algo a lo que yo me pueda agarrar
+[00:27:17] que yo le pueda decir
+[00:27:19] oye, tú lo leíste tal día
+[00:27:21] no he obtenido contestación
+[00:27:23] Se ha hecho el evento
+[00:27:25] porque yo me he plantado allí
+[00:27:27] con el artista, con los equipos y todo
+[00:27:29] y ahora no me puede decir que no.
+[00:27:31] Vale, hay un tema Rafa
+[00:27:33] que es como verificar
+[00:27:35] que la persona
+[00:27:37] que ha accedido al documento
+[00:27:39] es realmente la persona que se la envidado.
+[00:27:41] Por ejemplo, mira te pongo otro ejemplo
+[00:27:43] Rafa que es que este sí que nos ocurre mucho
+[00:27:45] y es con la empresa de sonido.
+[00:27:47] Nosotros hacemos
+[00:27:49] hacemos un evento
+[00:27:51] ¿vale?
+[00:27:53] Y le pides presupuesto
+[00:27:55] al de sonido y no te lo manda
+[00:27:57] y le pides presupuesto y no te lo manda
+[00:27:59] y llegas al evento
+[00:28:01] haces el evento
+[00:28:03] y hemos hecho el evento sin saber
+[00:28:05] lo que me va a cobrar el de sonido.
+[00:28:07] Eso pasa porque en agosto
+[00:28:09] es que no llegas.
+[00:28:11] Si yo pudiera mandarle un documento
+[00:28:13] en el que diga como no me has mandado
+[00:28:15] presupuesto, esto es lo que
+[00:28:17] es el tiempo planificado de pagarte.
+[00:28:19] Dame lo que es.
+[00:28:21] Si no me lo mandas presupuesto te lo mando yo a ti.
+[00:28:23] Pero valídame.
+[00:28:25] Vale, pero lo que podemos
+[00:28:27] registrar es que
+[00:28:29] el enlace se ha abierto.
+[00:28:31] Sí, eso es suficiente
+[00:28:33] por lo menos sabemos que lo ha leído.
+[00:28:35] No puede decir que yo no lo vi.
+[00:28:37] Lo que te comentas es que es una de las problemas.
+[00:28:39] Yo creo que simplemente componer ese link
+[00:28:41] y que ese link se prevé que alguien ha entrado
+[00:28:43] o no sirve
+[00:28:45] porque a ver, podemos sacar su IP
+[00:28:47] y todo eso.
+[00:28:49] Si te lo hemos mandado a tu WhatsApp personal
+[00:28:51] no va a tener el documento de como...
+[00:28:53] Eso, eso.
+[00:28:55] Si por ejemplo la misma persona
+[00:28:57] que lo envía sin quererlo pincha
+[00:28:59] ya constaría como leído.
+[00:29:01] Es un gol de rango.
+[00:29:03] Bueno.
+[00:29:05] Como indicamos que realmente es la persona final
+[00:29:07] la que ha pinchado, es solo complicado.
+[00:29:09] A ver, me pongo WhatsApp,
+[00:29:11] porque... No, si lo abres.
+[00:29:13] Si lo abres, no lo lees.
+[00:29:17] Si lo abres y la llevas, pues generas otro.
+[00:29:19] A ver, que si lo has dado oficial
+[00:29:21] lo que es, es que cada...
+[00:29:23] ...judicialmente no te gastes de lo que lo tienes.
+[00:29:25] Si no judicial, porque...
+[00:29:27] Pero es que cada... a él deciden que yo te lo envié
+[00:29:29] y lo has abierto. Ay, que no fui yo.
+[00:29:31] Polinesios, que yo tampoco lo sé, que más no puedo hacer.
+[00:29:33] Es algo con lo que yo pueda discutir
+[00:29:35] con él de en frente.
+[00:29:37] Claro.
+[00:29:39] Pero bueno...
+[00:29:41] Con algo que nos podamos agarrar
+[00:29:43] algo que yo te pueda decir...
+[00:29:45] Rafa, a mí me costa aquí
+[00:29:47] que yo te lo envía a tu teléfono
+[00:29:49] y lo has visto. Ya es que me mide el teléfono
+[00:29:51] lo tenía a mi hijo jugando y lo habré sin querer.
+[00:29:53] Y no me di cuenta. Ya, ya.
+[00:29:55] Pero es que yo qué sé si está tu hijo jugando o no.
+[00:29:57] Claro, claro.
+[00:29:59] Sí, pero es que decir...
+[00:30:01] Pero algo tenemos. Algo tenemos.
+[00:30:03] El comprobante de que se haya visto, sí.
+[00:30:05] A ver, la gente no lo habla.
+[00:30:07] O sea, puede pasar una o dos veces,
+[00:30:09] pero no se puede pasar.
+[00:30:11] Yo digo, la gente...
+[00:30:13] Tú coges un enlace o compres que lo envías
+[00:30:15] de salvo de cajón, no sé quién tendrá acceso a eso.
+[00:30:17] Pero es que el problema de eso es que nosotros...
+[00:30:19] A ver, hay formas de saber quién es,
+[00:30:21] pero no son de todo legales.
+[00:30:23] Entonces, no lo vamos a meter ahí.
+[00:30:25] Porque claro, tú como diferencias
+[00:30:27] de que lo ha abierto mano, lo ha abierto
+[00:30:29] pa' aquí y todo, y tal.
+[00:30:31] Tú tienes la IPX.
+[00:30:33] Otra cosa que a lo mejor se me está ocurriendo.
+[00:30:35] Ese documento
+[00:30:37] que se envíe, que yo te pida
+[00:30:39] una recepción
+[00:30:41] o una confirmación, lo que sea.
+[00:30:43] Sí.
+[00:30:45] Si es que no,
+[00:30:47] que al día siguiente a los dos días
+[00:30:49] lo vuelva a enviar.
+[00:30:51] Es que dos veces no lo van a abrir.
+[00:30:53] Y 20.
+[00:30:55] A ver,
+[00:30:57] nosotros para sobrevivir a la IPX
+[00:30:59] pero que la gente también
+[00:31:01] pues depende, también es un poco seria,
+[00:31:03] pero lo que hacemos es meter
+[00:31:05] otras señas, para que nos nos enseñe
+[00:31:07] para acceder a ese enlace
+[00:31:09] o cositas de esas que te garantice
+[00:31:11] que...
+[00:31:13] Es simplificar.
+[00:31:15] Y si yo lo único que quiero es que
+[00:31:17] cuando se mande ese documento
+[00:31:19] que ponga que tal hora,
+[00:31:21] a tal día, tal hora eso sea bien.
+[00:31:23] Pues yo haría eso.
+[00:31:25] Y si alguien pone el error lo abre, pues,
+[00:31:27] mirá, lo vamos a hacer, que lo vuelva a generar
+[00:31:29] pero que también a la gente
+[00:31:31] se puede decir
+[00:31:33] que no lo voy a utilizar, que tiene que copiar y pegar
+[00:31:35] y mandarlo y ya está, que no se ponga abrirlo.
+[00:31:37] Si pasa alguna vez, pues mira,
+[00:31:39] no creo que ha pasado. Pero que no tiene por qué pasar,
+[00:31:41] no sé. O sea, yo por lo menos
+[00:31:43] cuando tengo que mandar un enlace de algo,
+[00:31:45] lo cojo, lo copio, envío y se me saca,
+[00:31:47] no voy a abriendo, lo dita, a ver.
+[00:31:49] ¿Tenés un bomba?
+[00:31:51] O sea, si tú coges un enlace
+[00:31:53] y se lo envías alguien por correo,
+[00:31:55] solo lo tienes a la persona.
+[00:31:57] Si tú lo envías y se pone a abrirlo, pues,
+[00:31:59] y como mío, pues, ahora químate
+[00:32:01] y no va a haber los enlaces, también es raro, sabes.
+[00:32:03] Si tú, por el,
+[00:32:07] es que eso está bien, porque tú el presupuesto,
+[00:32:09] los presupuestos se mandan a través
+[00:32:11] de este programa.
+[00:32:13] Claro, sería que un enlace
+[00:32:15] a través de esto y este programa
+[00:32:17] sí que te verificaría
+[00:32:19] de, oye, tal,
+[00:32:21] de algún acceso a tal sitio, tal hora
+[00:32:23] y tal. Claro.
+[00:32:25] Algo así. Bueno, y he hecho incluso
+[00:32:27] como ese acceso a nuestra web
+[00:32:29] podríamos incluso sacar más datos, ¿no?
+[00:32:31] Pero hay que ver dónde está el límite
+[00:32:33] de lo que podemos sacar de un visitante
+[00:32:35] y de un sitio legal.
+[00:32:37] Entonces, metemos toda la información
+[00:32:39] que se pueda, pero en general
+[00:32:41] yo creo que si haya visto,
+[00:32:43] ya tenés que comprobar antes, ¿sabes?
+[00:32:45] No habría nada raro, ¿sabes?
+[00:32:49] Vale, entonces, este punto es grande
+[00:32:51] y es diferente, vale, pues, porque
+[00:32:53] si no contemplaba diferente este
+[00:32:55] más legal es bastante complejo.
+[00:32:57] ¿Sabía que creíais que tuviéramos la firma
+[00:32:59] de esta empresa metida en la plataforma?
+[00:33:01] No. Si no es así, no es sin problema.
+[00:33:03] Vale.
+[00:33:05] ¿Código de notación al proveedor
+[00:33:07] y reglas de situación de facturas?
+[00:33:09] Vale, incluidos con el Código de Provedad
+[00:33:11] habitual, sin reglas automáticas,
+[00:33:13] los Códigos de Provedad configurados con su ficha, tal.
+[00:33:15] Yo creo que el tema de los códigos
+[00:33:17] puede que esté, Cris, o...
+[00:33:19] Esto es lo que acabamos de comentar, decirle
+[00:33:21] al proveedor que pongo un código
+[00:33:23] para que cuando llegue la factura, pues
+[00:33:25] ya vaya directamente al departamento que corresponde
+[00:33:27] en el TMP.
+[00:33:29] Vale, vale, vale, vale. Código...
+[00:33:31] Por ejemplo, código
+[00:33:33] 001PROPRO
+[00:33:35] eso es pa' producción.
+[00:33:37] Sí, pero si al final cada uno
+[00:33:39] va a tener un correo propio y ellos
+[00:33:41] saben
+[00:33:43] el correo de quién es, ya lo van a mandar
+[00:33:45] de hitamera contabilidad donde sea.
+[00:33:47] Sí, sí. Vale.
+[00:33:49] Vale, si mandas
+[00:33:51] de correo
+[00:33:53] puede que esto no
+[00:33:55] va a faltar estudiar más.
+[00:33:59] Vale, luego
+[00:34:01] de un altpw por lo comentado, vale, pues
+[00:34:03] no matemos para decir factura sobre al cumplir
+[00:34:05] y fact, tú hay que adaptar, todo esto es más obvio.
+[00:34:07] No, no, no lo creo, eso no nos hace falta,
+[00:34:09] eso va manual. Esto, que sería
+[00:34:11] entonces
+[00:34:13] para entender los 3 puntos facturas de venta, cobro.
+[00:34:15] A ver, facturas de venta y cobros.
+[00:34:17] Concilación mancaria
+[00:34:19] con exilio.
+[00:34:21] Eso es, son los datos,
+[00:34:23] que es a lo que damos acceso con el panel
+[00:34:25] de control a financiero.
+[00:34:27] Esto no lo ha trasladado bien, tío.
+[00:34:29] Sí, vale.
+[00:34:31] Pero eso ya está, no, no entiendo.
+[00:34:33] Entiendo que es una de las boletas, no,
+[00:34:35] de poder subirlo y que se...
+[00:34:37] Yo, si quieres, os genero yo las imágenes
+[00:34:39] de cómo necesitamos que vea
+[00:34:41] financiero, es decir,
+[00:34:43] pero financiero, ¿a qué tiene que tener acceso?
+[00:34:45] O sea, lo que hemos vendido,
+[00:34:47] o sea, facturas pendientes de cuánto
+[00:34:49] me deben, cuánto debo
+[00:34:51] cuánto dinero tengo en el banco,
+[00:34:53] las cosas básicas.
+[00:34:55] Vale, pero esto es simplemente
+[00:34:57] que
+[00:34:59] sería una plantilla la cual tiene que ver
+[00:35:01] o sea, cuándo hay que enfrentar los datos,
+[00:35:03] por así decirme. Eso es, eso es.
+[00:35:05] Eso, si lo puedes
+[00:35:08] pasar a Cris por favor,
+[00:35:10] para que podáis... Sí.
+[00:35:12] A Cris, te paso
+[00:35:14] lo que hace el Contra GPT, te paso cómo
+[00:35:16] quedaría la imagen de la ventana,
+[00:35:18] luego la gastas tú como quieras, pero para
+[00:35:20] lo que necesitamos. Sí, pasamos la idea.
+[00:35:22] Vale.
+[00:35:24] Certificado digital de la empresa para
+[00:35:26] firmar contratos, subfacturas, ehh, fazer.
+[00:35:28] Vale, lo que me comentaba, mire, vale.
+[00:35:30] Ehh, es guardar
+[00:35:32] el certificado de uno servidor de la plataforma,
+[00:35:34] guardar la llave de la empresa. Si alguien
+[00:35:36] no consigue un file o empleado en un ataque
+[00:35:38] puede firmar el nombre de acúo, verso
+[00:35:40] haciendo, presentar cosas custodiales y
+[00:35:42] géneres de seguridad, muy costumtar.
+[00:35:44] Depende de la misión de facturas para
+[00:35:46] subir una factura a fase, primero hay que
+[00:35:48] firmar en formato factura, ehh,
+[00:35:50] y, ya sabes que es el proveedor
+[00:35:52] y a tal, esto, y las facturas de ventana
+[00:35:54] siguen diciendo a 3B, y factura.
+[00:35:56] En emitir facturas no hay nada
+[00:35:58] que subir. Quien firma el certificado
+[00:36:00] de representante legal, si queda
+[00:36:02] en el programa para que firme cualquier
+[00:36:04] empleado se firme en su nombre sin que lo vea
+[00:36:06] cada vez. El mantenimiento
+[00:36:08] certificado cada dos, cuatro años, hay
+[00:36:10] que renovarlo, volver a cararlo
+[00:36:12] y fase cambia sus requisitos alternativas
+[00:36:14] de el programa, preparar el contato en PDF
+[00:36:16] y lo firma con autofirma en su ordenado
+[00:36:18] para acuerdos lentamientos, sumer a
+[00:36:20] fases de a3, por ejemplo, de la web de fases.
+[00:36:22] Vale, aquí hay un tema, o sea,
+[00:36:24] lo sumiendo todo esto, a3
+[00:36:26] en principio está preparado ya para
+[00:36:28] generar todo este tipo de cosas
+[00:36:30] y el tema de meter
+[00:36:32] cosas automatizadas a fase y tal
+[00:36:34] al ser público está un poco complicado
+[00:36:36] y, no sé,
+[00:36:40] podemos entender mucho mejor
+[00:36:42] qué es lo que quieres hacer aquí
+[00:36:44] en este punto.
+[00:36:46] Vale, a ver, la mayoría
+[00:36:48] de las facturas
+[00:36:50] que se emiten
+[00:36:52] son ayuntamientos.
+[00:36:54] Vale, entonces
+[00:36:56] eso es a través de la plataforma
+[00:36:58] FACES.
+[00:37:00] Te digo lo que
+[00:37:02] desde antes, yo desconozco informáticamente
+[00:37:04] cómo se hace eso.
+[00:37:06] Sé que a3
+[00:37:08] está preparado para
+[00:37:10] tu le metías el...
+[00:37:12] le metes unos códigos
+[00:37:14] que te dan el ayuntamiento
+[00:37:16] y te genera una factura
+[00:37:18] que lo que te genera es un archivo
+[00:37:20] que, de hecho, no lo puedes abrir
+[00:37:22] ese archivo, si lo subes a través de la
+[00:37:24] plataforma, tiene el enlace
+[00:37:26] en la plataforma FACES y lo sube.
+[00:37:28] Vale, entonces
+[00:37:30] sí que es verdad que
+[00:37:32] para el tema de subir
+[00:37:34] las facturas desde aquí desde LRP
+[00:37:36] entiendo que no se va a poder
+[00:37:38] por lo que tú dices, porque es un
+[00:37:40] tema de público
+[00:37:42] entonces se va a tener que hacer desde
+[00:37:44] a3, es decir, aquí se va a
+[00:37:46] generar la factura
+[00:37:48] y entonces desde a3 lo va a tener que
+[00:37:50] subir la persona responsable.
+[00:37:52] En cuanto a facturas, vale.
+[00:37:54] Pero qué pasa, que el tema
+[00:37:56] de contratos
+[00:37:58] sí que se firman desde aquí
+[00:38:00] los contratos
+[00:38:02] con los ayuntamientos, pero
+[00:38:04] eso no se sube por FACES.
+[00:38:06] Simplemente que necesitamos el contrato
+[00:38:08] firmado digitalmente.
+[00:38:10] Entonces
+[00:38:12] para que tenga acceso
+[00:38:14] en este caso, gestión.
+[00:38:16] O sea que no tenga
+[00:38:18] acceso todo el mundo al certificado digital.
+[00:38:20] Que tenga acceso yo
+[00:38:22] que tenga acceso gestión para firmar
+[00:38:24] contratos. No sé si sus han
+[00:38:26] firmado contratos, pero que no.
+[00:38:28] Dijimos que era todo Tania, ¿verdad?
+[00:38:30] Entonces simplemente que tenga
+[00:38:32] acceso Tania y yo.
+[00:38:34] Lo que es al certificado digital
+[00:38:36] es sería poner el certificado digital
+[00:38:38] instalado en la aplicación.
+[00:38:40] De tal forma igual que coges
+[00:38:42] yo lo tengo en el ordenador
+[00:38:44] el certificado digital, abre un PDF
+[00:38:46] y me dice, firmar digitalmente
+[00:38:48] utilizar un certificado.
+[00:38:50] Yo lo selecciono y lo firmo.
+[00:38:52] Vale, para que se pueda hacer
+[00:38:54] desde aquí.
+[00:38:57] Vale, y el tema de contratos
+[00:38:59] privados.
+[00:39:01] Por ejemplo también firmas
+[00:39:03] Pesso, por ejemplo, un contrato privado que firma algo.
+[00:39:05] Con un artista, con, sí,
+[00:39:07] ese tipo de contrato que yo
+[00:39:09] lo pueda filmar desde aquí y enviárselo.
+[00:39:11] O que se
+[00:39:13] guarde, que me mande el artista
+[00:39:15] en, yo se lo enví, pero lo deje
+[00:39:17] guardado aquí.
+[00:39:19] A ver, lo del tema de contratos privados
+[00:39:21] siempre que firméis
+[00:39:23] que vosotros os lo responsables
+[00:39:25] del mal uso
+[00:39:27] de la aplicación en el sentido de que si tú subes
+[00:39:29] tu firma y alguien cima por ti
+[00:39:31] realmente
+[00:39:33] nosotros no lo vas a hacer cargo, como lo entenderéis.
+[00:39:35] Porque
+[00:39:37] ya no punto.
+[00:39:39] Vale, entonces eso
+[00:39:41] bajo vuestra responsabilidad.
+[00:39:43] Quiero decir, nosotros podemos tomar una firma
+[00:39:45] y en el contrato podéis poner
+[00:39:47] pegar firma y ahí tener vuestro listado
+[00:39:49] de firmas. Pero claro,
+[00:39:51] eso es un riesgo porque es un sistema de gitar,
+[00:39:53] alguien puede entrar,
+[00:39:55] alguien puede poslar contra señas, firmar
+[00:39:57] cosas que no tocan y tal. Es como
+[00:39:59] os puede pasar en vuestro ordenador.
+[00:40:01] Pero claro, eso no es como
+[00:40:03] un acceso directo al panel de firma que tenemos
+[00:40:05] dentro del ordenador.
+[00:40:07] Sí, lo mismo, pero al estar en nuestra plataforma
+[00:40:09] al final, tenemos que firmar
+[00:40:11] de que nos hacemos responsables porque
+[00:40:13] obviamente nosotros no...
+[00:40:15] Es decir, alguien tiene que hacer un mal uso de sonso
+[00:40:17] y no podemos...
+[00:40:19] Pero es igualmente tampoco si es responsabilidad, Rafa.
+[00:40:21] Si nos han entrado nosotros.
+[00:40:23] Si, pero si está almacenado
+[00:40:25] nuestra aplicación y tal, legalmente
+[00:40:27] podemos responsabilizar
+[00:40:29] nosotros, a no ser que se indique así.
+[00:40:31] Es que... Hay dos formas.
+[00:40:33] Esto hacerlo, lo comentáis, la forma manual
+[00:40:35] de como hacerse un ordenador, de seleccionar
+[00:40:37] un certificado y que se cierve en el momento.
+[00:40:39] De todas formas automáticas,
+[00:40:41] que hayas un poco más peliagudo
+[00:40:43] porque...
+[00:40:44] Te van a decir que es seguridad.
+[00:40:45] Nosotros estamos haciendo así, ¿no? Manual y firma.
+[00:40:47] Sí, así no hay problema.
+[00:40:49] Así es un problema.
+[00:40:51] Es que una cosa es eso, el otro es
+[00:40:53] tener certificado en la nube, nosotros custodiados
+[00:40:55] que es lo que hace más complejo.
+[00:40:57] Claro, el tema es que nosotros teníamos la propiedad
+[00:40:59] de que nosotros nos damos la firma.
+[00:41:01] Otra cosa que coja es un documento que lo firméis
+[00:41:03] y que volváis a subir la plataforma.
+[00:41:05] Es un problema.
+[00:41:07] Yo creo que dice, Miguel,
+[00:41:09] que una vez que el documento esté en la plataforma
+[00:41:11] hay un enlace
+[00:41:13] en que tú le digas
+[00:41:15] firmar y que
+[00:41:17] que esperas.
+[00:41:19] Y que desde ahí
+[00:41:21] tú se irá a un enlace, a Java
+[00:41:23] es con lo que se firma, ¿no? Autofirma.
+[00:41:25] Autofirma
+[00:41:27] lleva un acceso directo a autofirma
+[00:41:29] pero tú estás firmando desde autofirma, no desde la aplicación.
+[00:41:31] No, pero
+[00:41:33] directamente desde esa aplicación se puede también.
+[00:41:35] No hace falta para autofirma.
+[00:41:37] Sí, pero que pasa para autofirma mejor.
+[00:41:39] Por lo que decimos.
+[00:41:41] No lo podemos pasar si eso ya lo estamos haciendo, pero que el documento
+[00:41:43] esté en LRP, no, pero tengamos que ir a buscar otro...
+[00:41:45] Ah,
+[00:41:47] tenemos una planta.
+[00:41:49] En LRP tenemos una plantilla de un contrato
+[00:41:51] de un contrato con
+[00:41:53] un artista, ¿vale?
+[00:41:55] Entonces
+[00:41:57] ahí se generan... Una vez que
+[00:41:59] hemos metido los datos
+[00:42:01] LRP va a generar ese contrato, ¿vale?
+[00:42:03] Ya lo tengo generado con estos datos
+[00:42:05] y si lo tengo que enviar al artista, se lo tengo que
+[00:42:07] mandar firmado.
+[00:42:09] Que haya un botón en lo que diría, firmar.
+[00:42:11] Entonces
+[00:42:13] y que, o bien me enlace con autofirma
+[00:42:15] o bien que esté...
+[00:42:17] Si enlaza
+[00:42:19] con autofirma del ordenador,
+[00:42:21] yo creo que casi que mejor.
+[00:42:25] Y una vez que ya lo tengo
+[00:42:27] que yo lo pueda tener en LRP directamente
+[00:42:29] ahí, que se me guarden
+[00:42:31] en LRP y todo.
+[00:42:33] ¿Me sigues, Cristian?
+[00:42:35] Sí, no, es que eso realmente
+[00:42:37] es algo muy habitual.
+[00:42:39] Simplemente el mismo cron tiene ya
+[00:42:41] ceso certificado en el ordenador
+[00:42:43] es hacerle clic
+[00:42:45] selección certificado
+[00:42:47] Eso es. Pero el certificado está en el ordenador.
+[00:42:49] En el ordenador.
+[00:42:51] Eso es.
+[00:42:53] Si está en el ordenador,
+[00:42:55] entonces sí, lo que es más pregioso
+[00:42:57] es guardar lo de toda nuestra habitación.
+[00:42:59] No, no.
+[00:43:01] Que no automatizamos lo que es más pregioso.
+[00:43:03] Que hay gente que creo que es así, pero claro,
+[00:43:05] nosotros obviamente firmamos mucho más
+[00:43:07] para no tener que verlo más.
+[00:43:09] Yo quiero que me enlace
+[00:43:11] que me permita firmar el documento que me ha generado
+[00:43:13] LRP.
+[00:43:15] LRP que ha generado un documento PDF
+[00:43:17] y yo quiero firmar ese documento.
+[00:43:19] Pero a través del ordenador que me enlace
+[00:43:21] con mi autofilma
+[00:43:23] lo filmo y que se me guarden
+[00:43:25] en mi RP.
+[00:43:27] Eso no, eso sin problema
+[00:43:29] vamos, sin problema.
+[00:43:31] Vale.
+[00:43:33] Vale, y luego está un punto
+[00:43:35] que lo voy a unir
+[00:43:37] ya sea el último punto
+[00:43:39] que es un poco lo que se han andado y tal
+[00:43:41] pero claro, nosotros también
+[00:43:43] nos descole un poco
+[00:43:45] porque tal cual como está descrito
+[00:43:47] que imagino que será como de nuevo
+[00:43:49] que vamos a pagar un poco de tierra
+[00:43:51] porque básicamente nos ha girado Eva
+[00:43:53] que básicamente dupliquemos
+[00:43:55] una 3, o sea que hagamos
+[00:43:57] una 3 por 2, algo que decir.
+[00:43:59] O sea que impuesto de creaciones en la T
+[00:44:01] y la sociedad, decía recontable mensual
+[00:44:03] no hay por su informe
+[00:44:05] que tema de T, que el otro sin IVA
+[00:44:07] nominase a vos nos cuentes contables
+[00:44:09] impuesto de tasas, pagos, otra documentación
+[00:44:11] una idea completa, varias empresas
+[00:44:13] cuentes de atención empezaron claro
+[00:44:15] si al final metemos todo eso dentro de nuestra obligación
+[00:44:17] de hacer una 3 entero, eso lo que no puede ser
+[00:44:19] lo que puede ser que nosotros subamos
+[00:44:21] documentación a 3 facturas
+[00:44:23] y demás, entonces
+[00:44:25] esto sí que podría
+[00:44:27] limitarlo
+[00:44:29] y poder entender o saber
+[00:44:31] por lo menos que lo que queremos vosotros
+[00:44:33] y si hace falta hablar lo primero
+[00:44:35] con el departamento de contables para
+[00:44:37] tener una visión única
+[00:44:39] también es bastante recomendable pero
+[00:44:41] por nuestra vale que entendáis también
+[00:44:43] que... Yo aquí me pierdo
+[00:44:45] eso es más... Si
+[00:44:47] ¿Me puedes pasar todo eso Rafa?
+[00:44:49] Claro
+[00:44:51] a ver estos
+[00:44:53] 2 puntos
+[00:44:55] creo que sí que
+[00:44:57] impuesto, sí que estaba en lo que habéis pasado a vosotros
+[00:44:59] impuesto de declaraciones de la T
+[00:45:01] tiene el contable mensual y hay igual con sus informes
+[00:45:03] claro es que esto realmente lo está haciendo a 3
+[00:45:05] entonces no sé porque
+[00:45:07] sí que están en el dosier
+[00:45:09] entiendo que eso se entiene hasta a través de a 3
+[00:45:11] no tenía la obligación de 3
+[00:45:13] no estaba por duplicado tampoco
+[00:45:15] vale y luego
+[00:45:17] esto es el correo se último que estás en copia
+[00:45:19] si no me equivoco
+[00:45:21] si quieres te puedo reenviar
+[00:45:23] bueno yo lo que sea
+[00:45:28] contabilidad con Miguel
+[00:45:30] vale
+[00:45:32] entonces
+[00:45:34] pues
+[00:45:36] creo que al final más o menos
+[00:45:38] este punto si te parece
+[00:45:40] pásamelo que lo
+[00:45:42] vea yo
+[00:45:44] que está en el correo
+[00:45:46] si pero aquí
+[00:45:48] no tengo punto por punto para poder
+[00:45:50] revisarlo para poderlo volverlo contigo
+[00:45:52] vale
+[00:45:54] esto está sencillo como que
+[00:45:56] hemos te dado que los van
+[00:45:58] por facturas no neta
+[00:46:00] y se meten a 3 pero hasta aquí
+[00:46:02] no vamos a
+[00:46:04] replicar todo lo que hace a 3
+[00:46:06] es que
+[00:46:08] no se va a hacer nada
+[00:46:10] pero si no lo vamos a hacer
+[00:46:12] replicar todo lo que hace a 3
+[00:46:14] en la verdadero no tiene ningún sentido
+[00:46:16] porque entonces es como estuviera una 3
+[00:46:18] completo una aplicación super
+[00:46:20] todo cha con todos los certificados
+[00:46:22] eso es una locura
+[00:46:24] es una sobre 200-300 mil euros replicarlo
+[00:46:26] sabes
+[00:46:28] y creo que es un poco
+[00:46:30] un poco de comunicación también que por parte
+[00:46:32] de las chicas que entiendan que
+[00:46:34] a ver que no es quepso entonces
+[00:46:36] esta herramienta ahí a 3 van a dejar de utilizar
+[00:46:38] lo que esta herramienta les va a ayudar a
+[00:46:40] ver que es pero a 3 es lo que lo va a replicar todo
+[00:46:42] y lo va a presentar al final
+[00:46:44] vale
+[00:46:46] entonces pues nada
+[00:46:48] yo te paso este documento
+[00:46:50] si, dársemelo por favor
+[00:46:52] si, y le he hecho un vistazo
+[00:46:54] el correo
+[00:46:56] creo que no se va a sacar con irlos hablar directamente
+[00:46:58] vale
+[00:47:00] y lo único que es y también por último
+[00:47:02] que les voy a comentar es vale
+[00:47:04] yo creo que todo esto está más o menos claro
+[00:47:06] que al final ha sido tema de comunicación
+[00:47:08] a partir de ahora cuando hayamos de ir cosas
+[00:47:10] mejor tenemos reunión porque va a ser mucho más productivo
+[00:47:12] para más partes
+[00:47:14] y ahora para enero
+[00:47:16] lo que queremos nosotros es darnos 100%
+[00:47:18] de contabilidad de sacarlo con todo lo que hemos hablado
+[00:47:20] no sé si
+[00:47:22] Miguel que lo tiramos al día
+[00:47:24] si les da una cosa crítica que parte
+[00:47:26] nosotros la idea es tal como está
+[00:47:28] que empecéis ya a probarlo
+[00:47:30] a tope y todas las cosas que salgan las vayamos
+[00:47:32] si, a ver
+[00:47:34] yo voy a pasar ahora
+[00:47:36] todos los usuarios
+[00:47:38] vale
+[00:47:40] para dar de alta
+[00:47:42] y que ya empecemos
+[00:47:44] a
+[00:47:46] a trastear bien y a que veamos por el claro
+[00:47:48] con la empresa de pruebas como ahí
+[00:47:50] entrabamos todos uno que modificaba
+[00:47:52] una cosa a otro que está
+[00:47:54] entonces no sabemos si hace bien el flujo
+[00:47:56] de la conciliación
+[00:47:58] de que los sube
+[00:48:00] el flujo de trabajo
+[00:48:02] si lo hace bien
+[00:48:04] vamos a hacerlo
+[00:48:06] vamos a empezar ya
+[00:48:08] si os parece
+[00:48:10] nosotros por nuestra parte
+[00:48:12] nosotros por nuestra parte
+[00:48:14] por mejor empezar dinámica
+[00:48:16] detectar ese error nos solucionamos al día siguiente
+[00:48:18] resolución a resolución
+[00:48:20] y hasta que hay un momento en que lo dominéis
+[00:48:22] pero claro es normal que exista este error
+[00:48:24] es una herramienta nueva
+[00:48:26] pues a lo mejor
+[00:48:28] gente que no está muy familiarizada
+[00:48:30] con este tipo de herramientas
+[00:48:32] o de automatizaciones
+[00:48:34] entonces esto siempre nos pase algo normal
+[00:48:36] si que es pedirle un poco de paciencia
+[00:48:38] de que entendamos que esto es un proceso
+[00:48:40] pero que por nuestra parte
+[00:48:42] tenemos total disponibilidad
+[00:48:44] y que vamos a estar modificando de verdad
+[00:48:46] cualquier cosita que veamos
+[00:48:48] vale
+[00:48:50] yo también hay un par de cosas que quiero comentar
+[00:48:52] próxima reunión cuando?
+[00:48:54] la tenemos que agendar
+[00:48:56] hay un par de cosas que quería comentar también
+[00:48:58] la primera es que todos los avances
+[00:49:00] que no hemos podido comentar ahora pues estamos revisando esto
+[00:49:02] lo que haré es directamente enviarlo
+[00:49:04] por correo con todas las humedades
+[00:49:06] para que se quedeis probarlo
+[00:49:08] y la otra es que estoy hablando con el chico
+[00:49:10] de SDI porque como comentaste
+[00:49:12] si querías salir a Enero
+[00:49:14] se preguntan a ver
+[00:49:16] cuándo tardarían ellos en hacer el pausa
+[00:49:18] productora en cambio de las firmas
+[00:49:20] porque eso un día este es un copia
+[00:49:22] eso
+[00:49:24] me haya llamado antes de SDI pero no
+[00:49:26] como estaban a reunión no lo podido
+[00:49:28] si queréis salir a Enero
+[00:49:30] habría que poner una fecha también
+[00:49:32] para poder coordinarnos con ellos
+[00:49:34] por eso
+[00:49:36] claro, yo creo que es mejor
+[00:49:38] primero que cogen la herramienta
+[00:49:40] que lo tenan todo carísimo
+[00:49:42] y cuando tenan todo carísimo
+[00:49:44] definimos la fecha
+[00:49:46] para la subida producción
+[00:49:48] tener en cuenta que la subida producción ya sería con datos reales
+[00:49:50] entonces tiene que ser ya cuando todo el equipo se puede utilizarlo
+[00:49:52] y ya hacen preparados para decir
+[00:49:54] me pongo de verdad con esto
+[00:49:56] claro, vale, pues esto lo tenemos que saber con la interacción
+[00:49:58] para coordinarnos
+[00:50:00] y luego también que será empresa
+[00:50:02] empresa
+[00:50:04] ellos tienen que preparar unas cosas en nivel de base de datos
+[00:50:06] de A3 me han comentado
+[00:50:08] y otra cosa también es el tema de las licencias
+[00:50:10] de A3 porque me ha comentado
+[00:50:12] que idealmente
+[00:50:14] sería una licencia de activa x por empresa
+[00:50:16] pero está la posibilidad
+[00:50:18] de hacerlo todo con una licencia de
+[00:50:20] activa x para que solo pagáis una
+[00:50:22] pero nosotros tenemos que enseñar
+[00:50:24] un sistema de colas
+[00:50:26] porque el tema está en que si
+[00:50:28] varias empresas atacan en su momento
+[00:50:30] la A3
+[00:50:32] puede dar problemas porque ellos ya lo han
+[00:50:34] programado de forma de que
+[00:50:36] esto la gente no se lo salte
+[00:50:38] pero pueden hacer un sistema
+[00:50:40] de encolado para que las licencias
+[00:50:42] no entienden por más simultáneas
+[00:50:44] sino que se tienen en una pila
+[00:50:46] y se vayan lanzando poco a poco
+[00:50:48] también pero tenéis en cuenta eso
+[00:50:50] pues ahora mismo yo
+[00:50:52] llevo la cabeza de la de
+[00:50:54] iguales
+[00:50:56] ya lo vamos
+[00:51:00] ahora mismo eso
+[00:51:02] y si me hubieras hablado en chino
+[00:51:04] yo creo que hubieran entendido
+[00:51:06] que yo soy sincero
+[00:51:08] el activa x
+[00:51:10] el ataque a pi
+[00:51:12] no lo sé
+[00:51:14] lo que no quiero es pagar más
+[00:51:16] cuartos
+[00:51:18] podemos hacer el sistema
+[00:51:20] de colas lo único es como todo
+[00:51:22] es cosa de la
+[00:51:24] yo sé de momento
+[00:51:26] que hay muchas peticiones
+[00:51:28] y crecí hay muchas empresas y tal
+[00:51:30] pues los de esto te piden al dinero
+[00:51:32] pero como la gente
+[00:51:34] de estas aplicaciones
+[00:51:36] soy a negociar un poco con ellos
+[00:51:38] pero bueno vale
+[00:51:40] vale eso luego lo vemos, no orje
+[00:51:42] vale pues no debería
+[00:51:44] pues os parecen entonces que agendemos
+[00:51:46] la reunión cuando miércoles
+[00:51:48] por lo menos
+[00:51:50] por lo menos en cuanto antes
+[00:51:52] si ves lo antes o no
+[00:51:54] a ver yo este fin de semana es cristian
+[00:51:56] te voy a pasar los paneles la imagen
+[00:51:58] de como queremos los paneles para que tengas
+[00:52:00] una visión
+[00:52:02] y te voy a pasar anotaciones
+[00:52:04] a nivel de gestión del departamento
+[00:52:06] de gestión porque creo que tiene que ir
+[00:52:08] muy de la mano el lanzamiento de contabilidad con gestión
+[00:52:10] porque si lanzas contabilidad
+[00:52:12] pero nadie de donde va cada factura
+[00:52:14] estamos en la misma situación
+[00:52:16] vale pues si
+[00:52:18] queréis por ver yo también
+[00:52:20] cosas podemos ver
+[00:52:22] lo que pasamos el lunes
+[00:52:24] el martes y viernes
+[00:52:26] por ejemplo la semana que viene
+[00:52:28] vale pues martes de doce a una
+[00:52:30] y viernes de doce a una
+[00:52:32] el viernes y yo creo que no estoy
+[00:52:34] va a tener ese jueves
+[00:52:36] pues jueves que viene este de valencia
+[00:52:38] eso y repasar también el tema de los taxis
+[00:52:40] por rol y ya está
+[00:52:42] vale pues
+[00:52:44] martes y jueves
+[00:52:46] a las doce
+[00:52:48] vale
+[00:52:50] vale chicos
+[00:52:52] perfecto, venga pues muchas gracias
+[00:52:54] gracias

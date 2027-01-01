@@ -1,0 +1,282 @@
+nombre,empresa,email,web,ciudad,equipo
+,SEO7.ES · WEB STUDIO,hello@seo7.es,https://seo7.es/,Torrente,2
+,Ocho Tags Desarrollo y Marketing S.L.,info@8tags.es,http://www.8tags.es/,Alicante (Alacant),2
+,Nadia Solutions,hola@nadiasolutions.com,https://nadiasolutions.com,Valencia,3
+,Pannlinc,info@pannlinc.com,https://pannlinc.com/,Alicante (Alacant),5
+,Javier Chiva,info@javierchiva.com,https://javierchiva.com/,Valencia,5
+,Whale Tech Solutions,contacto@whaletech.es,https://www.whaletech.es,Valencia,5
+,SprintMarkt,info@sprintmarkt.com,https://sprintmarkt.com/,Valencia,5
+,softme.es,info@softme.es,https://www.softme.es,Alicante,7
+,illusion Studio,info@illusionstudio.es,https://www.illusionstudio.es/,Valencia,9
+,Sytel Media,info@sytelmedia.com,https://www.sytelmedia.com,Alicante (Alacant),10
+,Lienzzo,info@lienzzo.com,https://www.lienzzo.com,Valencia,16
+,SCORPORA TECNO APP S.L.,comercial@scorpora.eu,https://www.scorpora.eu,Orihuela,20
+,WonderBits,admin@wonderbits.net,https://www.wonderbits.net/,Valencia,22
+,Zapp Studio,info@zapp-studio.com,http://www.zapp-studio.com,Murcia,25
+,Ecommalia,info@ecommalia.com,https://www.ecommalia.com/,Valencia,25
+,Robler,info@robleragency.com,https://robleragency.com/,Valencia,27
+,4GLSocialPhi,contacto@4glsp.com,https://4glsp.com,Murcia,33
+,Guaponieto,hi@guaponieto.com,https://guaponieto.com/,Alicante (Alacant),34
+,Bluak,info@bluak.com,https://www.bluak.com/,Villarreal,35
+,MyTaskPanel Consulting,contact@mytaskpanel.com,https://www.mytaskpanel.com,Valencia,45
+,Arisnova S.L.,arisnova@arisnova.com,http://www.arisnova.com/,Valencia,50
+,OXU SERVICES CONSULTING SL,contacto@oxuservices.com,https://www.oxuservices.com/,Madrid,2
+,AssessorIT,info@assessorit.com,https://assessorit.com/,Barcelona,2
+,Dbentobox,info@dbentobox.com,https://dbentobox.com,Madrid,2
+,Edatta,edatta@edatta.com,https://edatta.com,Madrid,2
+,Ezeq Apps,info@ezeqapps.com,https://ezeqapps.com,Madrid,2
+,Endatec Soluciones,info@endatec.com,https://endatec.com,Madrid,2
+,Compaas Media,info@compaasmedia.com,https://www.compaasmedia.com,Madrid,2
+,Smart Variable,info@smartvariable.com,http://smartvariable.com/,Barcelona,2
+,Softrending,info@softrending.com,https://www.softrending.com/,Madrid,2
+,Mc Spot,cristian@mc-spot.com,https://mc-spot.com/,Madrid,3
+,JellyBrains Digital Studio S.L.,info@jelly-brains.com,https://www.jelly-brains.com,Barcelona,3
+,IAinsanity,hola@iainsanity.com,https://iainsanity.com/,Barcelona,3
+,Datacronos Informática S.L,info@datacronos.com,https://datacronos.com,Madrid,3
+,Wenable Solutions,hola@wenablesolutions.com,https://www.wenablesolutions.com,Barcelona,3
+,Nubeek - Soluciones Tecnológicas,info@nubeek.com,https://www.nubeek.com,Madrid,3
+,Clovis,info@clovisolutions.com,https://www.clovisolutions.com,Madrid,3
+,ULTRA IA,info@ultra-ia.com,https://ultra-ia.com/,Madrid,4
+,Axioma Creativa,comercial@axioma-creativa.es,https://axioma-creativa.es,Madrid,4
+,One More Agency,danny@onemoreagency.io,https://www.onemoreagency.io/,Barcelona,4
+,"Devinet 2013, S.L.U.",contacto@devinet.es,https://devinet.es,Barcelona,4
+,CUBUS,info@cubus-software.es,http://cubus-software.es/,Madrid,4
+,Iberian Hub Digital,hola@iberianhub.tech,https://iberianhub.tech,Madrid,4
+,Variant Work Consulting Agency SL,idea@variantwork.com,https://variantwork.com/,Barcelona,4
+,Edict Technologies,contact@edict.tech,https://edict.tech,Madrid,4
+,Mimotic,hello@mimotic.com,https://mimotic.com,Madrid,4
+,Merthin Technologies,hq+ocaml@merthin.com,http://www.merthin.com/,Barcelona,4
+,IA Power Business Consulting,ivan@iapower.es,https://iapower.es/,Madrid,4
+,Synkross,info@synkross.com,https://www.synkross.com,Madrid,5
+,Make Now,hello@makenow.io,https://makenow.io,Madrid,5
+,Jelpus,contacto@jelpus.com,https://jelpus.com,Barcelona,5
+,Singleton Techs,info@singletontechs.com,https://singletontechs.com/,Madrid,5
+,Bonzzay | Desarrollo Web,contacto@bonzzay.com,https://bonzzay.com/,Madrid,5
+,Servicio Pro,info@serviciopro.es,https://serviciopro.es,Barcelona,5
+,Koochapps,info@koochapps.com,https://www.koochapps.com,Madrid,5
+,Damecode,info@damecode.com,https://damecode.com,Madrid,5
+,Planasoft,info@planasoft-sl.com,https://planasoft-sl.com,Barcelona,5
+,Optimasuite,info@optimasuite.com,https://www.optimasuite.com,Barcelona,5
+,encodeBiz,hola@encodebiz.com,https://encodebiz.com,Madrid,6
+,five is blue,hola@fiveisblue.com,https://www.fiveisblue.com/,Barcelona,6
+,FastIA,hola@fastia.es,https://www.fastia.es,Madrid,6
+,Lcapps,info@lcapps.es,https://lcapps.es,Madrid,6
+,Zetaverse,info@zetaverse.es,https://www.zetaverse.es,Madrid,6
+,Kobal Soluciones,info@kobalsoluciones.com,https://www.kobalsoluciones.com,Madrid,6
+,Infosolutions & Internet Services S.L,hola@soluciones.si,https://www.soluciones.si,Madrid,6
+,Eserpubli.Net,web@eserpubli.net,https://eserpubli.net,Madrid,6
+,HAKI,hello@haki.marketing,https://www.haki.marketing,Barcelona,7
+,Informatica Y Futuro Sl,info@informaticayfuturo.es,http://www.informaticayfuturo.es,Madrid,7
+,Deventer Consulting | Steuerberater in Barcelona und Spanien,info@deventerconsulting.com,https://deventerconsulting.com/?utm_source=google&utm_medium=local&utm_campaign=gmb,Barcelona,7
+,AutoMATE,info@automateagency.es,https://automateagency.es,Barcelona,8
+,Utopia Soluciones Informáticas S.L.,comercial@utopiasl.com,https://utopiasl.com,Madrid,8
+,The Tech Nation,contact@the-tech-nation.com,https://the-tech-nation.com/,Barcelona,8
+,CODE BITING SL,info@codebiting.com,https://www.codebiting.com,Barcelona,8
+,Infinityapps,info@infinityapps.es,https://infinityapps.es,Madrid,8
+,Sabemos AI,connect@sabemos.ai,https://sabemos.ai/,Barcelona,8
+,Aliquo Software,info@aliquo.software,https://www.aliquo.software,Madrid,8
+,Smart Workplace,comercial@smartworkplace.es,https://www.smartworkplace.es,Madrid,8
+,Ubikos 360 S.L,info@ubikos.es,https://www.ubikos.es,Barcelona,8
+,Compass,info@compassis.com,http://www.compassis.com/,Barcelona,8
+,Destaca SL®,info@destaca.es,http://www.destaca.es,Madrid,9
+,Cros Solutions,info@crossolutions.com,https://crossolutions.com,Madrid,9
+,ClimbDevs,info@climbdevs.com,https://climbdevs.com/,Madrid,10
+,M350 PROYECTOS TECNOLOGICOS,info@grupom350.es,https://www.grupom350.es,Madrid,10
+,Asiron Tech,contacto@asiron.es,https://asiron.es,Madrid,10
+,Empleado Inteligente,hola@empleadointeligente.com,https://empleadointeligente.com,Madrid,10
+,TECNEA,info@tecnea.es,https://www.tecnea.es/,Madrid,10
+,Owius Desarrollo apps y web,info@owius.com,https://owius.com,Barcelona,10
+,Experts Coding,contacta@expertscoding.es,https://www.expertscoding.es,Madrid,10
+,Digitup Studio,hola@digitup.es,http://digitup.studio/,Madrid,12
+,Ludikong,hello@ludikong.com,https://www.ludikong.com/,Madrid,12
+,IAOptimiza · IA,contacto@iaoptimiza.com,https://iaoptimiza.com/,Madrid,12
+,Avanzadi Innovación Digital,avanzadi@avanzadi.com,https://www.avanzadi.com,Madrid,12
+,Protoinfo,info@protoinfo.es,http://www.protoinfo.es,Madrid,12
+,Xpandex,info@xpandex.es,https://xpandex.es,Madrid,13
+,Softcode Sl,proveedores@softcode.es,https://www.softcode.es,Madrid,13
+,Several.pro,hola@several.pro,https://several.pro,Barcelona,14
+,Unlock Management,contact@unlockmanagement.com,https://www.unlockmanagement.com,Madrid,14
+,Pango Studio,hola@pangostudio.com,https://pangostudio.com,Madrid,14
+,Ideafoster,info@ideafoster.com,http://www.ideafoster.com,Barcelona,14
+,Q2B STUDIO,info@q2bstudio.com,https://www.q2bstudio.com/,Barcelona,15
+,somoscuatro,hola@somoscuatro.es,https://somoscuatro.es,Barcelona,15
+,Fullcircle s.l.,welcome@fullcircle.es,https://fullcircle.es,Madrid,15
+,GROUPmee,contacto@groupmee.com,https://groupmee.com/,Barcelona,15
+,Morzh Agency — Agencia de SEO y posicionamiento web orientada a resultados,hi@morzh.agency,https://morzh.agency/,Madrid,15
+,Accon Smart,info@accon.es,https://accon.es,Madrid,15
+,Sorint.Spain,welisten@sorint.com,https://www.sorint.es,Madrid,15
+,Asnet Soluciones Informáticas,asnet@asnet.es,https://www.asnet.es,Barcelona,15
+,IEAISA Ingeniería,ieaisa@ieaisa.es,https://ieaisa.es,Barcelona,16
+,Originpath Group,info@originpath.com,https://www.originpath.com,Madrid,17
+,Compuhelp Servicios Informáticos S.L,info@compuhelp.es,https://compuhelp.es,Madrid,18
+,lyra,hi@lyra.digital,https://www.lyra.digital,Madrid,20
+,Comnet Consultores Informáticos Grupo Iunis,info@comnetconsultores.es,https://www.comnetconsultores.es,Madrid,20
+,KR Solutions,info@krsolutions.es,https://www.krsolutions.com,Madrid,20
+,Moovity (grupo Syntonize),info@moovity.io,https://www.moovity.io/,Madrid,21
+,Bake Digital,hola@bake250.com,https://bake250.com/,Barcelona,22
+,Cexar,hello@cexar.io,https://cexar.io/,Barcelona,22
+,Babel Profiles S.L,info@babelprofiles.com,http://www.babelprofiles.com/en/home/,Barcelona,22
+,Retain Technologies - Servicios y tecnología para la gestión de activos.,info@retaintechnologies.com,https://retaintechnologies.com/,Madrid,22
+,Melit,info@melit.es,https://www.melit.es,Madrid,23
+,wwwarcelona,hola@wwwarcelona.com,https://wwwarcelona.com,Barcelona,24
+,Crc Information Technologies,comercial@crcit.es,https://www.crcit.es,Madrid,24
+,Impulsa3,hola@impulsa3.com,https://impulsa3.com/,Madrid,25
+,Soamee Studio,info@soamee.com,http://soamee.com,Madrid,25
+,Isaura Media,team@isauramedia.com,https://www.isauramedia.com/,Madrid,28
+,NkipConsulting,info@nkipconsulting.com,http://nkipconsulting.com/,Barcelona,31
+,Goom Spain,goom@goomspain.com,https://www.goomspain.com,Madrid,33
+,App Design,info@appdesign.dev,https://appdesign.dev,Madrid,36
+,Kriter Software,info@kriter.net,https://www.kriter.net,Barcelona,37
+,Beservices,hola@beservices.es,https://www.beservices.es,Barcelona,38
+,Konozca Consulting,info@konozca.com,https://konozca.com,Barcelona,40
+,Tailor Hub,sales@tailor-hub.com,https://www.tailor-hub.com,Madrid,43
+,Eugen,hola@eugen.solutions,https://eugen.solutions,Madrid,48
+,OHTIC,hola@ohtic.com,https://ohtic.com/,Barcelona,50
+,"MEISTER BUILDERS, S.L.",info@meisters.solutions,https://meisters.es/,Madrid,50
+,On Soluciones,info@onsoluciones.com,https://www.onsoluciones.com,Madrid,50
+,Okodia,info@okodia.com,https://www.okodia.com,Barcelona,51
+,Itequia,sda@itequia.com,http://www.itequia.com,Barcelona,53
+,Bytemaster,info@bytemaster.es,https://www.bytemaster.es,Barcelona,59
+,TK ANALYTICS AND BLOCKCHAIN SL,info@tkanalytics.es,https://tkanalytics.com,Madrid,60
+,ONBAST,info@onbast.com,https://www.onbast.com,Revilla de Camargo,2
+,BOcode,hola@bocode.es,https://bocode.es,Pontevedra,2
+,ZIRK AI,hola@zirkai.com,https://zirkai.com/,Pozuelo de Alarcón,2
+,sonbits.com,info@sonbits.com,https://www.sonbits.com,Córdoba,2
+,RJCoders,hola@rjcoders.com,https://RJCoders.com,Las Palmas de Gran Canaria,2
+,Seisunos SL,info@seisunos.com,https://seisunos.com,Valdemorillo,2
+,Valenzana,hola@valenzana.es,https://valenzana.es,Telde,2
+,Carmin Studio,contacto@carmin-studio.com,https://carmin-studio.com/,Alcorcón,2
+,Estudio Salvatierra,hablemos@salvatierra.digital,https://salvatierra.digital,Chiclana de la Frontera,2
+,Bedasoft Ingeniería De Software,rmontesinos@bedasoft.es,https://www.bedasoft.es,San Sebastián de los Reyes,2
+,Kavena Consulting,administracion@kavenaconsulting.com,http://www.kavenaconsulting.com,Velilla de San Antonio,2
+,Gailen Tecnologías,hola@gailen.es,https://gailen.es,Lejona,2
+,Oretek,info@oreteksolutions.com,https://www.oreteksolutions.com,Arrasate,2
+,Consultoría 365,info@consultoria365.com,https://www.consultoria365.com,Pozuelo de Alarcón,2
+,Norte Sur Sistemas,info@nssistemas.es,https://www.nssistemas.es,León,2
+,Deypro,info@deypro.com,https://www.deypro.com,Collado Villalba,2
+,Mrwebsolutions,info@mrwebsolutions.es,https://mrwebsolutions.es,Islas Baleares,2
+,Dincloud.Es,info@dincloud.es,https://www.dincloud.es,Alcalá de Henares,2
+,Feelingdevs,info@feelingdevs.com,https://feelingdevs.com,Rivas-Vaciamadrid,2
+,Aslenovatec,info@aslenovatec.com,https://www.aslenovatec.com,Santa Cruz de Tenerife,2
+,Erbi,info@erbi.es,https://erbi.es/,San Sebastián,3
+,Lapriex Digital,info@lapriexdigital.com,https://lapriexdigital.com,Viveiro,3
+,StudioMeyer,hello@studiomeyer.io,https://studiomeyer.io,Palma de Mallorca,3
+,Arko Group,info@arkogroup.es,https://arkogroup.es/,Benidorm,3
+,LakeTab,info@laketab.com,https://www.laketab.com/es,Cornellá de Llobregat,3
+,OpenDMF,info@opendmf.com,https://opendmf.com/,Montmeló,3
+,Sirtek,hola@sirtek.es,https://www.sirtek.es,Santander,3
+,Growzy,hola@growzy.es,https://growzy.es,Vigo,3
+,AI Empower Partners,contacto@aiempowerpartners.com,https://www.aiempowerpartners.com,Málaga,3
+,Traziber S.L,tienda@traziber.es,https://www.traziber.es,Carbajosa de la Sagrada,3
+,Sexta Dimension Software,hola@sextadimension.es,https://sextadimension.es,Albolote,3
+,"Verial Soft, S.L",comercial@verial.es,https://www.verial.es,Salamanca,3
+,Gondor Solutions Sl,info@gondor.es,https://gondor.es,Bilbao,3
+,FirstLook,cambia@firstlook.es,https://firstlook.es/,Sevilla,3
+,Kaizten Analytics,info@kaizten.com,https://www.kaizten.com,San Cristóbal de La Laguna,3
+,Cygnus Source S.L,cs@cygnussource.com,http://www.cygnussource.com,Boadilla del Monte,3
+,Kualum Technologies,info@kualumtech.com,https://kualumtech.com,Guadalajara,3
+,NHT-Norwick,info@nht-norwick.com,https://www.nht-norwick.com/,Bilbao,3
+,Fundy,team@fundy.es,https://fundy.es,Málaga,4
+,Sima Design,hola@simadesign.es,https://simadesign.es,El Paraíso,4
+,Docastix,info@docastix.com,https://docastix.com,Xinzo de Limia,4
+,Studio Mate,info@studiomateweb.it,https://www.studiomateweb.it/,Maspalomas,4
+,SEO-Invoke,info@seo-invoke.com,https://www.seo-invoke.com,Ciudad Real,4
+,SABIO LABS,hola@sabiolabs.es,https://sabiolabs.es,La Coruña,4
+,Canigo,narcis@canigo.ai,https://canigo.ai/,Olot,4
+,Ábaco C.E. Informáticos S.L,abaco@abacoinformaticos.es,https://www.abacoinformaticos.es,Valladolid,4
+,Coninpe Consultores Informáticos - Grupo Ci,gerencia@grupoci2m.com,https://www.grupoci2m.com,Bilbao,4
+,Quickapp,atencion.cliente@quickapp.es,https://quickapp.es,Burgos,4
+,Lyra Innovation,info@lyrainnovation.com,https://lyrainnovation.com,Esplugas de Llobregat,4
+,ITDO,aloha@itdo.com,https://www.itdo.com,Tarrasa,4
+,Folky Tools,info@folkytools.com,https://www.folkytools.com,Vizcaya,4
+,Ocelot,info@ocelot.es,https://www.ocelot.es,Albacete,5
+,Idearium®,hola@idearium.es,http://www.idearium.es,Sabadell,5
+,ZULU LABS,info@zululabs.es,https://zululabs.es/,Móstoles,5
+,Elorian Process Consulting,marketing@elorian.es,https://www.elorian.es,Alcalá de Henares,5
+,MUNINFOR S.L.,info@muninfor.com,https://www.muninfor.com/,Tudela,5
+,Efiprox,contacto@efiprox.com,https://www.efiprox.com/es,Ibi,5
+,Helix Code,hola@helix-code.es,https://helix-code.es/,Benalmádena,5
+,Simbiotic,admin@simbiotic.digital,http://www.simbiotic.digital,,5
+,Qubelia,hola@qubelia.es,https://qubelia.es,Sevilla,5
+,Innovacodex Solutions,info@innovacodex.io,https://innovacodex.io,Dos Hermanas,5
+,IA Operators,info@iaoperators.com,https://iaoperators.com,Málaga,5
+,LmnHub,info@lmnhub.com,https://www.lmnhub.com,Getafe,5
+,Cloudmefy,info@cloudmefy.com,https://cloudmefy.com,Oviedo,5
+,Ixis Solutions,info@ixis.net,https://www.ixis.net,07010,5
+,Recurtec Informática,admin@recurtec.com,https://www.recurtec.com,Bilbao,5
+,"Vernavi Software, S.L",info@vernavi.com,https://vernavi.com,Pozuelo de Alarcón,5
+,Nevatec Innovation Technologies,info@nevatec-it.com,http://www.nevatec-it.com/,Huétor Vega,5
+,GMB Horizon,info@gmbhorizon.com,https://gmbhorizon.com/,Acantilados de Los Gigantes,5
+,"Webservi || Desarrollo que convierte, Software que impulsa",info@webservi.es,https://www.webservi.es/diseno-web-asturias/,Oviedo,6
+,Bulevar360,hola@bulevar360.com,https://bulevar360.com/,La Coruña,6
+,Ankaa Studio,newbusiness@ankaa.studio,https://ankaa.studio,Cuenca,6
+,Nitlens,info@nitlens.com,https://nitlens.com,Arganda del Rey,6
+,Halltic Tech S.L.,info@halltic.com,https://halltic.com,La Curva,6
+,Stofu Systems,midgard@stofu.io,https://stofu.io,Blanes,6
+,Aplimedia S.L.- Programa de gestión para PYMES,info@aplimedia.com,https://www.aplimedia.com/,Bilbao,6
+,Coindata,sat@coindata.es,https://www.coindata.es,Bilbao,6
+,a3r Consulting,info@a3rconsulting.com,http://www.a3rconsulting.com/,Bilbao,6
+,Alejandro Gimenez,estudio@alejandrogimenez.net,https://alejandrogimenez.net,Estepona,6
+,CreativeNow,comienza@creativenow.es,https://creativenow.es/,Valladolid,7
+,disstint,info@disstint.com,https://disstint.com,Manacor,7
+,Peces Gordos Estudio,marketing@pecesgordos.es,https://www.pecesgordos.es,Plasencia,7
+,Lotura.Com,lotura@lotura.com,https://www.lotura.com,San Sebastián,7
+,Zabalit,administracion@zabalit.com,https://www.zabalit.com,Baracaldo,7
+,3nia,hola@3nia.es,https://3nia.es,Logroño,7
+,ReÁnima | Soluciones Digitales,info@reanimasoluciones.com,https://reanimasoluciones.com,Rivas-Vaciamadrid,8
+,Unknown Gravity,info@unknowngravity.com,https://www.unknowngravity.com,Málaga,8
+,Innobing,contacto@innobing.com,https://www.innobing.com/,Cuart de Poblet,8
+,Amedida Ti,info@amedidati.com,http://www.amedidati.com,Las Rozas,8
+,Opcionalia,info@opcionalia.com,https://www.opcionalia.com,Granada,8
+,Redsauce Engineering Services S.L.,info@redsauce.net,https://www.redsauce.net,Viladecans,9
+,Tesa 46 Servicios Informáticos,contacto@tesa46ti.com,https://www.tesa46ti.com,Oviedo,9
+,"Bloonde Web, Sl",info@bloonde.com,https://bloonde.com/,Bormujos,9
+,Base10 Consultoría Y Sistemas 360,info@base10.es,https://base10.es,Alcobendas,9
+,Mecexis Studio,hola@mecexis.com,https://www.mecexis.com,Manresa,10
+,DabaSystem,info@dabasystem.com,https://www.dabasystem.com/,Sabadell,10
+,GTS Hispanic,info@gtshispanic.com,https://gtshispanic.com/,Vecindario,10
+,MalditaIA,proyectos@malditaia.com,https://malditaia.com,Islas Baleares,10
+,Quantum Mads,info@quantum-mads.com,http://www.quantum-mads.com/,Bilbao,10
+,Agencia digital Omnia Soluciones,hola@omniasoluciones.es,https://omniasoluciones.es/,Sevilla,10
+,San2 Innovación Sostenible,info@san2.es,http://www.san2.es,Las Rozas,10
+,Rsolutiva Global Agency S.L.,info@rsolutiva.es,https://www.rsolutiva.com,Alcalá de Henares,11
+,"Suma Info, S.L",info@sumainfo.es,https://www.sumainfo.es,Logroño,11
+,Signal Software,info@signalsoftware.es,https://www.signalsoftware.es,Gijón,11
+,Pulsar Technologies,info@pulsartec.com,https://www.pulsartec.es,Alcobendas,12
+,"SISPYME, S.L.",info@sispyme.com,https://sispyme.com,Pola de Siero,12
+,SAGATECH,info@sagatech.es,https://sagatech.es,Tomares,12
+,Goya Soluciones Informáticas,info@goyasoluciones.com,https://www.goyasoluciones.com,Zaragoza,12
+,Iatsae Networks SL,hola@iatsae.com,https://www.iatsae.com,Viladecans,13
+,Aperience,hola@aperience.com,https://aperience.com,"Lyon, Francia",14
+,Syslan - Desarrollo Web y Soluciones Digitales en Donostia - San Sebastian,info@syslan.es,https://www.syslan.es,Guipúzcoa,14
+,Nueva Gestión Informática S.L. Ngi - Movilgmao,ngi@ngi.es,https://www.ngi.es,Oviedo,14
+,Digittal,info@digittal.es,https://digittal.es,Mairena del Aljarafe,14
+,Databay Solutions,info@databay.solutions,https://databay.solutions/,Benalmádena,15
+,CERO IDEAS,info@ceroideas.es,http://www.ceroideas.es,Calahonda,15
+,Novoshore Europe SL,info@novoshore.com,http://www.novoshore.com/,Málaga,15
+,Miller Marine,dubai@miller-marine.org,http://www.miller-marine.org/,Palma de Mallorca,16
+,teixweb,hola@teixweb.com,https://teixweb.com,Islas Baleares,16
+,Cromomedia,hola@cromomedia.es,https://www.cromomedia.es,Alcobendas,17
+,Iteration Mobile S.L,contacto@iteration-mobile.com,https://www.iteration-mobile.com,Fuenlabrada,17
+,GISTEK insurance solutions,info@gistek-s.com,http://www.gistek-s.com/,Bilbao,17
+,InvBit diseño y desarrollo web,info@invbit.com,https://www.invbit.com/,La Coruña,18
+,app2U - Desarrollo de apps y software para empresas,info@app2u.es,https://www.app2u.es,Sant Cugat del Vallès,20
+,Nymiz - Software Anonimización,info@nymiz.com,https://nymiz.com/,Bilbao,20
+,Dreamtech5,hola@dreamtech5.com,http://www.dreamtech5.com,Molina de Segura,21
+,Softcrits,info@softcrits.es,https://softcrits.es,Málaga,23
+,Arteco Consulting SL,info@arteco-consulting.com,https://www.arteco-consulting.com,Palma de Mallorca,25
+,XD Software,hello@xdsoftware.es,http://www.xdsoftware.es/,Sevilla,25
+,"AYANET AGENCIA SEO, S.L.",info@ayanetrh.es,https://www.ayanet.es,Zaragoza,25
+,Coco Solution,info@cocosolution.com,https://cocosolution.com/,Las Palmas de Gran Canaria,27
+,La Biznaga Digital,info@labiznagadigital.es,https://www.labiznagadigital.es/,Málaga,30
+,Atlantic,atlantic@atlantic.es,https://www.atlantic.es,Málaga,30
+,WAU Technologies,hola@wautechnologies.com,https://wautechnologies.com/,Santiago y Zaraíche,36
+,Reappciona,info@reappciona.net,https://www.reappciona.net,Vizcaya,37
+,Ir Soluciones,info@irsoluciones.com,https://www.irsoluciones.com,Logroño,41
+,Hexa Ingenieros,administracion@hexaingenieros.com,https://www.hexaingenieros.com,Las Rozas,42
+,Kernet,yago@kernet.es,https://www.kernet.es,Vizcaya,44
+,Kintech Engineering,usa@kintech-engineering.com,http://www.kintech-engineering.com/,Zaragoza,46
+,Nanobytes,administracion@nanobytes.es,https://nanobytes.es,Churriana de la Vega,51
+,Netzer,comunicacion@netzer.es,https://www.netzer.es,Bilbao,51
+,Audinfor System,info@audinforsystem.es,https://www.audinforsystem.es/,Zaragoza,58
+,The Game Kitchen,info@thegamekitchen.com,https://thegamekitchen.com/,Sevilla,60

@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel · Comercial a comisión</title><style>
+:root { --fondo:#f5f7fb; --tarjeta:#fff; --texto:#1d2433; --suave:#5b6475; --borde:#e3e6ee; --acento:#1f4fd1; --ok:#1a7f37; --mal:#c62828; --aviso:#b26a00; }
+@media (prefers-color-scheme: dark) { :root { --fondo:#11151d; --tarjeta:#1a1f2b; --texto:#e7eaf0; --suave:#9aa3b5; --borde:#2a3142; --acento:#6c93ff; --ok:#4cc26b; --mal:#ff6b6b; --aviso:#f0a940; } }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background:var(--fondo); color:var(--texto); }
+header { padding:20px 24px; border-bottom:1px solid var(--borde); background:var(--tarjeta); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+header h1 { margin:0; font-size:20px; } header p { margin:2px 0 0; color:var(--suave); font-size:13px; }
+main { max-width:1200px; margin:0 auto; padding:20px 16px 48px; }
+section { margin-bottom:28px; } h2 { font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--suave); margin:0 0 10px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+.kpi { background:var(--tarjeta); border:1px solid var(--borde); border-radius:10px; padding:14px; }
+.kpi span { color:var(--suave); font-size:12px; } .kpi b { display:block; font-size:22px; margin-top:4px; font-variant-numeric:tabular-nums; }
+.ok { color:var(--ok); } .mal { color:var(--mal); } .aviso { color:var(--aviso); }
+.tabla { background:var(--tarjeta); border:1px solid var(--borde); border-radius:10px; overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; } th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--borde); white-space:nowrap; }
+th { color:var(--suave); font-weight:600; font-size:12px; } td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+.columnas { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+.col { background:var(--tarjeta); border:1px solid var(--borde); border-radius:10px; padding:12px; }
+.col h3 { margin:0 0 8px; font-size:13px; color:var(--suave); } .ficha { border:1px solid var(--borde); border-radius:8px; padding:8px; margin-bottom:6px; font-size:13px; }
+.barra { height:8px; background:var(--borde); border-radius:4px; overflow:hidden; min-width:120px; } .barra i { display:block; height:100%; background:var(--acento); }
+.barra.mal i { background:var(--mal); } .vacio { color:var(--suave); font-size:13px; padding:12px; }
+</style></head><body>
+<header><div><h1>Consultoría de programación</h1><p>Panel de Comercial a comisión · Ari</p></div>
+<p>Actualizado 27/10/2026 22:06</p></header><main><section><h2>Comercial · oportunidades</h2><div class="columnas"><div class="col"><h3>Nuevo (0)</h3><span class=vacio>—</span></div><div class="col"><h3>Reunion (0)</h3><span class=vacio>—</span></div><div class="col"><h3>Presupuesto (0)</h3><span class=vacio>—</span></div><div class="col"><h3>Firmado (1)</h3><div class="ficha"><b>MOREL</b><br><span style="color:var(--suave)">Ari vía Jovempa · Ari · PRES-2026-002</span></div></div><div class="col"><h3>Perdido (0)</h3><span class=vacio>—</span></div></div><h2 style="margin-top:18px">Presupuestos</h2><div class="tabla"><table><thead><tr><th class=""></th><th class="">Cliente</th><th class="">Proyecto</th><th class="n">Precio</th><th class="n">Estado</th></tr></thead><tbody><tr><td class="">PRES-2026-002</td><td class="">MOREL®</td><td class="">Internacionalización Web y Catálogo Digi</td><td class="n">5.000,00 €</td><td class="n">firmado</td></tr></tbody></table></div><h2 style="margin-top:18px">Comisiones</h2><div class="tabla"><table><thead><tr><th class="">Comercial</th><th class="n">Ya cobrables</th><th class="n">Pendientes de que pague el cliente</th></tr></thead><tbody><tr><td class="">Ari</td><td class="n">600,00 €</td><td class="n">450,00 €</td></tr></tbody></table></div></section></main></body></html>

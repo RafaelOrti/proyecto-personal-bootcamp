@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Empresa · herramienta</title>
+<style>
+:root { --fondo:#f4f6fa; --tarjeta:#fff; --texto:#1b2230; --suave:#5d6678; --borde:#e2e6ee; --acento:#1f4fd1; --acento-suave:#e8eefc;
+        --ok:#1a7f37; --ok-suave:#e6f4ea; --mal:#c62828; --mal-suave:#fdecec; --aviso:#a35f00; --aviso-suave:#fff4e0; --codigo:#f7f8fb; }
+@media (prefers-color-scheme: dark) { :root { --fondo:#10141b; --tarjeta:#181d27; --texto:#e6e9ef; --suave:#98a1b3; --borde:#283042; --acento:#7097ff; --acento-suave:#1d2a4a;
+        --ok:#4cc26b; --ok-suave:#15301f; --mal:#ff6b6b; --mal-suave:#3a1b1d; --aviso:#f0a940; --aviso-suave:#3a2a12; --codigo:#121721; } }
+* { box-sizing:border-box; }
+body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--fondo); color:var(--texto); }
+header { background:var(--tarjeta); border-bottom:1px solid var(--borde); padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; position:sticky; top:0; z-index:5; }
+header h1 { font-size:17px; margin:0; } header .quien { color:var(--suave); font-size:13px; }
+nav { display:flex; gap:4px; margin-left:auto; flex-wrap:wrap; }
+nav button { border:0; background:transparent; color:var(--suave); padding:7px 12px; border-radius:7px; font:inherit; cursor:pointer; }
+nav button.activo { background:var(--acento-suave); color:var(--acento); font-weight:600; }
+main { max-width:1280px; margin:0 auto; padding:20px 16px 60px; }
+.oculto { display:none !important; }
+.tarjeta { background:var(--tarjeta); border:1px solid var(--borde); border-radius:10px; padding:16px; }
+h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--suave); margin:0 0 12px; }
+label { display:block; font-size:12.5px; color:var(--suave); margin:12px 0 4px; }
+select, input[type=text], input[type=number], textarea { width:100%; padding:8px 10px; border:1px solid var(--borde); border-radius:7px; background:var(--fondo); color:var(--texto); font:inherit; }
+textarea { font:12.5px/1.4 ui-monospace,Menlo,Consolas,monospace; min-height:220px; }
+.check { display:flex; gap:8px; align-items:flex-start; margin-top:12px; color:var(--texto); font-size:13.5px; cursor:pointer; }
+.check input { margin-top:3px; }
+.boton { margin-top:16px; width:100%; padding:10px; border:0; border-radius:8px; background:var(--acento); color:#fff; font:600 14px system-ui,sans-serif; cursor:pointer; }
+.boton:disabled { opacity:.55; cursor:wait; }
+.nota { color:var(--suave); font-size:12.5px; margin:10px 0 0; }
+.sim { display:grid; grid-template-columns:320px 1fr; gap:18px; align-items:start; }
+.sim aside { position:sticky; top:78px; }
+@media (max-width:860px) { .sim { grid-template-columns:1fr; } .sim aside { position:static; } }
+.sim > *, .grupos > * { min-width:0; } summary, .quien, .paso p { overflow-wrap:anywhere; }
+.linea { display:flex; flex-direction:column; gap:10px; }
+.vacio { color:var(--suave); text-align:center; padding:60px 20px; }
+.paso { background:var(--tarjeta); border:1px solid var(--borde); border-left:4px solid var(--acento); border-radius:10px; padding:12px 14px; }
+.paso.bloqueo { border-left-color:var(--aviso); } .paso.fallo { border-left-color:var(--mal); background:var(--mal-suave); }
+.paso .cab { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:baseline; }
+.paso .titulo { font-weight:600; font-size:14.5px; }
+.chip { font-size:11.5px; padding:2px 8px; border-radius:20px; background:var(--acento-suave); color:var(--acento); white-space:nowrap; }
+.chip.Operaciones { background:var(--ok-suave); color:var(--ok); } .chip.Dirección { background:var(--aviso-suave); color:var(--aviso); }
+.chip.Gestoría, .chip.Todos { background:var(--codigo); color:var(--suave); border:1px solid var(--borde); }
+.quien { color:var(--suave); font-size:12.5px; }
+.paso p { margin:6px 0 0; color:var(--suave); }
+.datos { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.datos span { background:var(--codigo); border:1px solid var(--borde); border-radius:6px; padding:3px 8px; font-size:12.5px; }
+.datos b { font-variant-numeric:tabular-nums; }
+.docs { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.docs a { font-size:12.5px; color:var(--acento); text-decoration:none; border:1px solid var(--borde); border-radius:6px; padding:3px 8px; }
+.docs a:hover { background:var(--acento-suave); }
+details { margin-top:8px; } summary { cursor:pointer; color:var(--suave); font-size:12.5px; }
+pre { background:var(--codigo); border:1px solid var(--borde); border-radius:7px; padding:10px; overflow-x:auto; font:12px/1.45 ui-monospace,Menlo,Consolas,monospace; white-space:pre-wrap; margin:6px 0 0; }
+.tiempo { display:flex; align-items:center; gap:10px; color:var(--suave); font-size:12.5px; margin:8px 0 2px; }
+.tiempo::before, .tiempo::after { content:""; flex:1; border-top:1px dashed var(--borde); }
+.bloqueado { color:var(--aviso); font-weight:600; font-size:12px; }
+.resumen { display:flex; flex-direction:column; gap:14px; margin-top:8px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+.kpi { background:var(--fondo); border:1px solid var(--borde); border-radius:9px; padding:10px 12px; }
+.kpi span { color:var(--suave); font-size:12px; } .kpi b { display:block; font-size:19px; margin-top:2px; font-variant-numeric:tabular-nums; }
+table { width:100%; border-collapse:collapse; font-size:13px; } th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--borde); }
+th { color:var(--suave); font-weight:600; font-size:12px; } td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tabla { overflow-x:auto; }
+.flujo { display:flex; flex-direction:column; gap:6px; }
+.flujo .fila { display:grid; grid-template-columns:190px 1fr 110px; gap:10px; align-items:center; font-size:13px; }
+.flujo .barra { height:16px; background:var(--codigo); border-radius:4px; overflow:hidden; }
+.flujo .barra i { display:block; height:100%; border-radius:4px; }
+@media (max-width:600px) { .flujo .fila { grid-template-columns:1fr 90px; } .flujo .barra { grid-column:1 / -1; order:3; } }
+.ok { color:var(--ok); } .mal { color:var(--mal); }
+.grupos { display:grid; grid-template-columns:260px 1fr; gap:18px; align-items:start; }
+@media (max-width:860px) { .grupos { grid-template-columns:1fr; } }
+.lista button { display:block; width:100%; text-align:left; border:0; background:transparent; color:var(--texto); padding:6px 8px; border-radius:6px; font:inherit; cursor:pointer; }
+.lista button:hover, .lista button.activo { background:var(--acento-suave); color:var(--acento); }
+.lista h3 { font-size:12px; color:var(--suave); margin:14px 8px 4px; text-transform:uppercase; letter-spacing:.05em; }
+iframe { width:100%; height:calc(100vh - 120px); border:1px solid var(--borde); border-radius:10px; background:var(--tarjeta); }
+</style>
+</head>
+<body>
+<header>
+  <div><h1 id="empresa">Empresa</h1><div class="quien" id="quien"></div></div>
+  <nav>
+    <button data-tab="simulador" class="activo">Simulador</button>
+    <button data-tab="panel">Panel</button>
+    <button data-tab="comandos">Comandos</button>
+    <button data-tab="archivos">Archivos</button>
+  </nav>
+</header>
+<main>
+  <section id="simulador" class="sim">
+    <aside class="tarjeta">
+      <h2>Escenario</h2>
+      <form id="form-sim">
+        <label>Cliente</label>
+        <select name="pais"><option value="ES">España (IVA 21 %)</option><option value="DE">Alemania · UE (inversión del sujeto pasivo)</option><option value="US">Estados Unidos (sin IVA)</option></select>
+        <label>Quién trae el cliente</label>
+        <select name="comercial"><option value="Ari">Ari, socio comercial (30 % de comisión)</option><option value="Miguel">Miguel, jefe comercial (30 % de comisión)</option><option value="">Venta directa (sin comisión)</option></select>
+        <label>Horas estimadas · senior / middle</label>
+        <div style="display:flex;gap:8px"><input type="number" name="senior" value="50" min="1"><input type="number" name="middle" value="32" min="0"></div>
+        <label class="check"><input type="checkbox" name="rebaja"> El comercial rebaja el precio un 30 % (lo aprueba el CEO)</label>
+        <label class="check"><input type="checkbox" name="desvio"> El proyecto se desvía en horas (+45 %)</label>
+        <label class="check"><input type="checkbox" name="extra" checked> Incidencia con horas extra en mantenimiento</label>
+        <label>Cobro de la última factura</label>
+        <select name="cobro"><option value="puntual">Puntual</option><option value="tarde" selected>Tarde: recordatorios y llamada</option><option value="impago">Impago: corte del servicio</option></select>
+        <label>Fase de la empresa para el reparto</label>
+        <select name="fase"><option value="1">Fase 1: hasta 1.000 € cada uno</option><option value="2">Fase 2: hasta 1.500 € (CEO 1.000 €)</option><option value="3">Fase 3: hasta 2.000 € cada uno</option></select>
+        <button class="boton" id="simular">Simular el proyecto entero</button>
+        <p class="nota">Se monta una empresa temporal con las reglas de empresa.yaml. No toca los datos reales, no avisa por Cliq ni sube nada a Drive. Comprime todo en el mes actual para que veas el reparto con todo cobrado.</p>
+      </form>
+    </aside>
+    <div>
+      <div class="linea" id="linea"><div class="vacio tarjeta">Elige el escenario y pulsa «Simular». Verás cada paso con quién lo hace, los documentos que salen y, al final, cómo se reparte el dinero.</div></div>
+    </div>
+  </section>
+
+  <section id="panel" class="oculto"><iframe id="marco" title="Panel"></iframe></section>
+
+  <section id="comandos" class="oculto grupos">
+    <div class="tarjeta lista" id="lista-comandos"></div>
+    <div>
+      <form class="tarjeta" id="form-cmd"><div class="vacio">Elige un comando.</div></form>
+      <div id="res-cmd" style="margin-top:12px"></div>
+    </div>
+  </section>
+
+  <section id="archivos" class="oculto"><div class="tarjeta tabla" id="tabla-archivos"></div></section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const eur = x => { const [e, d] = Math.abs(x ?? 0).toFixed(2).split("."); return (x < 0 ? "-" : "") + e.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "," + d + " €"; };
+let INICIO = {};
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("activo", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("oculto", s.id !== b.dataset.tab));
+  if (b.dataset.tab === "panel") $("#marco").src = "/panel?" + Date.now();
+  if (b.dataset.tab === "archivos") cargarArchivos();
+});
+
+fetch("/api/inicio").then(r => r.json()).then(d => {
+  INICIO = d;
+  $("#empresa").textContent = d.empresa;
+  $("#quien").textContent = `${d.rol}${d.persona ? " · " + d.persona : ""} · fase ${d.fase} · datos en ${d.datos}`;
+  if (!d.puede_simular) { document.querySelector('[data-tab=simulador]').remove(); document.querySelector('[data-tab=panel]').click(); }
+});
+
+// --- simulador ---
+function docs(lista) { return lista?.length ? `<div class="docs">${lista.map(a => `<a href="${a.url}" target="_blank">📄 ${esc(a.nombre)}</a>`).join("")}</div>` : ""; }
+function pintarPaso(ev) {
+  if (ev.tipo === "tiempo") return `<div class="tiempo">${esc(ev.texto)}</div>`;
+  if (ev.tipo === "error") return `<div class="paso fallo"><div class="titulo">Error en la simulación</div><pre>${esc(ev.texto)}</pre></div>`;
+  const clase = !ev.ok ? "fallo" : ev.bloqueo ? "bloqueo" : "";
+  const datos = Object.entries(ev.datos || {}).map(([k, v]) => `<span>${esc(k)}: <b>${esc(v)}</b></span>`).join("");
+  const cuerpo = `<p>${esc(ev.explica)}</p>${datos ? `<div class="datos">${datos}</div>` : ""}${docs(ev.archivos)}
+    <details><summary>${esc(ev.comando)}</summary><pre>${esc(ev.salida || "(sin salida)")}</pre></details>`;
+  return `<div class="paso ${clase}"><div class="cab"><span class="chip ${esc(ev.area)}">${esc(ev.area)}</span>
+    <span class="titulo">${esc(ev.titulo)}</span><span class="quien">${esc(ev.quien)}</span>
+    ${ev.bloqueo && ev.ok ? '<span class="bloqueado">⛔ bloqueado por la herramienta, como debe</span>' : ""}
+    ${!ev.ok ? '<span class="mal">✗ no salió como se esperaba</span>' : ""}</div>
+    ${ev.plegado ? `<details><summary>Ver detalle</summary>${cuerpo}</details>` : cuerpo}</div>`;
+}
+
+function flujo(l) {
+  const comis = Object.values(l.comisiones || {}).reduce((a, b) => a + b, 0);
+  const sueldos = Object.values(l.sueldos || {}).reduce((a, b) => a + b, 0);
+  const filas = [["Cobrado a clientes", l.cobrado, "var(--acento)"], ["Comisiones", comis, "var(--aviso)"], ["Factura de la LLC (horas)", l.llc, "var(--aviso)"],
+                 ["Retribuciones", sueldos, "var(--ok)"], ["Impuesto de sociedades", l.impuesto, "var(--mal)"],
+                 [l.reservas >= 0 ? "Al fondo para reinvertir" : "Sale del fondo", Math.abs(l.reservas), l.reservas >= 0 ? "var(--suave)" : "var(--mal)"]];
+  const max = Math.max(...filas.map(f => f[1]), 1);
+  return `<div class="flujo">${filas.map(([t, v, c]) => `<div class="fila"><span>${t}</span><div class="barra"><i style="width:${v / max * 100}%;background:${c}"></i></div><b class="n" style="text-align:right">${eur(v)}</b></div>`).join("")}</div>`;
+}
+
+function pintarFin(ev) {
+  const l = ev.liquidaciones[ev.fase], fs = ev.facturas;
+  const facturado = fs.reduce((a, f) => a + f.base, 0), pendiente = fs.filter(f => !f.cobrada).reduce((a, f) => a + f.total, 0);
+  const pagos = l.pagos.map(p => `<tr><td>${esc(p.a)}</td><td>${esc(p.concepto)}</td><td class="n">${eur(p.importe)}</td></tr>`).join("");
+  const fases = [1, 2, 3].map(f => { const x = ev.liquidaciones[f]; const s = Object.values(x.sueldos).reduce((a, b) => a + b, 0);
+    return `<tr${f === ev.fase ? ' style="font-weight:600"' : ""}><td>Fase ${f}</td><td class="n">${eur(x.cobrado)}</td><td class="n">${eur(s)}</td><td class="n">${eur(x.impuesto)}</td><td class="n ${x.reservas < 0 ? "mal" : ""}">${eur(x.reservas)}</td></tr>`; }).join("");
+  const filasF = fs.map(f => `<tr><td>${esc(f.numero)}</td><td>${esc(f.concepto)}</td><td class="n">${eur(f.base)}</td><td class="n">${eur(f.iva)}</td><td class="n">${eur(f.total)}</td><td class="n">${f.comision ? eur(f.comision) : "—"}</td><td>${f.cobrada ? '<span class="ok">cobrada</span>' : '<span class="mal">pendiente</span>'}</td></tr>`).join("");
+  return `<div class="resumen">
+    <div class="tarjeta"><h2>Resultado del proyecto</h2><div class="kpis">
+      <div class="kpi"><span>Facturado (sin IVA)</span><b>${eur(facturado)}</b></div>
+      <div class="kpi"><span>Cobrado este mes</span><b>${eur(l.cobrado)}</b></div>
+      <div class="kpi"><span>Pendiente de cobro</span><b class="${pendiente ? "mal" : "ok"}">${eur(pendiente)}</b></div>
+      <div class="kpi"><span>Al fondo para reinvertir</span><b class="${l.reservas < 0 ? "mal" : "ok"}">${eur(l.reservas)}</b></div></div>
+      ${ev.panel ? `<div class="docs" style="margin-top:12px"><a href="${ev.panel}" target="_blank">Abrir el panel de administrador de esta simulación</a></div>` : ""}</div>
+    <div class="tarjeta"><h2>Reparto del dinero · fase ${ev.fase}</h2>${flujo(l)}</div>
+    <div class="tarjeta tabla"><h2>Transferencias aprobadas con dos llaves</h2><table><tr><th>A quién</th><th>Concepto</th><th class="n">Importe</th></tr>${pagos}</table>
+      <p class="nota">Preparada por ${esc(l.preparada_por)}. No hay dividendos: lo que sobra se queda en la cuenta de la SL como fondo para reinvertir donde decidáis.</p></div>
+    <div class="tarjeta tabla"><h2>El mismo mes en cada fase</h2><table><tr><th></th><th class="n">Cobrado</th><th class="n">Retribuciones</th><th class="n">Impuesto</th><th class="n">Al fondo</th></tr>${fases}</table>
+      <p class="nota">Nadie cobra más de 2.000 € al mes. Si un mes entra poco, se reparte lo que haya y el fondo no se toca.</p></div>
+    <div class="tarjeta tabla"><h2>Facturas</h2><table><tr><th>Número</th><th>Concepto</th><th class="n">Base</th><th class="n">IVA</th><th class="n">Total</th><th class="n">Comisión</th><th></th></tr>${filasF}</table></div>
+  </div>`;
+}
+
+$("#form-sim").onsubmit = async e => {
+  e.preventDefault();
+  const f = new FormData(e.target), op = Object.fromEntries(f.entries());
+  ["rebaja", "desvio", "extra"].forEach(k => op[k] = f.has(k));
+  const linea = $("#linea"), boton = $("#simular");
+  linea.innerHTML = '<div class="vacio tarjeta" id="espera">Montando la empresa temporal…</div>';
+  boton.disabled = true; boton.textContent = "Simulando…";
+  let n = 0;
+  try {
+    const r = await fetch("/api/simular", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(op)});
+    const lector = r.body.getReader(), dec = new TextDecoder(); let resto = "";
+    for (;;) {
+      const {value, done} = await lector.read(); if (done) break;
+      resto += dec.decode(value, {stream:true});
+      const lineas = resto.split("\n"); resto = lineas.pop();
+      for (const t of lineas) {
+        if (!t.trim()) continue;
+        const ev = JSON.parse(t); $("#espera")?.remove();
+        linea.insertAdjacentHTML("beforeend", ev.tipo === "fin" ? pintarFin(ev) : pintarPaso(ev));
+        if (ev.tipo === "paso") boton.textContent = `Simulando… paso ${++n}`;
+      }
+    }
+  } catch (err) { linea.insertAdjacentHTML("beforeend", pintarPaso({tipo:"error", texto:String(err)})); }
+  boton.disabled = false; boton.textContent = "Simular otra vez";
+};
+
+// --- comandos reales ---
+let COMANDOS = {};
+fetch("/api/comandos").then(r => r.json()).then(grupos => {
+  $("#lista-comandos").innerHTML = grupos.map(g => `<h3>${esc(g.grupo)}</h3>` + g.comandos.map(c => {
+    COMANDOS[c.nombre] = c; return `<button data-cmd="${c.nombre}" title="${esc(c.ayuda)}">${esc(c.nombre)}</button>`; }).join("")).join("");
+  document.querySelectorAll("[data-cmd]").forEach(b => b.onclick = () => {
+    document.querySelectorAll("[data-cmd]").forEach(x => x.classList.toggle("activo", x === b)); formulario(COMANDOS[b.dataset.cmd]); });
+});
+function formulario(c) {
+  const campos = c.campos.map(x => {
+    const nombre = `${esc(x.dest.replace(/_/g, " "))}${x.obligatorio ? " *" : ""}${x.ayuda ? ` · <span style="opacity:.8">${esc(x.ayuda)}</span>` : ""}`;
+    if (x.tipo === "si-no") return `<label class="check"><input type="checkbox" name="${x.dest}"> ${nombre}</label>`;
+    if (x.tipo === "yaml") return `<label>${nombre}</label><textarea name="${x.dest}">${esc(x.defecto)}</textarea>`;
+    return `<label>${nombre}</label><input type="${x.tipo === "numero" ? "number" : "text"}" step="any" name="${x.dest}" value="${esc(x.defecto)}" ${x.obligatorio ? "required" : ""}>`;
+  }).join("");
+  $("#form-cmd").innerHTML = `<h2>${esc(c.nombre)}</h2><p class="nota" style="margin-top:0">${esc(c.ayuda)}</p>${campos || '<p class="nota">No necesita datos.</p>'}
+    <button class="boton">Ejecutar sobre los datos reales</button>`;
+  $("#res-cmd").innerHTML = "";
+  $("#form-cmd").onsubmit = async e => {
+    e.preventDefault();
+    const f = new FormData(e.target), valores = {};
+    c.campos.forEach(x => valores[x.dest] = x.tipo === "si-no" ? f.has(x.dest) : f.get(x.dest));
+    const b = e.target.querySelector(".boton"); b.disabled = true; b.textContent = "Ejecutando…";
+    const r = await (await fetch("/api/comando", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({cmd:c.nombre, valores})})).json();
+    b.disabled = false; b.textContent = "Ejecutar sobre los datos reales";
+    $("#res-cmd").innerHTML = `<div class="paso ${r.codigo ? "fallo" : ""}"><div class="cab"><span class="titulo">${r.codigo ? "✗ No se ha hecho" : "✓ Hecho"}</span><span class="quien">${esc(r.linea || "")}</span></div>
+      ${docs(r.archivos)}<pre>${esc(r.salida || "(sin salida)")}</pre></div>`;
+  };
+}
+
+// --- archivos reales ---
+function cargarArchivos() {
+  fetch("/api/archivos").then(r => r.json()).then(fs => {
+    $("#tabla-archivos").innerHTML = fs.length ? `<table><tr><th>Carpeta</th><th>Documento</th><th>Fecha</th></tr>${fs.map(f =>
+      `<tr><td>${esc(f.carpeta)}</td><td><a href="${f.url}" target="_blank" style="color:var(--acento)">${esc(f.nombre)}</a></td><td>${esc(f.fecha)}</td></tr>`).join("")}</table>`
+      : '<div class="vacio">Todavía no hay documentos.</div>';
+  });
+}
+</script>
+</body>
+</html>

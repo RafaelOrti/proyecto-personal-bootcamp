@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Promotora que vende de noche · Dossier comercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #15181D; --p: #B4532A; --p2: #8A3B1C; --t1: #F2D8CA; --t2: #FBF1EB; --hi: #F0A47F;
+    --az: #2A4A75; --az2: #1D3557; --az-bg: #E3E9F1; --vd: #2E6B5B; --vd2: #1E3B34; --vd-bg: #DCE8E3;
+    --bg: #F5F4F1; --line: #DAD7D0; --muted: #5F646C; --ok: #2F7D4F; --ok-bg: #E2F1E7;
+    --dark-bg: radial-gradient(120% 80% at 85% 0%, #5A2A16 0%, #0F172A 58%, #0A0F1C 100%);
+    --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B4532A' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E");
+    --check-hi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F0A47F' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E"); }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2, h3, h4, .display { font-family: 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -0.015em; }
+  .mono { font-family: 'Spline Sans Mono', monospace; }
+
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 18mm 17mm 16mm; background: #fff; }
+  .page:last-child { page-break-after: auto; }
+  .page.soft { background: var(--bg); }
+  .page.dark { background: var(--dark-bg); color: #fff; }
+
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-weight: 600; margin-bottom: 8mm; }
+  .top .brand { display: flex; align-items: center; gap: 6px; color: var(--ink); letter-spacing: 0; text-transform: none; font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 10.5pt; }
+  .foot { position: absolute; left: 17mm; right: 17mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #9A978F; }
+  .dark .foot, .dark .top { color: rgba(255,255,255,.55); }
+  .dark .top .brand { color: #fff; }
+  .logo { width: 22px; height: 22px; flex: none; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--p); background: var(--t2); border: 1px solid var(--t1); padding: 4px 10px; border-radius: 99px; }
+  .eyebrow.az { color: var(--az2); background: var(--az-bg); border-color: #C6D2E2; }
+  .eyebrow.vd { color: var(--vd2); background: var(--vd-bg); border-color: #BFD4CB; }
+  .dark .eyebrow { color: var(--hi); background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.18); }
+  h2 { font-size: 25pt; line-height: 1.1; font-weight: 700; margin: 4mm 0 3mm; }
+  h2 em { font-style: normal; color: var(--p); }
+  h2 em.az { color: var(--az); }
+  h2 em.vd { color: var(--vd); }
+  .dark h2 em { color: var(--hi); }
+  .lead { font-size: 11.5pt; color: var(--muted); max-width: 168mm; }
+  .dark .lead { color: rgba(255,255,255,.74); }
+  h3 { font-size: 12.5pt; font-weight: 700; margin-bottom: 1.5mm; }
+  p { margin-bottom: 2mm; }
+  .muted { color: var(--muted); }
+  .small { font-size: 9pt; }
+
+  .browser { border-radius: 3mm; overflow: hidden; background: #fff; box-shadow: 0 20px 45px -18px rgba(21,24,29,.45), 0 0 0 .3mm var(--line); }
+  .browser .bar { height: 6.5mm; background: #ECEAE5; display: flex; align-items: center; gap: 1.6mm; padding: 0 3mm; border-bottom: .3mm solid var(--line); }
+  .browser .bar i { width: 2.2mm; height: 2.2mm; border-radius: 50%; background: #C9C5BC; display: block; }
+  .browser .bar span { margin-left: 3mm; font-size: 6.5pt; color: var(--muted); background: #fff; border-radius: 99px; padding: .4mm 4mm; }
+  .crop { overflow: hidden; position: relative; }
+  .crop img { display: block; width: 100%; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+  .card { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 5mm; }
+  .soft .card { box-shadow: 0 6px 18px -10px rgba(21,24,29,.2); }
+  .dark .card { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); }
+  .ico { width: 9mm; height: 9mm; border-radius: 2.4mm; background: var(--t2); color: var(--p); display: grid; place-items: center; margin-bottom: 3mm; }
+  .ico.az { background: var(--az-bg); color: var(--az); }
+  .ico.vd { background: var(--vd-bg); color: var(--vd); }
+  .ico svg { width: 5mm; height: 5mm; }
+  ul.check { list-style: none; }
+  ul.check li { position: relative; padding-left: 6mm; margin-bottom: 1.8mm; }
+  ul.check li::before { content: ''; position: absolute; left: 0; top: 1.2mm; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--t1) var(--check) center / 2.2mm no-repeat; }
+  .inv ul.check li::before, .dark ul.check li::before { background-color: rgba(255,255,255,.16); background-image: var(--check-hi); }
+  .feature { display: flex; gap: 3.5mm; margin-bottom: 4mm; }
+  .feature .n { flex: none; width: 7mm; height: 7mm; border-radius: 50%; background: var(--p); color: #fff; font-weight: 700; font-size: 9pt; display: grid; place-items: center; font-family: 'Plus Jakarta Sans'; }
+  .feature.az .n { background: var(--az); }
+  .feature.vd .n { background: var(--vd); }
+  .feature h3 { font-size: 11.2pt; margin-bottom: .6mm; }
+  .feature p { color: var(--muted); font-size: 9.4pt; margin: 0; }
+  .chip { display: inline-flex; align-items: center; gap: 1.5mm; font-size: 8pt; font-weight: 600; padding: .8mm 2.6mm; border-radius: 99px; }
+  .chip.t { background: var(--t1); color: var(--p2); }
+  .chip.b { background: var(--az-bg); color: var(--az2); }
+  .chip.v { background: var(--vd-bg); color: var(--vd2); }
+  .chip.g { background: var(--ok-bg); color: var(--ok); }
+  .chip.n { background: #ECEAE5; color: var(--ink); }
+  .caption { font-size: 8.3pt; color: var(--muted); margin-top: 2.5mm; line-height: 1.45; }
+  .caption b { color: var(--ink); font-weight: 600; }
+  .dark .caption { color: rgba(255,255,255,.6); }
+  .dark .caption b { color: #fff; }
+  .inv { background: var(--ink) !important; color: #fff; border-color: var(--ink) !important; }
+  .inv .muted, .inv p { color: rgba(255,255,255,.8); }
+  .price { white-space: nowrap; font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 26pt; letter-spacing: -.02em; line-height: 1; }
+  table.cmp { width: 100%; border-collapse: collapse; table-layout: fixed; background: #fff; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; font-size: 9.2pt; }
+  table.cmp th, table.cmp td { padding: 2.1mm 4mm; text-align: left; vertical-align: top; border-top: .3mm solid var(--line); }
+  table.cmp thead th { border-top: 0; background: var(--ink); color: #fff; font-size: 7.8pt; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+  table.cmp thead th:last-child { color: var(--hi); }
+  table.cmp td:first-child { font-weight: 600; }
+  table.cmp td.r, table.cmp th.r { text-align: right; }
+  table.cmp tr:nth-child(even) td { background: var(--bg); }
+  table.cmp tr.tot td { background: var(--t2); font-weight: 700; color: var(--p2); }
+
+  .fechas { display: flex; flex-direction: column; gap: 2.4mm; }
+  .fecha { display: block; background: #fff; border: .3mm solid var(--line); border-left: 1.4mm solid var(--vd); border-radius: 2mm; padding: 2.6mm 4mm; }
+  .fecha > b { display: block; font-family: 'Spline Sans Mono', monospace; font-size: 10.5pt; color: var(--vd2); margin-bottom: .6mm; }
+  .fecha span { font-size: 9.6pt; }
+
+  .tuberia { display: grid; grid-template-columns: 1fr 8mm 1fr 8mm 1fr; align-items: stretch; }
+  .tuberia .nodo { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 4mm; border-top: 1.4mm solid var(--p); }
+  .tuberia .nodo.vd { border-top-color: var(--vd); }
+  .tuberia .nodo.az { border-top-color: var(--az); }
+  .tuberia .nodo .k { font-size: 7.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .tuberia .nodo h4 { font-size: 14pt; margin: .6mm 0 1mm; }
+  .tuberia .nodo small { display: block; font-size: 8.6pt; color: var(--muted); line-height: 1.4; }
+  .tuberia .tubo { align-self: center; height: 1mm; background: repeating-linear-gradient(90deg, var(--p) 0 2.5mm, transparent 2.5mm 4mm); }
+
+  .momento { display: grid; grid-template-columns: 11mm 1fr; gap: 4mm; align-items: start; padding: 4mm 0; border-top: .3mm solid var(--line); }
+  .momento:first-child { border-top: 0; }
+  .momento .num { font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 22pt; line-height: 1; color: var(--p); }
+  .momento.vd .num { color: var(--vd); }
+  .momento.az .num { color: var(--az); }
+  .momento h3 { font-size: 12.5pt; margin-bottom: 1mm; }
+  .momento p { font-size: 9.6pt; color: var(--muted); margin: 0; }
+
+  .wa { background: #ECE5DD; border-radius: 3mm; padding: 3mm; font-size: 8.2pt; line-height: 1.4; }
+  .wa .msg { background: #fff; border-radius: 2mm; padding: 2.2mm 3mm; margin-bottom: 2.2mm; max-width: 88%; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+  .wa .msg.me { background: #DCF8C6; margin-left: auto; }
+  .wa .msg small { display: block; font-size: 7pt; color: #7A7A7A; margin-top: 1mm; }
+  .perfil { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 4.5mm; }
+  .perfil .tag { font-size: 7pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--p2); }
+  .perfil h3 { font-size: 11.5pt; margin: 1mm 0 2mm; }
+  .perfil dl { display: grid; grid-template-columns: 1fr auto; gap: 1mm 3mm; font-size: 8.8pt; }
+  .perfil dt { color: var(--muted); }
+  .perfil dd { font-weight: 600; text-align: right; }
+  .perfil .res { margin-top: 2.5mm; padding-top: 2.5mm; border-top: .3mm dashed var(--line); font-size: 9pt; }
+  .perfil .res b { color: var(--p2); }
+  .paso { display: grid; grid-template-columns: 9mm 1fr; gap: 3.5mm; margin-bottom: 4.2mm; }
+  .paso .n { width: 9mm; height: 9mm; border-radius: 50%; background: var(--p); color: #fff; display: grid; place-items: center; font-family: 'Plus Jakarta Sans'; font-weight: 700; }
+  .dark .paso .n { background: var(--hi); color: var(--ink); }
+  .paso h3 { font-size: 12pt; margin-bottom: .6mm; }
+  .paso p { font-size: 9.6pt; margin: 0; }
+  .dark .paso p { color: rgba(255,255,255,.75); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="lg" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#B4532A"/><path d="M9 31V17.5L19 10.5l10 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 31v-8h8v8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M33.5 7.2a4.6 4.6 0 1 1-5.4 5.9 3.6 3.6 0 0 0 5.4-5.9z" fill="#FFD9C4"/></symbol>
+</svg>
+
+<!-- ============================================================ 1. PORTADA -->
+<section class="page dark" style="padding-top: 22mm;">
+  <div style="margin-bottom: 14mm; display:flex; align-items:center; gap:10px;"><svg class="logo" style="width:34px;height:34px"><use href="#lg"/></svg><span class="display" style="font-size:18pt;font-weight:700">Promotora que vende de noche</span></div>
+  <span class="eyebrow">Para promotoras de obra nueva</span>
+  <h1 style="font-size: 31pt; line-height: 1.07; font-weight: 700; margin: 5mm 0 5mm; max-width: 178mm;">Cada lead atendido en un minuto, cada vivienda en 3D <span style="color:var(--hi)">y cada entrega cerrada con foto.</span></h1>
+  <p class="lead" style="font-size: 12pt; max-width: 162mm;">Un comercial con IA que contesta de noche y en diez idiomas, el CRM y la web de la promotora con el edificio en 3D, y la postventa de la LOE ordenada del acta de llaves al último día de garantía. Con el control antiblanqueo de cada compraventa de serie.</p>
+
+  <div style="position:absolute; left: 17mm; right: -20mm; bottom: 19mm; height: 124mm;">
+    <div class="browser" style="position:absolute; left: 0; top: 0; width: 158mm; background:#111;">
+      <div class="bar"><i></i><i></i><i></i><span>Cartera de promociones · Terraval Homes</span></div>
+      <div class="crop" style="height: 98.7mm"><img src="img/promora-cartera-3d.jpg" alt=""></div>
+    </div>
+    <div class="browser" style="position:absolute; left: 112mm; top: 62mm; width: 84mm;">
+      <div class="bar"><i></i><i></i><i></i><span>Zaguán · 23:40, fuera de horario</span></div>
+      <div class="crop" style="height: 52.5mm"><img src="img/zaguan-escena-2340.jpg" alt=""></div>
+    </div>
+  </div>
+  <div class="foot"><span>Comercial con IA 24/7 · CRM y web con visor 3D · Postventa LOE · Control AMLR</span><span>2027</span></div>
+</section>
+
+<!-- ============================================================ 2. EL RETO -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>01 · El día a día de la promotora</span></div>
+  <span class="eyebrow">Tres momentos de cada vivienda</span>
+  <h2>Atender, vender y entregar.<br><em>Tres momentos que deciden la venta y la marca.</em></h2>
+  <p class="lead">En una promotora con varias promociones en venta, el mismo equipo comercial atiende los leads, enseña la disponibilidad, firma reservas, controla los pagos a cuenta y acompaña al comprador hasta las llaves. Cada momento bien resuelto es una venta más y un comprador que recomienda.</p>
+
+  <div style="display:grid; grid-template-columns: 1.1fr .9fr; gap: 8mm; margin-top: 8mm; align-items: start;">
+    <div>
+      <div class="momento"><div class="num">1</div><div><h3>El lead que llega a las 23:40</h3><p>Idealista, Fotocasa, la web, WhatsApp y las agencias traen leads a cualquier hora. El comprador escribe a varias promotoras a la vez y <b>gana la que contesta primero</b>, en su idioma y con datos exactos.</p></div></div>
+      <div class="momento vd"><div class="num">2</div><div><h3>La venta, de la visita a la escritura</h3><p>Disponibilidad al día, reserva firmada en el momento, personalizaciones con precio y un plan de pagos a cuenta con su aval o seguro, como pide la Ley 38/1999. Todo en un sitio y a la vista de dirección.</p></div></div>
+      <div class="momento az"><div class="num">3</div><div><h3>La entrega y la postventa</h3><p>Repasos por gremio antes de llaves, acta firmada y, después, las incidencias del comprador dentro de las garantías de la LOE: <b>1, 3 y 10 años</b>. Es la parte del ciclo que más habla de la marca de una promotora.</p></div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap: 4mm;">
+      <div class="fechas">
+        <div class="fecha"><b>+21,36 %</b><span><b style="font-family:Inter;color:var(--ink)">Visados de obra nueva.</b> 72.056 viviendas en el primer semestre de 2026: más promociones en venta a la vez.</span></div>
+        <div class="fecha"><b>1 · 3 · 10 años</b><span><b style="font-family:Inter;color:var(--ink)">Garantías de la LOE.</b> Acabados, habitabilidad y estructura, contadas desde el acta de recepción.</span></div>
+        <div class="fecha"><b>10 jul 2027</b><span><b style="font-family:Inter;color:var(--ink)">Reglamento europeo antiblanqueo (AMLR).</b> Diligencia debida armonizada en cada compraventa y responsable de cumplimiento.</span></div>
+      </div>
+      <div class="card inv" style="padding: 5mm 6mm;">
+        <p class="small" style="text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--hi); margin-bottom: 1mm;">Lo que vale para la promotora</p>
+        <div class="price" style="font-size: 28pt">3.025 €/mes</div>
+        <p class="small" style="margin: 2mm 0 0">en una promotora tipo con dos promociones: 50 horas de primer contacto, 15 horas de postventa y una venta más al año. Desde el segundo año, una sola venta paga la cuota. El cálculo, en la página 11.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>2</span></div>
+</section>
+
+<!-- ============================================================ 3. LA SOLUCIÓN -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>02 · La solución</span></div>
+  <span class="eyebrow">Qué es Promotora que vende de noche</span>
+  <h2>Tres herramientas, un mismo comprador.<br><em>Del primer mensaje a la última garantía.</em></h2>
+  <p class="lead">El paquete une tres aplicaciones que comparten los datos de cada promoción: el lead que atiende Zaguán entra en Promora con su cualificación y su visita, la vivienda vendida pasa a Repasa con su comprador y su plano, y cada compraventa queda revisada para el Reglamento antiblanqueo.</p>
+
+  <div class="tuberia" style="margin: 6mm 0 6mm;">
+    <div class="nodo vd"><span class="k">Atender</span><h4>Zaguán</h4><small>Comercial virtual con IA: contesta cada lead en segundos, 24/7 y en 10 idiomas, cualifica, agenda la visita y pasa los calientes al comercial.</small></div>
+    <div class="tubo" style="background: repeating-linear-gradient(90deg, var(--vd) 0 2.5mm, transparent 2.5mm 4mm);"></div>
+    <div class="nodo"><span class="k">Vender</span><h4>Promora</h4><small>CRM y web de la promotora: visor 3D del edificio, embudo, reserva con firma, plan de pagos con aval, área del comprador y Cartera de dirección.</small></div>
+    <div class="tubo"></div>
+    <div class="nodo az"><span class="k">Entregar</span><h4>Repasa</h4><small>Postventa de vivienda nueva: pre-entrega en tablet, repasos por gremio, acta de llaves firmada, incidencias según la LOE y Libro del Edificio.</small></div>
+  </div>
+
+  <h3 style="font-size: 13pt; margin-bottom: 4mm;">Lo que se comparten entre ellas</h3>
+  <div class="grid2" style="gap: 5mm;">
+    <div class="card" style="background: var(--vd-bg); border-color: #BFD4CB;">
+      <span class="chip v">El lead atendido</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>Zaguán responde con el catálogo, los precios y los huecos reales de Promora</li>
+        <li>Escribe en la ficha la cualificación, la conversación y la puntuación</li>
+        <li>La visita queda en la agenda del comercial, con su confirmación</li>
+      </ul>
+    </div>
+    <div class="card" style="background: var(--t2); border-color: var(--t1);">
+      <span class="chip t">La vivienda vendida</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>Reserva, contrato y pagos a cuenta en la ficha del comprador</li>
+        <li>El área privada enseña su vivienda, sus pagos y las fotos de la obra</li>
+        <li>Cada pago registra su medio de cobro para el control antiblanqueo</li>
+      </ul>
+    </div>
+    <div class="card" style="background: var(--az-bg); border-color: #C6D2E2;">
+      <span class="chip b">La vivienda entregada</span>
+      <ul class="check small" style="margin-top:3mm">
+        <li>Repasa recibe comprador, vivienda y plano desde Promora</li>
+        <li>El comprador abre incidencias en su idioma, también por WhatsApp</li>
+        <li>El coste de postventa por promoción vuelve a dirección</li>
+      </ul>
+    </div>
+    <div class="card inv">
+      <span class="chip" style="background: rgba(255,255,255,.1); color:var(--hi)">Para todo el paquete</span>
+      <ul class="check small" style="margin-top:3mm; color: rgba(255,255,255,.88)">
+        <li>Control AMLR de cada compraventa con Diligens, de serie</li>
+        <li>Con su marca y su dominio; web en 5 idiomas y comercial IA en 10</li>
+        <li>Roles para dirección, comerciales, agencias, administración, postventa y gremios</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>3</span></div>
+</section>
+
+<!-- ============================================================ 4. ATENDER: ZAGUÁN -->
+<section class="page dark">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>03 · Atender</span></div>
+  <span class="eyebrow">Zaguán · comercial virtual con IA</span>
+  <h2>Un comprador de Oslo escribe a las 23:40.<br><em>La respuesta llega en noruego en un segundo.</em></h2>
+  <p class="lead">Zaguán atiende cada lead en cuanto llega, por WhatsApp, chat web, correo o voz. Responde con los datos reales de la promoción, cualifica como un buen comercial, agenda la visita en la agenda del equipo y deja el lead caliente en manos del comercial con el resumen.</p>
+
+  <div class="browser" style="margin-top: 5mm; background:#111;">
+    <div class="bar"><i></i><i></i><i></i><span>Zaguán · Escena de las 23:40 · lead de Idealista</span></div>
+    <div class="crop" style="height: 64mm"><img src="img/zaguan-escena-2340.jpg" alt="" style="margin-top:-2%"></div>
+  </div>
+  <p class="caption"><b>Demo de Terraval Homes.</b> Ingrid Solberg pregunta por un ático del Mirador de l'Albir. Zaguán responde en noruego en 1 segundo, aclara presupuesto, forma de pago y plazo, le da cita en el piso piloto el sábado y pasa el lead a la comercial con todo resumido.</p>
+
+  <div class="grid3" style="margin-top: 4mm; gap: 4mm;">
+    <div class="card"><h3 style="font-size:11pt">Solo datos reales</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">Precios, disponibilidad, calidades, plazos e impuestos salen del CRM en vivo. Cada respuesta guarda su fuente y un verificador comprueba cada cifra.</p></div>
+    <div class="card"><h3 style="font-size:11pt">Diez idiomas</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">Español, inglés, francés, alemán, italiano, neerlandés, sueco, noruego, ruso y polaco. Detecta el idioma por el texto y por el prefijo del teléfono.</p></div>
+    <div class="card"><h3 style="font-size:11pt">Seguimiento con tacto</h3><p class="small" style="color:rgba(255,255,255,.75); margin:0">A las 24 horas, 3 días y 7 días, con el tono que elija la promotora y siempre en horario razonable. Se para en cuanto el comprador contesta.</p></div>
+  </div>
+  <div class="grid2" style="margin-top: 4mm; gap: 5mm;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Conversación con la fuente de cada dato</span></div><div class="crop" style="height: 31mm"><img src="img/zaguan-conversacion-fuentes.jpg" alt="" style="margin-top:-4%"></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Panel de retorno · lo que Zaguán devuelve</span></div><div class="crop" style="height: 31mm"><img src="img/zaguan-retorno.jpg" alt="" style="margin-top:-4%"></div></div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>4</span></div>
+</section>
+
+<!-- ============================================================ 5. VENDER: WEB Y VISOR 3D -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>04 · Vender</span></div>
+  <span class="eyebrow">Promora · web de la promotora con visor 3D</span>
+  <h2>El comprador gira el edificio<br><em>y ve cada vivienda en su color real.</em></h2>
+  <p class="lead">La web pública de la promotora, con su marca y su dominio, en cinco idiomas. Cada promoción tiene su edificio en 3D con las viviendas coloreadas según su estado: libre, reservada o vendida. Un clic en una vivienda abre su plano, su precio y la cita.</p>
+
+  <div class="browser" style="margin: 6mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>viviendas.terravalhomes.es · Elige tu vivienda en el plano</span></div>
+    <div class="crop" style="height: 78mm"><img src="img/promora-visor-3d.jpg" alt="" style="margin-top:-3%"></div>
+  </div>
+  <p class="caption"><b>Disponibilidad al día, siempre.</b> La web lee el mismo estado que el CRM: la vivienda que se reserva en la caseta cambia de color en la web en ese momento.</p>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 7mm; margin-top: 5mm; align-items: start;">
+    <div>
+      <div class="feature"><div class="n">1</div><div><h3>Recorrido 3D de la vivienda amueblada</h3><p>Por estancias, con calculadora de hipoteca y viviendas parecidas. En el móvil va fluido y, si el dispositivo no admite 3D, enseña el plano.</p></div></div>
+      <div class="feature"><div class="n">2</div><div><h3>Cita con huecos reales</h3><p>Caseta, piso piloto o videollamada, con confirmación por correo y recordatorio por WhatsApp.</p></div></div>
+      <div class="feature"><div class="n">3</div><div><h3>Dossier a cambio del contacto</h3><p>Planos, precios y calidades en PDF; el lead entra en el CRM con lo que ha mirado.</p></div></div>
+      <div class="feature"><div class="n">4</div><div><h3>Preparada para buscadores</h3><p>Páginas en español, inglés, francés, alemán e italiano, con datos estructurados.</p></div></div>
+    </div>
+    <div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Penthouse S-4A · recorrido 3D en alemán</span></div><div class="crop" style="height: 50mm"><img src="img/promora-recorrido-3d-de.jpg" alt=""></div></div>
+      <p class="caption">El comprador alemán recorre el ático amueblado en su idioma y pide la visita desde la misma ficha.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>5</span></div>
+</section>
+
+<!-- ============================================================ 6. VENDER: CRM -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>05 · Vender</span></div>
+  <span class="eyebrow">Promora · CRM comercial</span>
+  <h2>Todos los leads en un sitio.<br><em>La reserva, firmada en la tablet.</em></h2>
+  <p class="lead">Formulario, Idealista, Fotocasa, agencias, llamadas, ferias y chat entran en una sola bandeja, sin duplicados. El reparto va por idioma, carga y turno, y el embudo llega hasta la escritura con la reserva, las personalizaciones y los pagos a cuenta.</p>
+
+  <div class="browser" style="margin: 6mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>Ficha del comprador · reserva y plan de pagos</span></div>
+    <div class="crop" style="height: 70mm"><img src="img/promora-reserva-pagos.jpg" alt="" style="margin-top:-2%"></div>
+  </div>
+  <p class="caption"><b>Plan de pagos con su garantía.</b> Entregas a cuenta, IVA, cuenta especial y aval o seguro de caución: el CRM avisa antes de que lo cobrado supere lo garantizado.</p>
+
+  <div class="grid3" style="margin-top: 5mm; gap: 4mm;">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M6 12h12M10 18h4"/></svg></div><h3 style="font-size:11pt">Embudo hasta la escritura</h3><p class="small muted" style="margin:0">Lead, contactado, visita, reserva, contrato privado y escritura, con puntuación, plazo de primer contacto y tareas.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-1 6-6 9-6s2 4 7 2"/><path d="M14 4l6 6"/></svg></div><h3 style="font-size:11pt">Reserva con firma</h3><p class="small muted" style="margin:0">Bloqueo con caducidad, señal y documento en el idioma del comprador, firmado en la tablet o el móvil con certificado de evidencias.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3 style="font-size:11pt">Área del comprador</h3><p class="small muted" style="margin:0">Su vivienda, el camino hasta las llaves, pagos, personalizaciones con precio, documentos y fotos de la obra en su idioma.</p></div>
+  </div>
+  <div class="grid2" style="margin-top: 4mm; gap: 5mm;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Embudo por promoción</span></div><div class="crop" style="height: 30mm"><img src="img/promora-embudo.jpg" alt="" style="margin-top:-3%"></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Make it yours · personalización en inglés</span></div><div class="crop" style="height: 30mm"><img src="img/promora-area-comprador-en.jpg" alt="" style="margin-top:-2%"></div></div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>6</span></div>
+</section>
+
+<!-- ============================================================ 7. DIRECCIÓN: CARTERA 3D Y AMLR -->
+<section class="page dark">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>06 · Dirigir</span></div>
+  <span class="eyebrow">Cartera de dirección · control antiblanqueo</span>
+  <h2>Todas las promociones en una pantalla<br><em>y cada compraventa revisada.</em></h2>
+  <p class="lead">La Cartera enseña las promociones en 3D, lo vendido y las reservas de cada mes, y lo que Zaguán atendió anoche. Cada compraventa pasa sola por el control del Reglamento antiblanqueo con Diligens.</p>
+
+  <div class="browser" style="margin-top: 5mm; background:#111;">
+    <div class="bar"><i></i><i></i><i></i><span>Promora · Cartera · Esta noche, con Zaguán</span></div>
+    <div class="crop" style="height: 82mm"><img src="img/promora-cartera-3d.jpg" alt="" style="margin-top:-2%"></div>
+  </div>
+  <p class="caption"><b>Demo de Terraval Homes:</b> cuatro promociones en Madrid y la Comunitat Valenciana, 75 de 168 viviendas vendidas y más de 26 millones en ventas. A la derecha, James Whitaker, de Londres: atendido en inglés a las 23:40 en 60 segundos y con videollamada el sábado.</p>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 5mm; align-items: start;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Diligens · compraventa revisada (AMLR)</span></div><div class="crop" style="height: 52mm"><img src="img/diligens-amlr-compraventa.jpg" alt=""></div></div>
+    <div>
+      <h3 style="color:#fff; font-size:12pt">El Reglamento europeo, hecho</h3>
+      <ul class="check small" style="margin-top:2mm; color: rgba(255,255,255,.85)">
+        <li>Cuenta atrás al 10 de julio de 2027 con las obligaciones y su estado</li>
+        <li>Designación del responsable de cumplimiento con su acta</li>
+        <li>Autoevaluación de riesgo y manual con los nombres de la promotora</li>
+        <li>Cada compraventa en verde, ámbar o rojo con su motivo: efectivo, país, sociedad interpuesta</li>
+        <li>El responsable la cierra o abre el examen especial con un clic</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>7</span></div>
+</section>
+
+<!-- ============================================================ 8. ENTREGAR: REPASA -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>07 · Entregar</span></div>
+  <span class="eyebrow az">Repasa · postventa de vivienda nueva</span>
+  <h2>El comprador toca el plano donde gotea.<br><em class="az">El gremio lo cierra con la foto del arreglo.</em></h2>
+  <p class="lead">Repasa ordena la postventa desde la última repasada antes de llaves hasta el último día de garantía: inspección en tablet, repasos por gremio, acta de entrega firmada, incidencias clasificadas según la LOE y Libro del Edificio digital.</p>
+
+  <div class="grid2" style="margin-top: 6mm; gap: 5mm;">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Pre-entrega en tablet · defecto sobre el plano</span></div><div class="crop" style="height: 52mm"><img src="img/repasa-inspeccion-tablet.jpg" alt=""></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>Portal del comprador · en francés</span></div><div class="crop" style="height: 52mm"><img src="img/repasa-portal-comprador-fr.jpg" alt=""></div></div>
+  </div>
+
+  <div class="grid2" style="margin-top: 5mm; gap: 8mm;">
+    <div>
+      <div class="feature az"><div class="n">1</div><div><h3>Pre-entrega y repasos por gremio</h3><p>Checklist por estancia, defecto marcado en el plano con foto y lista por gremio con plazo. El gremio lo cierra desde el móvil y el técnico lo da por bueno.</p></div></div>
+      <div class="feature az"><div class="n">2</div><div><h3>Acta de entrega de llaves firmada</h3><p>Contadores, llaves, manuales y repasos pendientes como reservas. Firma en la tablet con cadena de evidencias y PDF en el idioma del comprador.</p></div></div>
+      <div class="feature az"><div class="n">3</div><div><h3>Incidencias según la LOE</h3><p>Clasificación automática por garantía (1, 3 o 10 años desde el acta de recepción), prioridad, gremio con plazo, cita con el comprador y avisos en su idioma.</p></div></div>
+    </div>
+    <div>
+      <div class="feature az"><div class="n">4</div><div><h3>Por WhatsApp con Zaguán</h3><p>El asistente reconoce al comprador por su teléfono y abre la incidencia. El comprador sigue su estado y valora el arreglo.</p></div></div>
+      <div class="feature az"><div class="n">5</div><div><h3>Libro del Edificio digital</h3><p>Archivo jurídico y técnico, garantías, instrucciones, mantenimiento a 30 años y acta de entrega del Libro firmada con la comunidad.</p></div></div>
+      <div class="feature az"><div class="n">6</div><div><h3>Coste de postventa a la vista</h3><p>Por promoción, por vivienda y sobre el PEM; plazos y valoración de cada gremio, en PDF y CSV.</p></div></div>
+    </div>
+  </div>
+  <div class="browser" style="margin-top: 2mm;"><div class="bar"><i></i><i></i><i></i><span>Incidencia clasificada en garantía LOE</span></div><div class="crop" style="height: 27mm"><img src="img/repasa-incidencia-loe.jpg" alt="" style="margin-top:-3%"></div></div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>8</span></div>
+</section>
+
+<!-- ============================================================ 9. SUELO IA (MÓDULO) -->
+<section class="page soft">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>08 · Módulo Suelo IA</span></div>
+  <span class="eyebrow vd">Para el director de suelo · módulo opcional</span>
+  <h2>Un círculo en el mapa y la IA dice<br><em class="vd">cuánto puede pagar por el solar.</em></h2>
+  <p class="lead">Suelo IA busca solares sobre el Catastro y el planeamiento, lee la ficha urbanística con IA citando cada parámetro, levanta en 3D el edificio que cabe y calcula por el método residual lo máximo que se puede pagar por el suelo. Con un clic, la parcela pasa a ser una promoción de Promora.</p>
+
+  <div class="browser" style="margin: 6mm 0 3mm;">
+    <div class="bar"><i></i><i></i><i></i><span>Suelo IA · volumen 3D y viabilidad</span></div>
+    <div class="crop" style="height: 74mm"><img src="img/suelo-volumen-viabilidad.jpg" alt="" style="margin-top:-2%"></div>
+  </div>
+  <p class="caption"><b>En la demo:</b> un solar de Paterna, cinco plantas, cuarenta viviendas y un margen del 18 %: el valor máximo del suelo sale en pantalla frente al precio que pide el vendedor.</p>
+
+  <div class="grid3" style="margin-top: 5mm; gap: 4mm;">
+    <div class="card"><div class="ico vd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3 style="font-size:11pt">Búsqueda en el mapa</h3><p class="small muted" style="margin:0">Por círculo, polígono o referencia catastral; salen los solares que de verdad se pueden comprar.</p></div>
+    <div class="card"><div class="ico vd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div><h3 style="font-size:11pt">Ficha leída y citada</h3><p class="small muted" style="margin:0">Edificabilidad, alturas y usos con la cita al documento de planeamiento de donde sale cada dato.</p></div>
+    <div class="card"><div class="ico vd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9l8-5 8 5v10"/><path d="M4 19h16"/></svg></div><h3 style="font-size:11pt">Viabilidad y comparativa</h3><p class="small muted" style="margin:0">Método residual con sensibilidades, comparativa de 2-3 solares y coste de construcción real de obra.</p></div>
+  </div>
+  <div class="card inv" style="margin-top: 5mm; display:grid; grid-template-columns: 1.3fr 1fr; gap: 6mm; align-items:center; padding: 4.5mm 6mm;">
+    <p class="small" style="margin:0">Estudiar un solar a la manera clásica son días de arquitecto y economista. Con Suelo IA, el primer estudio está en un minuto y el equipo dedica su tiempo a los solares que merecen la pena.</p>
+    <div><p class="small" style="margin:0; color: var(--hi)">Sobre el paquete</p><div class="price" style="font-size:14pt">+5.000-8.000 € + 150 €/mes</div></div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>9</span></div>
+</section>
+
+<!-- ============================================================ 10. CÓMO FUNCIONA -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>09 · Cómo funciona</span></div>
+  <span class="eyebrow">Implantación</span>
+  <h2>Partimos de lo que ya tiene:<br><em>su Excel de comercialización y sus planos.</em></h2>
+  <p class="lead">La implantación carga las promociones que la promotora ya tiene y deja las tres herramientas trabajando con su marca, su equipo y sus condiciones de venta. Una promotora con dos o tres promociones está en marcha en una o dos semanas, con la formación del equipo.</p>
+
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 8mm;">
+    <div>
+      <div class="paso"><div class="n">1</div><div><h3>Marca y dominio</h3><p class="muted">Logotipo, colores, lema y datos legales, y la web publicada en su dominio o en «viviendas.» con certificado.</p></div></div>
+      <div class="paso"><div class="n">2</div><div><h3>Promociones y viviendas</h3><p class="muted">Importación desde su Excel de comercialización: plantas, letras, superficies y precios. Un día por promoción.</p></div></div>
+      <div class="paso"><div class="n">3</div><div><h3>El edificio en 3D</h3><p class="muted">Por parámetros (bloque, en L o casas en hilera) o con el modelo del arquitecto: 2-4 horas por promoción.</p></div></div>
+      <div class="paso"><div class="n">4</div><div><h3>Zaguán con sus condiciones</h3><p class="muted">Catálogo, forma de pago, impuestos, plantillas de WhatsApp, tono y horario del equipo.</p></div></div>
+      <div class="paso"><div class="n">5</div><div><h3>Postventa y cumplimiento</h3><p class="muted">Gremios por promoción, catálogo de defectos, plantilla del acta y puesta en marcha del control AMLR con el responsable designado.</p></div></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap: 5mm;">
+      <div class="card">
+        <h3>Se conecta con lo que ya usa</h3>
+        <ul class="check small" style="margin-top: 2mm;">
+          <li>Buzón de Idealista y Fotocasa y claves de API para las agencias colaboradoras</li>
+          <li>Zaguán y Repasa trabajan también sobre Inmovilla, Witei, Sooprema u otro CRM</li>
+          <li>Novedades y estado de la obra desde nuestras apps de obra (Obradoc y Obrafy)</li>
+          <li>WhatsApp de empresa, correo y videollamada</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>IA que trabaja con fuentes</h3>
+        <ul class="check small" style="margin-top: 2mm;">
+          <li>Cada cifra que da Zaguán sale del CRM y queda guardada con su fuente</li>
+          <li>Avisa de que es una IA y pasa a una persona cuando el comprador lo pide</li>
+          <li>Baja y supresión de datos con una palabra, en 10 idiomas</li>
+          <li>Registro de cada conversación para dirección</li>
+        </ul>
+      </div>
+      <div class="card inv">
+        <h3 style="color:#fff">Y en el idioma de cada comprador</h3>
+        <p class="small" style="margin:0">Web, área privada, documentos de reserva, actas y portal de postventa en español, inglés, francés, alemán e italiano. Zaguán conversa además en neerlandés, sueco, noruego, ruso y polaco.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>10</span></div>
+</section>
+
+<!-- ============================================================ 11. RETORNO -->
+<section class="page">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>10 · Retorno</span></div>
+  <span class="eyebrow">El retorno, cuenta a cuenta</span>
+  <h2>Más visitas y ventas que no se enfrían.<br><em>Unos 3.025 € al mes.</em></h2>
+  <p class="lead">Promotora tipo: dos promociones, 300 leads al mes y la hora de comercial a 35 €. La venta extra se valora por lo bajo, como la comisión del 3 % de una agencia sobre 300.000 €. El panel de Zaguán lo recalcula cada mes.</p>
+  <table class="cmp" style="margin-top: 4mm;">
+    <colgroup><col style="width: 44%"><col style="width: 36%"><col style="width: 20%"></colgroup>
+    <thead><tr><th>Partida</th><th>Cálculo</th><th class="r">Al mes</th></tr></thead>
+    <tbody>
+      <tr><td>Primer contacto que hace Zaguán</td><td>300 leads × 10 min = 50 h × 35 €</td><td class="r">1.750 €</td></tr>
+      <tr><td>Gestión de postventa que ordena Repasa</td><td>15 h × 35 €</td><td class="r">525 €</td></tr>
+      <tr><td>Una venta más al año</td><td>3 % de 300.000 € = 9.000 € / 12</td><td class="r">750 €</td></tr>
+      <tr class="tot"><td>Total</td><td>al año: 36.300 €</td><td class="r">3.025 €</td></tr>
+    </tbody>
+  </table>
+  <div class="card inv" style="margin-top: 4mm; display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; padding: 3.5mm 5mm;">
+    <div><p class="small" style="margin:0">Primer año (2 promociones)</p><div class="price" style="font-size:16pt">16.600-23.000 €</div></div>
+    <div><p class="small" style="margin:0">Se paga en</p><div class="price" style="font-size:16pt; color: var(--hi)">6-8 meses</div></div>
+    <div><p class="small" style="margin:0">Cuota desde el 2.º año</p><div class="price" style="font-size:16pt">6.600-9.000 €</div></div>
+  </div>
+  <div class="grid2" style="margin-top: 3mm; gap: 4mm;">
+    <div class="card" style="padding: 3.5mm 4.5mm;"><p class="small" style="margin:0"><b>Primera respuesta:</b> en la demo pasa de 232 minutos de media a menos de un minuto, también de noche y en fin de semana.</p></div>
+    <div class="card" style="padding: 3.5mm 4.5mm;"><p class="small" style="margin:0"><b>Disponibilidad exacta:</b> web, CRM y Zaguán leen el mismo estado de cada vivienda, al momento.</p></div>
+  </div>
+  <h3 style="margin: 3mm 0 2mm; font-size: 12.5pt;">Tres perfiles tipo <span class="muted" style="font: 500 9pt Inter">(perfiles orientativos, no son clientes)</span></h3>
+  <div class="grid3" style="gap: 4mm;">
+    <div class="perfil"><span class="tag">Perfil A</span><h3>Local, 2 promociones</h3>
+      <dl><dt>Viviendas en venta</dt><dd>80</dd><dt>Leads/mes</dt><dd>300</dd><dt>Postventa/mes</dt><dd>15 h</dd><dt>Ventas más al año</dt><dd>1</dd></dl>
+      <div class="res">Ahorro: <b>3.025 €/mes</b><br>Inversión: 12.000 € + 650<div class="res">Ahorro: <b>3.025 €/mes</b><br>Inversión: 12.000 € + 650 €/mes</div>nbsp;€/mes</div></div>
+    <div class="perfil"><span class="tag">Perfil B</span><h3>Regional, 4 promociones</h3>
+      <dl><dt>Viviendas en venta</dt><dd>170</dd><dt>Leads/mes</dt><dd>400</dd><dt>Postventa/mes</dt><dd>25 h</dd><dt>Ventas más al año</dt><dd>2</dd></dl>
+      <div class="res">Ahorro: <b>4.708 €/mes</b><br>Inversión: 15.000 € + 830<div class="res">Ahorro: <b>4.708 €/mes</b><br>Inversión: 15.000 € + 830 €/mes</div>nbsp;€/mes</div></div>
+    <div class="perfil"><span class="tag">Perfil C</span><h3>Nacional, 8 promociones</h3>
+      <dl><dt>Viviendas en venta</dt><dd>400</dd><dt>Leads/mes</dt><dd>800</dd><dt>Postventa/mes</dt><dd>50 h</dd><dt>Ventas más al año</dt><dd>4</dd></dl>
+      <div class="res">Ahorro: <b>9.417 €/mes</b><br>Inversión: 21.000 € + 1.190<div class="res">Ahorro: <b>9.417 €/mes</b><br>Inversión: 21.000 € + 1.190 €/mes</div>nbsp;€/mes</div></div>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial</span><span>11</span></div>
+</section>
+
+<!-- ============================================================ 12. PRECIO Y CÓMO EMPEZAR -->
+<section class="page dark">
+  <div class="top"><span class="brand"><svg class="logo"><use href="#lg"/></svg>Promotora</span><span>11 · Precio y cómo empezar</span></div>
+  <span class="eyebrow">Precio por promoción · base hasta 2 promociones</span>
+  <h2>Un proyecto, tres herramientas,<br><em>un precio que crece con su cartera.</em></h2>
+  <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; margin-top: 6mm;">
+    <div class="card"><p class="small" style="color:rgba(255,255,255,.6); margin-bottom:1mm">Implantación</p><div class="price" style="font-size:16pt">10.000-14.000 €</div></div>
+    <div class="card"><p class="small" style="color:rgba(255,255,255,.6); margin-bottom:1mm">Cuota</p><div class="price" style="font-size:16pt">550-750 €/mes</div></div>
+    <div class="card" style="border-color: var(--hi);"><p class="small" style="color:var(--hi); margin-bottom:1mm">Primer año</p><div class="price" style="font-size:16pt; color: var(--hi)">16.600-23.000 €</div></div>
+  </div>
+  <div class="card" style="margin-top: 4mm; display:grid; grid-template-columns: 1fr 1.25fr; gap: 6mm; align-items:center; padding: 4mm 5mm;">
+    <div><p class="small" style="color:rgba(255,255,255,.6); margin:0">Cada promoción adicional</p><div class="price" style="font-size:13pt">+1.500 € de alta y +90 €/mes</div></div>
+    <p class="small" style="margin:0; color: rgba(255,255,255,.8)">Ejemplo con cuatro promociones, como la demo: 15.000 € + 830 €/mes, <b style="color:#fff">24.960 € el primer año</b>. La promotora con más promociones paga más y lo ve claro en la propuesta.</p>
+  </div>
+  <div class="card" style="margin-top: 4mm;">
+    <h3 style="color:#fff; font-size:11.5pt">Incluye</h3>
+    <ul class="check small" style="margin-top:2mm; color: rgba(255,255,255,.85); columns: 2; column-gap: 8mm;">
+      <li>Zaguán con sus condiciones, su WhatsApp y su horario</li>
+      <li>Promora con su web, su dominio y el edificio 3D de cada promoción</li>
+      <li>Repasa con sus gremios, su acta y el Libro del Edificio</li>
+      <li>Control AMLR de cada compraventa con Diligens</li>
+      <li>Servidor, IA, mantenimiento, actualizaciones y soporte en la cuota</li>
+      <li>Módulo <b style="color:#fff">Suelo IA</b>, si lo quiere: +5.000-8.000 € + 150 €/mes</li>
+    </ul>
+  </div>
+  <p class="caption" style="margin-top: 2.5mm;"><b>Por separado:</b> Zaguán 10.200-13.200 € el primer año, Repasa 6.000-10.000 € + 250-450 €/mes y Promora 3.000-6.000 € + 150-300 €/mes. En paquete, las tres y el control antiblanqueo por bastante menos que la suma.</p>
+  <h3 style="color:#fff; margin: 3mm 0 2.5mm; font-size: 14pt;">Cómo empezar</h3>
+  <div class="grid2" style="gap: 1mm 8mm;">
+    <div class="paso"><div class="n">1</div><div><h3 style="color:#fff">Demo de 30 minutos</h3><p>Con Terraval Homes: la Cartera en 3D, el comprador de las 23:40 y la incidencia cerrada con foto, en directo.</p></div></div>
+    <div class="paso"><div class="n">2</div><div><h3 style="color:#fff">Su promoción en la demo</h3><p>Con su Excel de comercialización montamos una de sus promociones en 3D.</p></div></div>
+    <div class="paso"><div class="n">3</div><div><h3 style="color:#fff">Propuesta cerrada</h3><p>Precio fijo por promoción, alcance por herramienta y fecha de arranque.</p></div></div>
+    <div class="paso"><div class="n">4</div><div><h3 style="color:#fff">En marcha en 1-2 semanas</h3><p>Web publicada, Zaguán atendiendo de noche y el equipo formado.</p></div></div>
+  </div>
+  <div class="card" style="margin-top: 1mm; padding: 4mm 5mm; border-color: var(--hi); display:flex; gap: 5mm; align-items:center;">
+    <svg class="logo" style="width:34px;height:34px"><use href="#lg"/></svg>
+    <p style="margin:0; font-size: 11pt;">{{CONTACTO}}</p>
+  </div>
+  <div class="foot"><span>Promotora que vende de noche · Dossier comercial · Demo con datos de ejemplo de Terraval Homes (empresa ficticia)</span><span>12</span></div>
+</section>
+</body>
+</html>

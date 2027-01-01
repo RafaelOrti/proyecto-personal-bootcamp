@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Programa piloto · Codeintime</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #12212E; --p: #0E72B2; --p2: #0A5A8C; --l: #199AEB; --t1: #D6EAF7; --t2: #EEF6FC; --bg: #F5F8FB; --line: #D5DEE6; --muted: #5B6B78; --ok: #1F7A4D; --ok-bg: #E1F2E8;
+    --dark-bg: radial-gradient(120% 85% at 85% 0%, #0E72B2 0%, #0B3550 52%, #071D2C 100%);
+    --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E72B2' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E");
+    --check-hi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2399D3F7' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E"); }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2, h3, .display { font-family: Montserrat, Inter, sans-serif; letter-spacing: -0.015em; }
+
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; padding: 18mm 17mm 16mm; background: #fff; }
+  .page:last-child { page-break-after: auto; }
+  .page.soft { background: var(--bg); }
+  .page.dark { background: var(--dark-bg); color: #fff; }
+
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; font-weight: 600; margin-bottom: 9mm; }
+  .top .brand { display: flex; align-items: center; gap: 7px; color: var(--ink); letter-spacing: 0; text-transform: none; font-family: Montserrat; font-weight: 800; font-size: 10.5pt; }
+  .top .brand img { height: 20px; }
+  .foot { position: absolute; left: 17mm; right: 17mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #8A98A4; }
+  .dark .foot, .dark .top { color: rgba(255,255,255,.6); }
+  .dark .top .brand { color: #fff; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--p); background: var(--t2); border: 1px solid var(--t1); padding: 4px 10px; border-radius: 99px; }
+  .dark .eyebrow { color: #99D3F7; background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); }
+  h2 { font-size: 25pt; line-height: 1.12; font-weight: 800; margin: 4mm 0 3mm; }
+  h2 em { font-style: normal; color: var(--p); }
+  .dark h2 em { color: #99D3F7; }
+  .lead { font-size: 12pt; color: var(--muted); max-width: 165mm; }
+  .dark .lead { color: rgba(255,255,255,.78); }
+  h3 { font-size: 12.5pt; font-weight: 700; margin-bottom: 1.5mm; }
+  p { margin-bottom: 2mm; }
+  .muted { color: var(--muted); }
+  .small { font-size: 9pt; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+  .card { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 5mm; }
+  .soft .card { box-shadow: 0 6px 18px -10px rgba(18,33,46,.22); }
+  .dark .card { background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.16); }
+  .card.hl { border: .5mm solid var(--p); }
+  ul.check { list-style: none; }
+  ul.check li { position: relative; padding-left: 6mm; margin-bottom: 2mm; }
+  ul.check li::before { content: ''; position: absolute; left: 0; top: 1.3mm; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--t1) var(--check) center / 2.2mm no-repeat; }
+  .dark ul.check li::before { background-color: rgba(255,255,255,.16); background-image: var(--check-hi); }
+  .big { font-family: Montserrat; font-weight: 800; font-size: 30pt; line-height: 1; color: var(--p); }
+  .dark .big { color: #fff; }
+  .label { font-size: 8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 2mm; }
+  .dark .label { color: rgba(255,255,255,.6); }
+
+  /* Portada */
+  .cover { display: flex; flex-direction: column; justify-content: space-between; height: 100%; }
+  .cover .logo-big { height: 16mm; }
+  .cover h1 { font-size: 46pt; line-height: 1.02; font-weight: 800; margin: 6mm 0 6mm; }
+  .cover h1 em { font-style: normal; color: #99D3F7; }
+  .cover .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+  .cover .stats .card { padding: 5mm; }
+  .cover .stats .big { font-size: 24pt; margin-bottom: 1.5mm; }
+
+  /* Trato */
+  .deal { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-radius: 4mm; overflow: hidden; border: .3mm solid var(--line); margin-top: 7mm; }
+  .deal > div { padding: 7mm 7mm 6mm; }
+  .deal .give { background: var(--p); color: #fff; }
+  .deal .give ul.check li::before { background-color: rgba(255,255,255,.18); background-image: var(--check-hi); }
+  .deal .get { background: #fff; }
+  .deal h3 { font-size: 14pt; margin-bottom: 4mm; }
+  .deal li { margin-bottom: 3mm !important; }
+  .deal li b { display: block; }
+  .deal li span { font-size: 9.4pt; opacity: .85; }
+
+  /* Productos */
+  .prod { display: grid; grid-template-columns: 44mm 1fr 52mm; gap: 5mm; align-items: start; padding: 3.4mm 0; border-bottom: .3mm solid var(--line); }
+  .prod:last-child { border-bottom: none; }
+  .prod h3 { font-size: 12pt; margin-bottom: .6mm; color: var(--p); }
+  .prod .who { font-size: 8.6pt; color: var(--muted); }
+  .prod p { font-size: 9.2pt; line-height: 1.42; margin: 0; }
+  .prod .metric { background: var(--t2); border-radius: 2.4mm; padding: 2.6mm 3.2mm; font-size: 8.8pt; }
+  .prod .metric b { display: block; font-size: 7.4pt; letter-spacing: .1em; text-transform: uppercase; color: var(--p); margin-bottom: .6mm; }
+
+  /* Calendario */
+  .tl { position: relative; margin-top: 8mm; padding-left: 12mm; }
+  .tl::before { content: ''; position: absolute; left: 4mm; top: 2mm; bottom: 2mm; width: .8mm; background: linear-gradient(var(--l), var(--p)); border-radius: 1mm; }
+  .tl .step { position: relative; margin-bottom: 7mm; }
+  .tl .step::before { content: ''; position: absolute; left: -10.2mm; top: 1mm; width: 5mm; height: 5mm; border-radius: 50%; background: #fff; border: 1.2mm solid var(--p); }
+  .tl .when { font-size: 8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--p); }
+  .tl h3 { margin: .6mm 0 1mm; }
+  .tl p { color: var(--muted); font-size: 9.8pt; margin: 0; max-width: 150mm; }
+
+  /* Plazas */
+  .seats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3.5mm; margin: 6mm 0 8mm; }
+  .seat { border-radius: 3mm; padding: 4mm 3mm; text-align: center; background: rgba(255,255,255,.08); border: .3mm solid rgba(255,255,255,.22); }
+  .seat .n { font-family: Montserrat; font-weight: 800; font-size: 20pt; color: #99D3F7; line-height: 1; margin-bottom: 2mm; }
+  .seat .t { font-size: 8.6pt; font-weight: 600; line-height: 1.3; }
+  .cta { background: #fff; color: var(--ink); border-radius: 4mm; padding: 7mm 8mm; display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: center; }
+  .cta h3 { font-size: 15pt; margin-bottom: 1.5mm; }
+  .cta .contact { text-align: right; font-size: 10pt; line-height: 1.6; }
+  .cta .contact b { color: var(--p); font-size: 11pt; }
+  .steps3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-bottom: 8mm; }
+  .steps3 .num { font-family: Montserrat; font-weight: 800; font-size: 13pt; color: #99D3F7; margin-bottom: 1mm; }
+  .steps3 p { font-size: 9.6pt; color: rgba(255,255,255,.8); margin: 0; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<section class="page dark">
+  <div class="cover">
+    <div>
+      <img class="logo-big" src="img/logo-blanco.png" alt="Codeintime">
+    </div>
+    <div>
+      <span class="eyebrow">Programa piloto 2027</span>
+      <h1>Sea uno de los <em>cinco primeros</em> casos de éxito.</h1>
+      <p class="lead">Implantamos en su empresa una de nuestras cinco soluciones a precio de amigo. A cambio, nos deja contar su historia con sus cifras reales: cuánto tiempo y cuánto dinero le ahorra desde el primer trimestre.</p>
+    </div>
+    <div class="stats">
+      <div class="card"><div class="big">50 %</div><div class="small">de la implantación, a cargo nuestro</div></div>
+      <div class="card"><div class="big">90 días</div><div class="small">de implantación y resultados medidos</div></div>
+      <div class="card"><div class="big">5 plazas</div><div class="small">una por solución, por orden de respuesta</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto</span><span>Arranque en abril de 2027</span></div>
+</section>
+
+<!-- 2 · El trato -->
+<section class="page">
+  <div class="top"><span class="brand"><img src="img/ct.png" alt="">Codeintime</span><span>El trato</span></div>
+  <span class="eyebrow">Una página, sin letra pequeña</span>
+  <h2>Usted estrena la solución.<br>Nosotros estrenamos <em>su caso</em>.</h2>
+  <p class="lead">Buscamos cinco empresas que quieran resolver ya un problema caro de su día a día y que, cuando lo vean resuelto, estén orgullosas de contarlo. El piloto es la implantación completa y definitiva: lo que se instala, se queda.</p>
+
+  <div class="deal">
+    <div class="give">
+      <h3>Lo que usted recibe</h3>
+      <ul class="check">
+        <li><b>La implantación a mitad de precio</b><span>Instalación, configuración con sus datos y conexión con su programa de gestión.</span></li>
+        <li><b>Los tres primeros meses de cuota incluidos</b><span>Empieza a pagar la cuota cuando ya ha visto los resultados.</span></li>
+        <li><b>La cuota congelada dos años</b><span>Mantiene el precio de piloto durante 24 meses.</span></li>
+        <li><b>Trato directo con el equipo técnico</b><span>Las personas que construyen la solución son las que la implantan en su empresa.</span></li>
+        <li><b>Prioridad en las mejoras</b><span>Lo que pida durante el piloto entra primero en la hoja de ruta del producto.</span></li>
+      </ul>
+    </div>
+    <div class="get">
+      <h3>Lo que le pedimos</h3>
+      <ul class="check">
+        <li><b>Cifras reales</b><span>Medimos juntos el punto de partida y el resultado a los 90 días. Usted valida cada número antes de publicarlo.</span></li>
+        <li><b>Un testimonio</b><span>Una frase firmada con su nombre y su empresa, y un vídeo de un minuto que grabamos nosotros en su oficina.</span></li>
+        <li><b>Permiso para contar el caso</b><span>En nuestra web, en los dossieres, en LinkedIn y en reuniones con otras empresas.</span></li>
+        <li><b>Una persona de referencia</b><span>Alguien de su equipo con una hora a la semana durante la implantación.</span></li>
+        <li><b>Dos llamadas de referencia</b><span>Atender, a lo largo del año, a dos empresas interesadas que quieran conocer su experiencia.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto</span><span>2</span></div>
+</section>
+
+<!-- 3 · Las cinco soluciones -->
+<section class="page soft">
+  <div class="top"><span class="brand"><img src="img/ct.png" alt="">Codeintime</span><span>Las cinco soluciones del piloto</span></div>
+  <span class="eyebrow">Una plaza por solución</span>
+  <h2>Cinco problemas caros, <em>cinco soluciones</em> listas para implantar.</h2>
+  <p class="lead">Cada solución está construida y probada. En el piloto la adaptamos a su empresa y medimos la cifra que más le importa a su dirección.</p>
+
+  <div class="card" style="margin-top:4mm; padding: 1mm 6mm;">
+    <div class="prod">
+      <div><h3>Enlace Fiscal</h3><div class="who">Empresas con programa de facturación propio o antiguo</div></div>
+      <p>Su programa de siempre emite facturas con Verifactu y factura electrónica entre empresas, sin cambiar de programa. Diagnóstico en 48 horas con nota de 0 a 100 y el código QR en su propia factura.</p>
+      <div class="metric"><b>La cifra del caso</b>Nota de cumplimiento antes y después, y días hasta la primera factura con QR.</div>
+    </div>
+    <div class="prod">
+      <div><h3>Pedidia</h3><div class="who">Distribuidores y fabricantes con oficina de pedidos</div></div>
+      <p>Los pedidos que llegan por correo, PDF, Excel, foto o WhatsApp, incluso por nota de voz, entran solos en su ERP. La inteligencia artificial los lee y cruza cada referencia con su catálogo.</p>
+      <div class="metric"><b>La cifra del caso</b>Minutos por pedido y horas de administración liberadas cada mes.</div>
+    </div>
+    <div class="prod">
+      <div><h3>Fabricante 24/7</h3><div class="who">Fabricantes de maquinaria y equipos</div></div>
+      <p>Configurador 3D: su cliente monta la máquina en pantalla y la oferta sale sola. Asistencia técnica con IA que responde con su manual y en el idioma del cliente. Expediente CE al día con el nuevo Reglamento de máquinas.</p>
+      <div class="metric"><b>La cifra del caso</b>Horas por oferta, incidencias resueltas sin desplazamiento y expedientes CE completos.</div>
+    </div>
+    <div class="prod">
+      <div><h3>Clínica llena</h3><div class="who">Clínicas privadas y grupos de clínicas</div></div>
+      <p>Recepcionista con IA que atiende el teléfono también de noche y da cita, recuperación de presupuestos pendientes y de pacientes que no vuelven, y la nota clínica escrita mientras se habla con el paciente.</p>
+      <div class="metric"><b>La cifra del caso</b>Euros recuperados al mes, presupuestos aceptados y llamadas atendidas fuera de horario.</div>
+    </div>
+    <div class="prod">
+      <div><h3>Promotora</h3><div class="who">Promotoras de obra nueva e inmobiliarias</div></div>
+      <p>El edificio en 3D con cada vivienda por estado, un comercial con IA que atiende 24 horas por WhatsApp en diez idiomas y agenda visitas, y la postventa de la entrega de llaves en una sola herramienta.</p>
+      <div class="metric"><b>La cifra del caso</b>Minutos de respuesta a cada contacto, visitas agendadas y ventas por promoción.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto</span><span>3</span></div>
+</section>
+
+<!-- 4 · Qué incluye y calendario -->
+<section class="page">
+  <div class="top"><span class="brand"><img src="img/ct.png" alt="">Codeintime</span><span>Qué incluye y cuánto dura</span></div>
+  <span class="eyebrow">90 días, de la primera reunión al caso publicado</span>
+  <h2>Implantación completa y <em>resultados medidos</em> en un trimestre.</h2>
+
+  <div class="tl">
+    <div class="step">
+      <div class="when">Semana 0</div>
+      <h3>Reunión de arranque y punto de partida</h3>
+      <p>Una reunión de una hora con su persona de referencia. Acordamos la cifra que vamos a mejorar y la medimos tal como está hoy. Firmamos el acuerdo de piloto de una página.</p>
+    </div>
+    <div class="step">
+      <div class="when">Semanas 1 a 4</div>
+      <h3>Implantación con sus datos</h3>
+      <p>Instalamos la solución, la configuramos con sus clientes, artículos y procesos, y la conectamos con el programa que ya usa: Sage, a3ERP, Business Central, Odoo, Holded o el suyo propio.</p>
+    </div>
+    <div class="step">
+      <div class="when">Semana 5</div>
+      <h3>Formación del equipo y puesta en marcha</h3>
+      <p>Formamos a las personas que la van a usar, en su oficina o en remoto, y la solución pasa a trabajar en el día a día real de su empresa.</p>
+    </div>
+    <div class="step">
+      <div class="when">Semanas 6 a 12</div>
+      <h3>Uso real con seguimiento quincenal</h3>
+      <p>Una revisión breve cada quince días para ajustar lo que haga falta. Su equipo ve la cifra avanzar en un panel propio.</p>
+    </div>
+    <div class="step">
+      <div class="when">Día 90</div>
+      <h3>Informe de resultados y caso de éxito</h3>
+      <p>Le entregamos el informe con el antes y el después. Con su visto bueno, redactamos juntos el caso, grabamos el vídeo de un minuto y lo publicamos con su nombre.</p>
+    </div>
+  </div>
+
+  <div class="grid3" style="margin-top: 2mm;">
+    <div class="card"><div class="label">Incluido</div><ul class="check small"><li>Instalación y configuración</li><li>Conexión con su programa</li><li>Carga de sus datos</li></ul></div>
+    <div class="card"><div class="label">Incluido</div><ul class="check small"><li>Formación del equipo</li><li>Soporte directo con el equipo técnico</li><li>Revisiones quincenales</li></ul></div>
+    <div class="card"><div class="label">Incluido</div><ul class="check small"><li>Panel con su cifra en vivo</li><li>Informe de resultados</li><li>Caso y vídeo listos para usar</li></ul></div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto</span><span>4</span></div>
+</section>
+
+<!-- 5 · Por qué ahora -->
+<section class="page soft">
+  <div class="top"><span class="brand"><img src="img/ct.png" alt="">Codeintime</span><span>Por qué entrar en el piloto</span></div>
+  <span class="eyebrow">Ventajas de ser de los primeros</span>
+  <h2>Las condiciones de piloto <em>no se repiten</em>.</h2>
+  <p class="lead">Después de abril, cada solución se vende a tarifa. Las cinco empresas del piloto se quedan con su precio, con su equipo técnico y con un caso que habla bien de ellas.</p>
+
+  <div class="grid2" style="margin-top: 8mm;">
+    <div class="card hl">
+      <h3>Precio que no vuelve</h3>
+      <p class="muted">La mitad de la implantación, tres meses de cuota incluidos y la cuota congelada dos años. Es la mejor condición que vamos a ofrecer en 2027.</p>
+    </div>
+    <div class="card">
+      <h3>Solución a su medida</h3>
+      <p class="muted">Lo que su empresa pide durante el piloto entra primero en el producto. La solución crece con su forma de trabajar.</p>
+    </div>
+    <div class="card">
+      <h3>Su empresa, en primer plano</h3>
+      <p class="muted">Su caso aparece en nuestra web, en LinkedIn y en las presentaciones a otras empresas del sector. Es visibilidad de empresa innovadora sin coste.</p>
+    </div>
+    <div class="card">
+      <h3>Resultados con números</h3>
+      <p class="muted">A los 90 días tiene un informe con el antes y el después, validado por usted, para presentarlo a su dirección o a sus socios.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top: 8mm; display:grid; grid-template-columns: auto 1fr; gap: 6mm; align-items:center;">
+    <div class="big">1 hora</div>
+    <div><h3>Es todo lo que necesitamos para empezar</h3><p class="muted" style="margin:0">Una reunión de arranque con la persona que mejor conoce el problema. Del resto nos encargamos nosotros: instalación, datos, conexión y formación.</p></div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto</span><span>5</span></div>
+</section>
+
+<!-- 6 · Plazas y contacto -->
+<section class="page dark">
+  <div class="top"><span class="brand" style="color:#fff"><img src="img/ct.png" alt="">Codeintime</span><span>Plazas</span></div>
+  <span class="eyebrow">Cinco plazas en total</span>
+  <h2>Una empresa por solución.<br><em>Por orden de respuesta.</em></h2>
+  <p class="lead">Reservamos una sola plaza para cada solución, para dedicar a cada piloto el equipo completo. La plaza queda reservada con la reunión de arranque.</p>
+
+  <div class="seats">
+    <div class="seat"><div class="n">1</div><div class="t">Enlace Fiscal</div></div>
+    <div class="seat"><div class="n">2</div><div class="t">Pedidia</div></div>
+    <div class="seat"><div class="n">3</div><div class="t">Fabricante 24/7</div></div>
+    <div class="seat"><div class="n">4</div><div class="t">Clínica llena</div></div>
+    <div class="seat"><div class="n">5</div><div class="t">Promotora</div></div>
+  </div>
+
+  <div class="steps3">
+    <div><div class="num">01</div><h3>Nos escribe</h3><p>Con el nombre de su empresa y la solución que le interesa.</p></div>
+    <div><div class="num">02</div><h3>Reunión de 30 minutos</h3><p>Le enseñamos la solución funcionando y confirmamos que encaja.</p></div>
+    <div><div class="num">03</div><h3>Plaza reservada</h3><p>Acuerdo de piloto de una página y fecha de arranque en abril.</p></div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <h3>Reserve su plaza en el piloto</h3>
+      <p class="muted" style="margin:0">Implantación a mitad de precio, tres meses de cuota incluidos y su caso de éxito publicado a los 90 días.</p>
+    </div>
+    <div class="contact">
+      <b>Rafael Orti</b><br>
+      rafael.oriol@codeintime.com<br>
+      634 629 900 · codeintime.com
+    </div>
+  </div>
+  <div class="foot"><span>Codeintime · Programa piloto 2027</span><span>6</span></div>
+</section>
+
+</body>
+</html>

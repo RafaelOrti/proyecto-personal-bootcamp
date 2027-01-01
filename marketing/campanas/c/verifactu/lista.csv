@@ -1,0 +1,42 @@
+nombre,empresa,email,web,ciudad,provincia,sector
+,Pedro Miralles,info@pedromiralles.com,https://pedromiralles.com,Elda,Alicante,calzado
+,Martinelli,info@martinelli.es,https://martinelli.es,Elda,Alicante,calzado
+,Vulladi,administracion@vulladi.com,https://vulladi.es,Elche,Alicante,calzado
+,Estiletti,info@estiletti.com,https://estiletti.com,Petrer,Alicante,calzado
+,Nordikas,hola@nordikas.com,https://nordikas.com,Elche,Alicante,calzado
+,Injusa,info@injusa.com,https://injusa.com,Ibi,Alicante,juguete
+,Moltó,molto@molto.com,https://molto.es,Ibi,Alicante,juguete
+,Muñecas Berjuan,berjuan@berjuan.com,https://berjuan.com,Onil,Alicante,juguete
+,Cayro,cayro@cayro.es,https://cayro.es,Dénia,Alicante,juguete
+,Ceracasa,ceracasa@ceracasa.com,https://ceracasa.com,L'Alcora,Castellón,cerámica
+,El Molino,info@elmolino.es,https://elmolino.es,Onda,Castellón,cerámica
+,Undefasa,info@undefasa.com,https://undefasa.com,L'Alcora,Castellón,cerámica
+,Realonda,realonda@realonda.com,https://realonda.com,Onda,Castellón,cerámica
+,Kerajet,kerajet@kerajet.com,https://kerajet.com,Almassora,Castellón,maquinaria cerámica
+,Macer,macer@macer.es,https://macer.es,Almassora,Castellón,moldes cerámica
+,Chumillas Technology,marketing@chumillastechnology.com,https://chumillastechnology.com,Castellón,Castellón,ingeniería industrial
+,Comansi,comansi@comansi.com,https://comansi.com,Ibi,Alicante,juguete
+,Paduana,info@paduana.com,https://paduana.com,Ontinyent,Valencia,textil
+,Aznar Textil,aznartextil@aznartextil.com,https://aznartextil.com,Paterna,Valencia,textil
+,Texathenea,info@texathenea.net,https://texathenea.com,Villena,Alicante,textil
+,Tejidos Reina,ventas@tejidosreina.com,https://tejidosreina.com,Ontinyent,Valencia,textil
+,Vayoil Textil,info@vayoiltextil.es,https://vayoiltextil.com,Paterna,Valencia,textil
+,Zummo,zummo@zummo.es,https://zummo.es,Moncada,Valencia,maquinaria
+,Capdell,info@capdell.com,https://capdell.com,Alaquàs,Valencia,mueble
+,Gandia Blasco,info@gandiablasco.com,https://gandiablasco.com,Ontinyent,Valencia,mueble
+,Inclass,hello@inclass.es,https://inclass.es,Crevillent,Alicante,mueble
+,Expormim,sales@expormim.com,https://expormim.com,Moixent,Valencia,mueble
+,Cancio,comercial@cancio.es,https://cancio.es,Cocentaina,Alicante,mueble
+,Rolser,contacto@rolser.com,https://rolser.com,Pedreguer,Alicante,plástico
+,Cooperativa Agrícola Callosa d'en Sarrià (Ruchey),info@ruchey.eu,https://ruchey.com,Callosa d'en Sarrià,Alicante,cooperativa
+,Surinver,info@surinver.es,https://surinver.com,Pilar de la Horadada,Alicante,cooperativa
+,Benihort,info@benihort.com,https://benihort.com,Benicarló,Castellón,cooperativa
+,Coarval,info@coarval.es,https://coarval.com,Picassent,Valencia,cooperativa
+,Coviñas,covinas@covinas.es,https://covinas.com,Requena,Valencia,bodega cooperativa
+,Naranjas Torres (Iberian Premium Fruits),contacto@naranjastorres.com,https://naranjastorres.com,Almenara,Castellón,hortofrutícola
+,Cambayas Coop. V.,administracion@cambayas.com,https://cambayas.com,Elche,Alicante,cooperativa
+,Rayma Logistic,info@raymalogistic.com,https://raymalogistic.com,Almassora,Castellón,transporte
+,Castellón Trans Logística,cstrans@cstrans.net,https://cstrans.net,Castellón,Castellón,transporte
+,MLG Logística,administracion@mlgcastellon.com,https://mlglogistica.com,Onda,Castellón,transporte
+,Grupo Síndel,info@sindel.es,https://sindel.es,Paterna,Valencia,distribución eléctrica
+,Sensa Servicios Eléctricos,sensa@sensa.es,https://sensa.es,Catarroja,Valencia,distribución eléctrica

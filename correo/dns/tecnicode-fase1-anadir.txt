@@ -1,0 +1,25 @@
+; tecnicode.com - FASE 1: registros nuevos. No tocan el correo actual.
+mail.tecnicode.com. 300 IN A 54.74.163.43
+webmail.tecnicode.com. 300 IN A 54.74.163.43
+envios.tecnicode.com. 300 IN A 54.74.163.43
+
+v1-ed25519-20261229._domainkey.tecnicode.com. 300 IN TXT "v=DKIM1; k=ed25519; h=sha256; p=1Mc7/XfVPRYKlCtLY88dvJJGzv0Xo8OsoFnit4SpFfA="
+v1-rsa-20261229._domainkey.tecnicode.com. 300 IN TXT (
+    "v=DKIM1; k=rsa; h=sha256; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvMrzXMoVn611P7CCnCwtqNpUtx91+jsXOO2H76AQI5TtTo44ILaWRDTbII650LE6PB67ZuiId0uGUIqGtceqH6qK9he9lOYC3aByj520naFqAHYRYdJ2WcxpZemQvVmxpE21cNigfd9NbrCVAy84h3RoQ5N9JgNadxhwSeQtvCt4TT1Be4BRvy7"
+    "nzZMMxLF1gD8vYfSa9fQm27I9mu29zXdkoK70tjXjj8Fs9Fv3TlaSC2UW61EC+b3M4HBmM9+YfZnGc83ATVN+nJhzl0pwETKEjj41xcXjCIQRdQGU6DQkSE/edeCkGmj2k99WPOTSzDW8libinJdmnB2jgizHawIDAQAB"
+)
+
+abaytmteflc64xl3zygrmzepvlq5odcc._domainkey.tecnicode.com. 300 IN CNAME abaytmteflc64xl3zygrmzepvlq5odcc.dkim.amazonses.com.
+glgaky2cviluh42l7jnxngd6333wi3oc._domainkey.tecnicode.com. 300 IN CNAME glgaky2cviluh42l7jnxngd6333wi3oc.dkim.amazonses.com.
+kqejenqpe74hunylgoljkekl7gcpyn7v._domainkey.tecnicode.com. 300 IN CNAME kqejenqpe74hunylgoljkekl7gcpyn7v.dkim.amazonses.com.
+
+envio.tecnicode.com. 300 IN MX 10 feedback-smtp.eu-west-1.amazonses.com.
+envio.tecnicode.com. 300 IN TXT "v=spf1 include:amazonses.com ~all"
+
+_caldavs._tcp.tecnicode.com. 300 IN SRV 0 1 443 mail.tecnicode.com.
+_carddavs._tcp.tecnicode.com. 300 IN SRV 0 1 443 mail.tecnicode.com.
+_imaps._tcp.tecnicode.com. 300 IN SRV 0 1 993 mail.tecnicode.com.
+_jmap._tcp.tecnicode.com. 300 IN SRV 0 1 443 mail.tecnicode.com.
+_submissions._tcp.tecnicode.com. 300 IN SRV 0 1 465 mail.tecnicode.com.
+autoconfig.tecnicode.com. 300 IN CNAME mail.tecnicode.com.
+autodiscover.tecnicode.com. 300 IN CNAME mail.tecnicode.com.

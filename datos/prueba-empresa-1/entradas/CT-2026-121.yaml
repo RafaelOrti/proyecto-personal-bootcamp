@@ -1,0 +1,45 @@
+cliente:
+  nombre: MOREL®
+  nif: ''
+  pais: ES
+  direccion: MJ MORELL OUTSOURCING, S.L. · www.morel.art · Olof Palme, 11 · (46250)
+    L'Alcúdia, Valencia
+proyecto: Internacionalización Web y Catálogo Digital
+descripcion: 'Optimización integral de morel.art para su expansión internacional,
+  manteniendo tal cual la estructura actual de la web y respetando por completo el
+  rebranding: marca, paleta, tipografía y concepto visual. El objetivo es que la web
+  cargue rápido desde cualquier mercado (Japón, Emiratos, Arabia Saudí'
+comercial: Ari
+origen: Importado de CT-2026-121 (13 de agosto de 2026)
+tareas:
+- tarea: 'Internacionalización Web y Catálogo Digital: Business Analyst - Auditoría,
+    arquitectura de contenidos y requisitos'
+  perfil: senior
+  horas: 11
+- tarea: 'Internacionalización Web y Catálogo Digital: Full Stack Dev - Migración
+    a infraestructura global (CDN) y rendimiento'
+  perfil: senior
+  horas: 14
+- tarea: 'Internacionalización Web y Catálogo Digital: Full Stack Dev - Catálogo digital
+    con página propia por producto'
+  perfil: senior
+  horas: 35
+- tarea: 'Internacionalización Web y Catálogo Digital: Full Stack Dev - Páginas de
+    proyectos y referencias'
+  perfil: senior
+  horas: 13
+- tarea: 'Internacionalización Web y Catálogo Digital: SEO Specialist - SEO técnico,
+    indexación y datos estructurados'
+  perfil: senior
+  horas: 16
+- tarea: 'Internacionalización Web y Catálogo Digital: Localization Specialist - Implantación
+    técnica de árabe (RTL) y francés'
+  perfil: middle
+  horas: 11
+- tarea: 'Internacionalización Web y Catálogo Digital: Project Manager - Coordinación
+    y entrega'
+  perfil: middle
+  horas: 9
+extras:
+  ia: 200
+precio: 4965

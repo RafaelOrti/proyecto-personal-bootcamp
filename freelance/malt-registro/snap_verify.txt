@@ -1,0 +1,23 @@
+uid=41_0 RootWebArea "freelancermap.com | Freelance IT projects, jobs and contract roles" url="https://www.freelancermap.com/registration?ref=navigation"
+  uid=41_1 banner
+    uid=41_2 link "logo" url="https://www.freelancermap.com/"
+  uid=41_3 main
+    uid=46_0 heading "Place of residence" level="1"
+    uid=46_1 StaticText "Postal code"
+    uid=46_2 textbox "Postal code" value="03700"
+    uid=46_3 StaticText "City"
+    uid=46_4 textbox "City" value="Dénia"
+    uid=46_5 StaticText "Country"
+    uid=46_6 StaticText " "
+    uid=46_7 StaticText "*"
+    uid=46_8 textbox
+    uid=46_9 log live="polite" relevant="additions text"
+    uid=47_0 StaticText "Spain"
+    uid=46_11 combobox autocomplete="list" expandable haspopup="menu"
+    uid=43_7 StaticText ""
+    uid=46_12 IframePresentational "reCAPTCHA" focusable focused
+    uid=43_7 StaticText ""
+    uid=47_1 StaticText "Please confirm that you are not a robot."
+    uid=46_13 button "Cancel"
+    uid=46_14 button "Back"
+    uid=46_15 button "Complete registration"

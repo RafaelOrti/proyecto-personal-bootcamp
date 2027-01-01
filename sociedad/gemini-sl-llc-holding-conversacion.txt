@@ -1,0 +1,174 @@
+#### USUARIO
+You said Necesito una guía lo más precisa posible, sin tampoco ser superlarga, o sea, que yo rápidamente pued… 
+Necesito una guía lo más precisa posible, sin tampoco ser superlarga, o sea, que yo rápidamente pueda entender los deberes, obligaciones, etcétera, lo necesario, costes de crearla, costes de mantenerla, si necesito asesoría legal, si no, cómo funciona, cómo funciona con un socio, cómo funciona con varios, o sea, todo para entender las SL, sociedad limitada, en España.
+#### GEMINI
+Una Sociedad Limitada (SL) es una entidad con personalidad jurídica propia: tiene su propio NIF, sus cuentas bancarias y tributa por sus propios impuestos. Su principal ventaja es que limita la responsabilidad patrimonial de los socios al capital aportado; tus bienes personales quedan protegidos frente a deudas comerciales, salvo que avales préstamos personalmente o incurras en negligencia grave o fraude como administrador.
+Cómo funciona por dentro (y cómo sacas el dinero)
+El dinero de la cuenta de la SL no es tuyo, es de la empresa. Para transferirlo a tu cuenta personal existen únicamente tres vías legales:
+Nómina o retribución como administrador: Tributa en tu IRPF como rendimiento del trabajo. Requisito clave: los estatutos deben indicar expresamente que el cargo de administrador es retribuido (si dice gratuito, Hacienda puede rechazar el gasto).
+Facturación como profesional: Si prestas servicios técnicos a tu SL, le emites facturas (sujetas a reglas de operaciones vinculadas: deben ir a valor de mercado).
+Dividendos: Reparto del beneficio neto anual después de haber pagado el Impuesto de Sociedades. Tributan en tu IRPF en la base del ahorro (entre el 19% y el 30% según tramo). TeamSystem
+Lo necesario para constituirla (Paso a paso)
+Certificación negativa de denominación social: Reservar el nombre en el Registro Mercantil Central (te dan 5 opciones por orden de preferencia; dura 6 meses). ms creages+ 1
+Cuenta bancaria y capital social: Puedes constituirla desde 1 € (Ley Crea y Crece), aunque mientras no llegues a 3.000 € debes destinar al menos el 20% de los beneficios anuales a reserva legal y los socios responden solidariamente hasta cubrir esos 3.000 € en caso de liquidación. Ese dinero no es un gasto: queda en la cuenta de la empresa para operar. Asesoría y Gestoría en Fuenlabrada
+Estatutos Sociales: Las reglas internas de la empresa (objeto social, domicilio, capital, órgano de administración). Puedes usar estatutos tipo (rápidos y baratos) o a medida. ms creages
+Firma ante Notario y NIF provisional: Escritura pública de constitución y alta censal en Hacienda (Modelo 036). ms creages
+Liquidación de ITP/AJD (Modelo 600): Está exento (pagas 0 €), pero es obligatorio presentarlo en tu comunidad autónoma. ms creages
+Inscripción en el Registro Mercantil y Seguridad Social: Obtención del NIF definitivo y alta en el RETA como autónomo societario (si corresponde).
+Costes de crearla y mantenerla (Cifras 2026) ms creages
+FaseConceptoCoste estimado (2026)Notas clave
+Crear (pago único)Vía telemática (CIRCE) con estatutos tipo~120 € – 450 €Notaría (~60 €) + Registro (~40 €) + nombre (~20 €). Si vas a un PAE público es casi a coste cero; gestoría cobra 250–350 €.
+Crear (pago único)Vía ordinaria con estatutos a medida600 € – 1.200 €Recomendado si hay varios socios o cláusulas especiales.
+Mantener (mensual)Cuota Autónomo Societario (RETA)~449 €/mes (o 80 €/mes)En 2026 la base mínima subió a 1.424,40 €/mes (~449 € de cuota). Si eres nuevo autónomo, puedes pedir la Tarifa Plana de 80 €/mes los primeros 12 meses en el momento del alta.
+Mantener (mensual)Gestoría fiscal y contable150 € – 300 €/mesDepende del volumen de facturas y si tienes empleados.
+Mantener (anual)Depósito de Cuentas y Libros50 € – 80 €/añoTasas del Registro Mercantil.
+Mantener (impuestos)Impuesto de Sociedades (sobre beneficio)15% / 19%–21% / 25%15% los 2 primeros años con beneficios (nueva creación). Luego, si facturas menos de 1M €: 19% hasta 50.000 € de beneficio y 21% el resto.
+Regla práctica de rentabilidad: Por el coste fijo de gestoría y cuota societaria (~600–750 €/mes), una SL suele empezar a compensar fiscalmente frente a ser autónomo cuando tus beneficios netos superan los 45.000 € – 50.000 € anuales o si necesitas proteger tu patrimonio por riesgo comercial. Nota: Cerrar una SL también cuesta dinero y tiempo (entre 1.500 € y 3.500 € entre notaría, registro y liquidación). Infoautonomos+ 1
+Deberes y obligaciones recurrentes
+Contabilidad oficial (Plan General Contable): A diferencia de un autónomo (que lleva un registro simple de ingresos y gastos), la SL exige contabilidad por partida doble, conciliación bancaria estricta y balances oficiales.
+Obligaciones fiscales:
+Trimestrales (abril, julio, octubre, enero): IVA (Modelo 303), retenciones de IRPF de trabajadores/profesionales (Modelo 111) y retenciones de alquiler si tienes oficina/local (Modelo 115).
+Pagos fraccionados IS (abril, octubre, diciembre): Adelanto a cuenta del Impuesto de Sociedades (Modelo 202) si tuviste beneficios el año anterior.
+Anuales: Resúmenes de IVA e IRPF (enero), Impuesto de Sociedades (Modelo 200, hasta el 25 de julio). TeamSystem
+Obligaciones mercantiles:
+Legalización telemática de los Libros Contables en el Registro Mercantil (hasta el 30 de abril).
+Celebración de la Junta General Ordinaria (primeros 6 meses del año) para aprobar cuentas y aplicación del resultado.
+Depósito de Cuentas Anuales en el Registro Mercantil (hasta el 30 de julio).
+¿Necesitas asesoría legal o gestoría?
+Gestoría contable/fiscal (Mensual): Sí, en el 99% de los casos. Llevar la contabilidad conforme al PGC, cuadrar balances y presentar el Modelo 200 sin formación contable es muy arriesgado; los recargos de Hacienda y el cierre registral por no depositar cuentas son severos.
+Abogado mercantil (Puntual): Depende de los socios.
+Si vas solo, no lo necesitas: una gestoría o un punto PAE tramita el alta con estatutos estándar sin problema. ms creages
+Si vas con varios socios, sí es imprescindible antes de firmar en notaría para redactar un Pacto de Socios.
+Un socio (SLU) vs. Varios socios (SL)
+Aspecto1 Socio — Sociedad Limitada Unipersonal (SLU)Varios Socios — SL Pluripersonal
+Control y decisionesAbsoluto. El socio único ejerce las competencias de la Junta General mediante decisiones consignadas en acta.Por mayorías en Junta General (mayoría ordinaria >50% para gestión; reforzada para cambios de estatutos o ampliaciones).
+Requisitos formales extraHay que declarar la unipersonalidad en escritura pública e inscribirla en el Registro Mercantil. Debe constar "SLU" en toda la documentación y llevar un Libro Registro de Contratos entre el socio y la sociedad.No requiere declaración de unipersonalidad, pero exige convocar formalmente las Juntas Generales (salvo Juntas Universales donde estén todos presentes y acepten).
+Seguridad Social (RETA)Si eres administrador y tienes el 100%, cotizas obligatoriamente como autónomo societario.Cotizan como autónomos societarios los administradores con ≥25% del capital y los socios que trabajen en la empresa con ≥33% (o ≥50% sumando familiares convivientes). Los socios puramente capitalistas (que no trabajan ni administran) no cotizan.
+Blindaje legalCon los estatutos estándar basta.Crítico firmar un Pacto de Socios fuera de estatutos para regular: qué pasa si un socio deja de trabajar pero conserva participaciones (vesting), bloqueos al 50/50, prohibición de competencia, valoración de participaciones si alguien quiere salir y cláusulas de arrastre (drag-along) si entra un comprador.
+¿Estás valorando constituirla tú solo o con socios, y qué volumen aproximado de facturación o actividad tienes en mente?
+#### USUARIO
+You said Actividad consultoría software, socios 3 
+Actividad consultoría software, socios 3
+#### GEMINI
+Con 3 socios en consultoría de software, el mayor riesgo no es fiscal ni técnico, sino la gestión del capital humano (que un socio deje de picar código o vender pero conserve un tercio de la empresa) y el criterio de Hacienda sobre las operaciones vinculadas.
+1. Reparto de capital y encuadramiento en Seguridad Social
+La combinación de porcentaje y cargo determina cómo cotiza cada uno:
+Escenario de repartoCargo en la SLRégimen Seguridad Social (2026)Implicación de gobierno
+33,33% / 33,33% / 33,33% (Todos trabajan)Administradores o solo trabajadoresLos 3 a Autónomo Societario (RETA) (al tener ≥33% y trabajar)Cualquier pareja suma 66,67%: pueden aprobar tanto gestión ordinaria (>50%) como cambios estatutarios (≥2/3).
+34% / 33% / 33% (Todos trabajan)Administradores o solo trabajadoresLos 3 a Autónomo Societario (RETA)El socio del 34% desempata votaciones si hay abstención, pero sigue necesitando a otro para mayoría absoluta.
+40% / 40% / 20% (El del 20% solo trabaja)Los del 40% son administradores; el del 20% no es administradorLos del 40% van a RETA. El del 20% va a Régimen General (nómina normal, sin paro ni FOGASA)Ahorras una cuota societaria si uno es perfil junior o no tiene control efectivo (<25% y sin cargo).
+Nota sobre socios capitalistas: Si alguno de los 3 solo pone dinero, no trabaja en la empresa y no es administrador, no tiene que darse de alta en Seguridad Social ni cobrar nómina.
+2. Órgano de administración recomendado
+Administradores Mancomunados (2 de 3): Es la opción más equilibrada. Para firmar contratos relevantes, pedir financiación o mover dinero por encima de un límite (ej. 3.000 €) se exige la firma de dos socios cualquiera. Evita bloqueos si uno está de viaje y frena decisiones unilaterales.
+Administradores Solidarios: Cualquiera de los nombrados puede firmar solo. Es más ágil en el día a día, pero exige confianza total o límites internos estrictos en el Pacto de Socios.
+Evitad el Consejo de Administración al arrancar: Exige actas formales cada trimestre, secretario y encarece la gestión notarial sin aportar ventajas en esta fase.
+3. Regla fiscal crítica en consultoría software (Operaciones Vinculadas)
+En una consultora de software, el valor lo genera directamente el trabajo intelectual de los socios y los gastos fijos son bajos. Hacienda vigila estrechamente que no dejéis el beneficio dentro de la SL para tributar al 15% / 19% (Impuesto de Sociedades) en lugar de pagar IRPF en vuestras nóminas.
+Para evitar inspecciones y sanciones (Art. 18.6 de la Ley del Impuesto de Sociedades), debéis cumplir esta regla de puerto seguro:
+Regla del 75%: Al menos el 75% del beneficio previo de la SL (antes de pagaros a vosotros) debe destinarse a retribuir a los socios que trabajan en ella (vía nómina o factura).
+Sueldo mínimo de referencia: Si no tenéis empleados contratados, la retribución anual de cada socio trabajador debe ser al menos 5 veces el IPREM (~42.000 €/año brutos). Si tenéis empleados, debe ser al menos 1,5 veces el salario medio de la plantilla.
+El 25% restante del beneficio sí puede quedarse en la caja de la SL tributando al 15% (los 2 primeros años con beneficios) para reinversión o colchón.
+4. Costes reales para 3 socios (Cifras 2026)
+ConceptoCoste estimadoDetalle práctico
+Capital Social3.000 € (1.000 € c/u)Aunque legalmente se puede abrir con 1 €, poned 3.000 € en la cuenta de la SL para pagar servidores, licencias y gestoría inicial sin tener que hacer préstamos socio-sociedad.
+Constitución + Pacto de Socios900 € – 1.600 € (pago único)Notaría, Registro y honorarios de abogado mercantil para redactar estatutos a medida y el Pacto de Socios.
+Cuotas RETA (3 socios) — Año 1240 €/mes (total)80 €/mes por socio si los 3 sois nuevos autónomos y pedís la Tarifa Plana en el momento del alta.
+Cuotas RETA (3 socios) — Año 2+~1.347 €/mes (total)~449 €/mes por socio al pasar a la base mínima de autónomo societario.
+Gestoría fiscal, contable y laboral200 € – 300 €/mesIncluye contabilidad PGC, impuestos trimestrales/anuales y confección de las 3 nóminas mensuales.
+5. Las 4 cláusulas innegociables del Pacto de Socios
+Antes de ir al notario, firmad un Pacto de Socios privado que cubra estos cuatro puntos específicos de tecnología:
+Vesting (Consolidación de participaciones): Establecer que el 33,33% de cada uno se consolida a lo largo de 4 años (con un cliff o carencia de 1 año). Si un socio abandona la consultora al mes 8, los otros dos tienen derecho de compra (call option) sobre sus participaciones a valor nominal (1.000 €) para recuperar ese capital y dárselo a un sustituto.
+Cesión de Propiedad Intelectual (IP): Todo código, arquitectura, repositorio, prompt o herramienta desarrollada por cualquier socio para proyectos de la empresa pertenece en exclusiva a la SL.
+Exclusividad y no competencia: Prohibición expresa de facturar desarrollos o consultoría por cuenta propia fuera de la SL mientras se sea socio (y durante 1–2 años tras salir).
+Fórmula de valoración de salida: Fijar de antemano cómo se calcula el precio si uno quiere irse (por ejemplo: Patrimonio Neto + X veces el EBITDA medio de los últimos 2 ejercicios) para evitar litigios bloqueantes.
+¿Los tres vais a dedicaros a tiempo completo a la consultora desde el principio o alguno entra solo como socio inversor/comercial parcial?
+#### USUARIO
+You said Pues uno iba a dedicarse a la parte de marketing y comercial otro a la parte software y otro a los c… 
+Pues uno iba a dedicarse a la parte de marketing y comercial otro a la parte software y otro a los contactos y un poco de todo como si fuera un socio estratégico
+#### GEMINI
+Este reparto de roles (desarrollo técnico, captación comercial y relaciones/estrategia) es muy habitual al montar una consultora, pero encierra un riesgo clásico: mientras el perfil de software y el de marketing tienen entregables diarios medibles, el rol de "contactos y un poco de todo" suele generar fricciones a los 6–12 meses si sus objetivos no están cuantificados y tiene el mismo porcentaje desde el día uno.
+1. Reparto de capital y ahorro en cuotas (RETA)
+Antes de ir al notario, definid si el socio estratégico va a trabajar a jornada completa en la empresa o solo aportará contactos y visión puntual:
+Si los 3 vais a dedicación completa (33,33% cada uno): Los tres tendréis que cotizar como autónomos societarios desde el primer día (80 €/mes el primer año con Tarifa Plana si sois nuevos autónomos; ~449 €/mes a partir del segundo año).
+Si el socio estratégico no estará operativo 8h/día (ej. 42% Software / 42% Marketing / 16% Estratégico): Al tener menos del 25% y no ser administrador, no está obligado a darse de alta como autónomo societario por su participación en la SL. Si ya es autónomo por otra actividad, puede facturar comisiones a la empresa por cada cliente que traiga, ahorrándoos ~5.400 €/año en cuotas fijas a partir del segundo año.
+2. Cómo blindar el rol del socio estratégico en el Pacto de Socios
+Para evitar que un socio conserve un tercio de la empresa si sus contactos no se traducen en proyectos, aplicad dos reglas en el Pacto de Socios:
+Vesting diferenciado (Tiempo vs. Hitos):
+Software y Marketing: Consolidan su porcentaje por tiempo (4 años con un periodo de carencia o cliff de 1 año), porque su trabajo es continuo y medible desde el inicio.
+Socio estratégico/contactos: Consolidan parte o todo su porcentaje por hitos comerciales (KPIs). Por ejemplo: consolida tramos de un 4% cada vez que sus contactos generen 25.000 € de facturación real cobrada. Si los contactos no convierten en negocio, los otros socios tienen derecho a recomprar el capital no consolidado a valor nominal.
+Aterrizar el "un poco de todo": Si entra a tiempo completo al 33,33%, asignadle por escrito toda la carga operativa y administrativa para que tú (software) y el de marketing no perdáis horas de producción o ventas: relación con la gestoría, emisión de facturas, seguimiento de cobros, control de tesorería, preparación de contratos y atención posventa.
+3. Administración y sistema de retribución
+Administradores Mancomunados (Software + Marketing): Nombrar administradores mancomunados a los dos perfiles que están en la operativa diaria permite firmar contratos y mover cuentas bancarias con agilidad (requiriendo la firma de ambos para operaciones relevantes), dejando al tercer socio en la Junta General para las decisiones estratégicas de calado.
+Nóminas fijas + Variable comercial:
+Socio de Software: Al ejecutar la actividad principal de consultoría, Hacienda aplicará sobre tu retribución la regla de operaciones vinculadas (debes cobrar a valor de mercado; como referencia, el 75% del beneficio previo o un mínimo de ~42.000 €/año brutos si no hay empleados).
+Socios de Marketing y Estratégico: Es recomendable fijarles un salario base más contenido y vincular el resto de su retribución a comisiones variables sobre margen o facturación cobrada. Así su coste para la SL escala solo cuando entra caja.
+#### USUARIO
+You said La idea es que solo uno pague el autonomo eso es posible ? 
+La idea es que solo uno pague el autonomo eso es posible ?
+#### GEMINI
+Sí, es legalmente posible, pero implica dos condiciones estrictas: no podéis repartir la sociedad al 33,33% cada uno y solo ese socio puede ser administrador. Billage
+La Ley General de la Seguridad Social (Art. 305) obliga a darse de alta como autónomo societario (RETA) a todo socio que tenga control efectivo de la empresa y trabaje o administre en ella. La ley presume que existe control efectivo si tienes al menos un tercio (33,33%) del capital y trabajas en la SL, o al menos un cuarto (25%) si además ejerces funciones de dirección. ZX Abogados+ 1
+1. Cómo estructurar la SL para que solo uno pague RETA
+Reparto de participaciones (Ej. 40% / 30% / 30%): Vivid Money
+Socio A (40%): Supera el 33,33%, por lo que entra obligatoriamente en el RETA. Asesorae
+Socios B y C (30% cada uno): Al estar por debajo del 33,33% y no tener cargo directivo, no tienen control efectivo y quedan exentos de pagar cuota de autónomo. (Requisito: los socios no pueden convivir ni ser familiares directos entre sí, ya que en ese caso se suman sus porcentajes). ZX Abogados+ 2
+Órgano de administración:
+El Socio A debe ser Administrador Único. Los Socios B y C no pueden figurar como administradores ni tener poderes generales de gerencia.
+Blindaje necesario: Para que el Administrador Único no tenga poder absoluto, fijad en el Pacto de Socios que necesita autorización de la Junta (donde B y C suman el 60%) para firmar contratos, endeudar a la SL o mover importes superiores a un límite (ej. 2.000 €).
+2. El matiz clave: ¿Qué pasa con los otros dos socios (30% y 30%)?
+Que no paguen autónomo no significa que puedan trabajar a jornada completa sin cotizar. Su situación depende de su dedicación real: ZX Abogados
+Situación de los socios del 30%Encuadramiento legalCoste en Seguridad SocialRiesgo / Condición
+No trabajan de forma habitual (solo aportan capital, estrategia en juntas o contactos puntuales)Socio capitalista (sin alta laboral)0 €/mesProhibido realizar trabajo operativo diario (picar código, gestionar campañas o atender clientes). Si la Inspección de Trabajo lo detecta, sancionará a la SL por trabajo sin alta.
+Sí trabajan de forma habitual (desarrollo, marketing o gestión diaria)Régimen General (contrato laboral como empleado por cuenta ajena)~30% sobre su salario bruto (lo paga la SL)No pagan autónomo, pero la SL debe hacerles nómina. Ventaja: pueden empezar con un contrato a tiempo parcial (ej. 10 h/semana) y ampliar horas según entre facturación.
+3. Encaje óptimo para vuestros tres perfiles
+Socio de Software (40% — Administrador Único): Es quien produce el entregable facturable desde el día uno. Se da de alta en RETA (80 €/mes el primer año con Tarifa Plana si es nuevo autónomo) y cobra por nómina o factura profesional. Asesorae
+Socio de Contactos / Estratégico (30% — Sin cargo): Encaja perfecto en 0 € de cuota si se limita a presentar contactos comerciales y asistir a reuniones estratégicas sin horario ni operativa diaria. ZX Abogados
+Socio de Marketing (30% — Sin cargo): Puede empezar a 0 € de cuota mientras no ejecute actividad operativa habitual, y pasar a un contrato a tiempo parcial en Régimen General en cuanto empiece a operar campañas y captación comercial activa. ZX Abogados
+#### USUARIO
+You said Pero si hicieran una inspección como van a comprobar cómo trabajamos? Si trabajamos remoto 
+Pero si hicieran una inspección como van a comprobar cómo trabajamos? Si trabajamos remoto
+#### GEMINI
+La Inspección de Trabajo y Seguridad Social (ITSS) no necesita visitar una oficina física para auditar una empresa remota: cruza automáticamente los datos fiscales de Hacienda con las altas de la Seguridad Social y realiza auditorías documentales y digitales a distancia.
+1. Cómo comprueban que trabajáis si estáis en remoto
+Cuando se abre un expediente (por cruce algorítmico o por denuncia), el inspector cita al administrador y exige documentación con valor probatorio. Las cuatro vías habituales para demostrar actividad no declarada son:
+Cruce de facturación frente a plantilla (Detección automática): Hacienda y Seguridad Social cruzan el volumen de facturación (Modelo 303/200) con el número de personas dadas de alta. Si la SL factura varios proyectos simultáneos de desarrollo y marketing pero solo figura una persona cotizando, el sistema marca una inconsistencia operativa (es materialmente imposible que un solo técnico ejecute el código, gestione campañas activas y cierre ventas a la vez).
+El rastro del dinero (Extractos bancarios): Es la prueba más directa. Si los dos socios sin alta no tienen nómina, no pueden cobrar dinero de la empresa cada mes. Los dividendos solo se reparten una vez al año tras cerrar el ejercicio y pagar el Impuesto de Sociedades. Cualquier transferencia periódica a sus cuentas personales, pago de tarjetas de empresa o reembolso de gastos (dietas, suscripciones, viajes) delata una relación laboral encubierta.
+Huella digital y comercial pública: Los inspectores revisan fuentes abiertas y metadatos antes de citaros:
+Perfiles de LinkedIn donde los socios figuren como "CMO", "Co-founder & Business Development" o "Head of Growth" en activo de la SL.
+Correos electrónicos corporativos (marketing@...), presupuestos o propuestas comerciales enviadas a clientes firmadas por los socios que no están dados de alta.
+Registros de actividad en herramientas corporativas (commits en repositorios, cuentas publicitarias en Meta/Google Ads gestionadas por ellos o historial de CRM) si el inspector requiere exhibición documental.
+Requerimiento directo a vuestros clientes: La Inspección tiene potestad legal para enviar un requerimiento escrito a las empresas que os pagan facturas preguntando: "¿Qué personas de esta consultora gestionan su cuenta y con quién mantienen reuniones habituales?". Vuestros clientes están obligados por ley a responder con veracidad.
+2. Dónde está la línea roja: Socio capitalista vs. Socio trabajador
+El criterio que aplica la Seguridad Social es la habitualidad y la ejecución operativa:
+Actividad del socio del 30%¿Es legal sin estar dado de alta?Motivo legal
+Asistir a Juntas Generales y aprobar cuentasSíEjercicio de derechos políticos como propietario del capital.
+Presentar un contacto comercial puntual (introducción)SíActo aislado sin continuidad ni prestación de servicios operativos.
+Revisar métricas mensuales o dar opinión estratégicaSíSeguimiento de su inversión, siempre que no dirija operaciones.
+Gestionar campañas de Ads, redactar copy o llevar redesNoPrestación de servicios habitual y productiva para la SL.
+Reunirse semanalmente con clientes o hacer seguimiento comercialNoDesempeño de funciones comerciales continuadas.
+Programar, revisar código o configurar servidoresNoEjecución directa del objeto social de la consultora.
+3. Qué ocurre si la Inspección detecta actividad sin alta
+Si un inspector acredita que los socios del 30% trabajan de forma habitual sin estar en Régimen General ni en RETA, aplica tres consecuencias acumulativas:
+Alta de oficio con carácter retroactivo desde la fecha en que se demuestre el inicio de la actividad (o desde la constitución de la SL).
+Reclamación de todas las cuotas impagadas con un recargo del 20% más intereses de demora (y pérdida del derecho a la Tarifa Plana de 80 € si les correspondía RETA).
+Sanción económica (LISOS): Infracción grave multada con entre 3.750 € y 12.000 € por cada socio que estuviera trabajando sin alta.
+Enfoque práctico para arrancar: Mientras estéis en fase de creación de marca, web interna y búsqueda inicial sin clientes ni ingresos, el riesgo es mínimo si los socios del 30% no figuran operando hacia fuera ni cobran nada. En el momento en que cerréis el primer contrato recurrente, dadles de alta en Régimen General (incluso con un contrato a tiempo parcial de 8–10 horas semanales al principio) para cubrir su huella operativa por un coste muy bajo.
+#### USUARIO
+You said Y si los servicios se los ofrece otra empresa extranjera por ejemplo un llc y se cobran a través de … 
+Y si los servicios se los ofrece otra empresa extranjera por ejemplo un llc y se cobran a través de ella ?
+#### GEMINI
+No evita la obligación de cotizar en España y conlleva un riesgo fiscal muy alto si los socios que operan esa LLC viven y trabajan físicamente desde España.
+Aunque sobre el papel parezca una simple factura B2B entre una empresa extranjera y una SL española, la legislación española bloquea esta vía mediante cuatro mecanismos:
+1. Por qué no funciona si los socios residen en España
+Principio de territorialidad de la Seguridad Social: En España la obligación de cotizar depende del lugar físico desde donde trabajas, no del país donde esté registrada la empresa que factura. Si un socio está sentado en España diseñando campañas o cerrando ventas, debe estar dado de alta en España (RETA o Régimen General), aunque facture a través de una LLC de Delaware, Wyoming o Florida.
+Hacienda ignora el escudo de la LLC (Atribución de Rentas): Para la Agencia Tributaria española, una LLC estadounidense (que en EE. UU. es fiscalmente transparente) tributa en España como una entidad en régimen de atribución de rentas. Esto significa que el beneficio de la LLC se suma directamente al IRPF personal del socio residente en España (tributando entre el 19% y el 47%), aunque el dinero se quede guardado en una cuenta bancaria estadounidense.
+Simulación y operaciones vinculadas (si la LLC factura a la SL): Si los dueños de la LLC sois también socios de la SL, sois partes vinculadas. Si la LLC no tiene oficina física, empleados ni infraestructura real en el extranjero, Hacienda aplica el artículo 16 de la Ley General Tributaria (simulación): anula la validez de esas facturas, obliga a la SL española a pagar el Impuesto de Sociedades sobre ese dinero al no poder deducirlo como gasto, y aplica sanciones de entre el 50% y el 150%.
+Transparencia bancaria internacional: Plataformas habituales para operar LLCs (Revolut Business, Wise, Mercury, Payoneer) intercambian información fiscal con la Hacienda española bajo los acuerdos internacionales CRS y FATCA, identificando al titular real (UBO) detrás de la sociedad.
+2. Escenarios: ¿Cuándo es ilegal y cuándo sí funciona?
+Escenario planteadoViabilidad legalConsecuencia ante Hacienda y Seguridad Social
+Socios viven en España y la LLC factura servicios a vuestra SLAlto riesgo / IlegalSe considera sociedad interpuesta para eludir cuotas e IRPF. Alta de oficio en RETA con recargo del 20%, multa (3.750 € – 12.000 €) y regularización fiscal.
+Socios viven en España y cobráis directo a clientes desde la LLCAlto riesgo / IlegalHacienda determina que la LLC tiene su sede de dirección efectiva en España y le exige pagar Impuesto de Sociedades e IVA español como si fuera una SL.
+Un socio vive fuera de España (más de 183 días/año) y su empresa factura a la SL100% LegalSi el socio de marketing o contactos reside realmente en otro país, puede facturar como proveedor internacional. Para la SL es un gasto deducible y él cotiza en su país de residencia.
+3. La alternativa legal y económica en España
+Si los tres residís en España y el objetivo es no pagar tres cuotas completas de autónomo desde el arranque, la vía más barata y blindada ante inspecciones es mantener todo dentro de la SL española con el esquema 40% / 30% / 30%:
+// ... 201 more lines (total: 374)

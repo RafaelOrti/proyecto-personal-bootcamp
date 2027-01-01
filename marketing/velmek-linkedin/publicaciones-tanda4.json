@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "retrofit",
+    "imgs": [
+      "final/retrofit.jpg"
+    ],
+    "texto": "La mecánica tiene cuerda para rato; el control pide relevo\n\nEl jefe de mantenimiento abre el armario eléctrico de la prensa y cruza los dedos: si falla esa tarjeta, ya no hay repuesto. En muchas naves de azulejo de Castellón, de inyección de plástico o de mueble hay máquinas así, robustas de hierro y agotadas de control.\n\n🔄 Cambiamos lo obsoleto: control, accionamientos, pantallas e instrumentación.\n\n🏗️ Conservamos lo que funciona: la mecánica que ya conoces sigue en su sitio.\n\n🧰 Lo preparamos y lo probamos en taller, para que la parada en tu planta sea mínima.\n\n📄 Documentación actualizada: vuelves a saber qué hace tu máquina y cómo modificarla.\n\n🖥️ Y una pantalla nueva que el operario entiende desde el primer turno.\n\n¿Qué máquina de tu nave trabaja bien y depende de un control que ya nadie fabrica?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Retrofit #ModernizaciónIndustrial #AutomatizaciónIndustrial #IndustriaValenciana #Velmek"
+  },
+  {
+    "slug": "ritmia",
+    "imgs": [
+      "final/ritmia-1.png",
+      "final/ritmia-2.png",
+      "final/ritmia-3.png"
+    ],
+    "texto": "Las once de la mañana, tres paros en la línea 2: ¿por qué?\n\nEl encargado de turno recorre la nave de inyección con la libreta en la mano y apunta los paros de memoria. Cuando esos apuntes llegan al Excel, el turno ya ha terminado. Con el OEE en tiempo real, la respuesta está en pantalla mientras todavía se puede actuar.\n\n📊 Tablero de planta en directo: estado de cada máquina, OEE del turno, piezas buenas y malas.\n\n⏱️ Cada paro con su motivo: las alarmas de la máquina se traducen solas en causa y el operario codifica con un toque en la tablet.\n\n📉 Pareto de causas de paro, para saber por dónde empezar.\n\n📺 Modo TV para la pantalla grande de la nave e informes de turno en PDF.\n\n🔌 Conexión con máquinas de cualquier marca y antigüedad.\n\n¿Tu encargado sabe ahora mismo qué máquina está parada y por qué motivo?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #OEE #Industria40 #Plástico #Velmek"
+  },
+  {
+    "slug": "postcosecha",
+    "imgs": [
+      "final/postcosecha.jpg"
+    ],
+    "texto": "La balsa de tratamiento, con ojos: medida en continuo\n\nPlena campaña de cítricos. El responsable de calidad de la central llena un bote en la balsa y lo envía al laboratorio; la respuesta tardará días y la línea no se detiene a esperarla. Lo mismo ocurre con el caqui, semanas después.\n\n🧪 Medimos la concentración del tratamiento en continuo y de forma automática: toma de muestras, filtrado y análisis.\n\n🎯 Con una medida fiable, la dosis se corrige en el momento y el proceso se controla solo.\n\n🗂️ Cada tratamiento queda registrado, lote a lote.\n\n🏅 Nuestro equipo es inventor de una patente de medida en continuo y dosificación automática de corrección.\n\n¿Cómo sabes hoy qué concentración tiene la balsa por la que está pasando tu fruta?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Postcosecha #Cítricos #ControlDeProcesos #Agroalimentario #Velmek"
+  },
+  {
+    "slug": "lotea",
+    "imgs": [
+      "final/lotea-1.png",
+      "final/lotea-2.png",
+      "final/lotea-3.png"
+    ],
+    "texto": "Una reclamación, un lote y la respuesta en un clic\n\nLlama un cliente con una reclamación y el responsable de calidad empieza a abrir carpetas: albaranes, partes de fabricación, certificados de proveedor. En una empresa de alimentación o en una fábrica de mueble, esa búsqueda decide la tarde entera. Con un inventario de fábrica por lotes y números de serie, es una consulta.\n\n🔎 Genealogía del lote: hacia atrás, materias primas y proveedores; hacia delante, productos y clientes.\n\n📥 Cada entrada de proveedor, con su lote, su caducidad y su certificado de calidad.\n\n🏭 Órdenes de fabricación con consumo por lote y bloqueo automático de los lotes caducados.\n\n📱 Inventario con lector desde el móvil o la PDA.\n\n🌳 Origen EUDR por lote: parcelas sobre mapa satélite y declaración de diligencia debida.\n\n¿Podrías decir ahora qué clientes recibieron producto de un lote concreto de materia prima?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Trazabilidad #Lotes #EUDR #Velmek"
+  },
+  {
+    "slug": "plc",
+    "imgs": [
+      "final/plc.jpg"
+    ],
+    "ia": true,
+    "texto": "El programa de tu máquina, escrito para que se entienda\n\nViernes por la tarde en un polígono de Paterna. La línea se queda detenida en un paso del ciclo y el encargado abre el cuadro: dentro hay un PLC cuyo programa nadie de la casa ha visto nunca. Así se trabaja cuando la automatización llega sin documentar.\n\n⚙️ Programamos PLC y accionamientos para procesos complejos y críticos, donde un error sale caro.\n\n🧰 El cuadro de control sale de nuestro taller preparado y probado: la parada en tu planta es mínima.\n\n📚 Entregamos documentación completa y trabajamos con estándares abiertos.\n\n🤝 Hablas siempre con quien diseña la solución.\n\n¿Tienes el programa de tus máquinas, comentado y al día, guardado en tu empresa?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#PLC #AutomatizaciónIndustrial #CuadrosDeControl #ControlDeProcesos #Velmek"
+  },
+  {
+    "slug": "atisba",
+    "imgs": [
+      "final/atisba-1.png",
+      "final/atisba-2.png",
+      "final/atisba-3.png"
+    ],
+    "texto": "Software industrial: la inspección que mantiene la vista fresca todo el turno\n\nAl final de la línea, una persona revisa pieza a pieza durante ocho horas. En una baldosa, en una pieza inyectada o en un juguete de la Foia de Castalla, el defecto pequeño es el que cuesta ver a última hora. Una cámara con visión artificial e IA mira todas las piezas con el mismo criterio.\n\n📷 Aprende cómo es una pieza buena con 50 fotos, sin meses de piloto.\n\n🔥 Señala el defecto con su mapa de calor y explica qué es y dónde está.\n\n🚨 Si la tasa de rechazo se dispara, avisa e indica la máquina que lo está causando.\n\n📊 Control estadístico por turno, lote, máquina y tipo de defecto.\n\n📄 Cada lote sale con su informe de calidad y la evidencia para la auditoría.\n\n¿Quién revisa tus piezas a última hora del turno, y con qué criterio?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #VisiónArtificial #ControlDeCalidad #InteligenciaArtificial #Velmek"
+  },
+  {
+    "slug": "equipos",
+    "imgs": [
+      "final/equipos.jpg"
+    ],
+    "texto": "Cuando el catálogo se acaba, empieza el diseño a medida\n\nEl gerente ha recorrido ferias y catálogos y la conclusión es siempre la misma: la máquina que su proceso necesita no la fabrica nadie. Pasa a menudo en oficios muy propios de aquí, del calzado del Vinalopó al textil de Alcoi y Ontinyent.\n\n⚙️ Diseñamos, construimos y ponemos en marcha equipos a medida: medida y análisis en línea, dosificación y mezcla, máquinas especiales.\n\n🔩 Mecánica, electrónica, control y software en un mismo equipo.\n\n💡 Si la idea es tuya, la convertimos en un producto que funciona, y sigue siendo tuya.\n\n🧪 También prototipos, bancos de ensayo y equipos de laboratorio.\n\n📐 Avanzamos por fases: cada una termina con un resultado y una decisión.\n\n¿Qué operación de tu planta se sigue haciendo a mano porque no existe la máquina?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#MaquinariaEspecial #EquiposAMedida #Mecatrónica #Ingeniería #Velmek"
+  },
+  {
+    "slug": "hmi",
+    "imgs": [
+      "final/hmi.jpg"
+    ],
+    "ia": true,
+    "texto": "Una pantalla de máquina se diseña para quien la mira a las tres de la madrugada\n\nSalta una alarma en la línea y el operario del turno de noche pulsa «aceptar» sin leerla: en la lista hay decenas iguales. La pantalla tiene todos los datos del proceso y ninguno le dice qué hacer ahora.\n\n🖥️ Sinópticos claros del proceso, pensados para el operario.\n\n🔔 Alarmas útiles: solo las que importan, cada una con su causa.\n\n📈 Históricos, trazabilidad e informes de cada turno y cada lote, para quien decide.\n\n🔗 HMI y SCADA a medida, integrados con tu ERP y con máquinas de cualquier marca y antigüedad.\n\n¿Cuántas alarmas de tu línea se aceptan cada turno sin que nadie las lea?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#HMI #SCADA #SoftwareIndustrial #AutomatizaciónIndustrial #Velmek"
+  },
+  {
+    "slug": "dosificacion",
+    "imgs": [
+      "final/dosificacion.jpg"
+    ],
+    "texto": "Cera con sólidos y fruta a ritmo variable: la dosis también se diseña\n\nEl operario de la línea de encerado ajusta el dosificador a primera hora. A media mañana cambia el ritmo de la fruta, cambia la viscosidad del producto y la dosis ya es otra. En las centrales de cítricos, la cera con partículas pone a prueba cualquier equipo estándar.\n\n🔍 Empezamos por lo que el equipo estándar pasa por alto: cómo varía de verdad el caudal de fruta y cómo se comporta un fluido con sólidos.\n\n⚙️ Rediseñamos la dosificación con medida continua del caudal y control en lazo cerrado.\n\n🖥️ Una pantalla sencilla, para que el operario calibre en minutos.\n\n🛠️ Piezas de desgaste pensadas para durar toda la temporada.\n\n¿Tu dosificador aplica la misma dosis cuando la línea va llena que cuando va a medias?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Dosificación #Postcosecha #Cítricos #ControlDeProcesos #Velmek"
+  },
+  {
+    "slug": "planifica",
+    "imgs": [
+      "final/planifica-1.png",
+      "final/planifica-2.png",
+      "final/planifica-3.png"
+    ],
+    "texto": "Lunes, ocho de la mañana: entra un pedido urgente\n\nEl jefe de producción acababa de cerrar el Excel de la semana. Ahora toca rehacerlo a mano, llamar a comercial y calcular de cabeza qué entregas se mueven. En un taller de mueble o en una planta de inyección, esa escena se repite varias veces por semana. Con planificación a capacidad finita, se resuelve en pantalla.\n\n📅 Diagrama de Gantt de arrastrar y soltar: mueves una operación y el resto se recalcula.\n\n⚡ Simulas el pedido urgente antes de aceptarlo: cuándo saldría y qué órdenes retrasa.\n\n⏰ Avisos de retraso frente a la fecha de entrega.\n\n🏭 Carga por máquina y día, con turnos y festivos.\n\n📈 Con la planta conectada, la capacidad sale del rendimiento real de las máquinas.\n\n¿Cuánto tardas en saber si puedes aceptar un pedido urgente sin retrasar los demás?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #PlanificaciónDeProducción #Fabricación #Industria40 #Velmek"
+  },
+  {
+    "slug": "soporte",
+    "imgs": [
+      "final/soporte.jpg"
+    ],
+    "texto": "Tres presupuestos sobre la mesa y una pregunta: ¿cuál resuelve el problema?\n\nEl gerente quiere modernizar la línea y cada proveedor le propone una cosa distinta. Mientras tanto, el jefe de mantenimiento sigue rearmando la misma avería cada semana. El primer paso es saber con certeza qué está fallando.\n\n🔎 Diagnóstico técnico en planta: la causa del problema, las alternativas de solución y su coste y plazo, en un informe claro.\n\n📋 Estudios de viabilidad y auditorías de modernización de líneas y plantas.\n\n⚖️ Si vas a comprar a terceros, te ayudamos a definir qué necesitas y a comparar ofertas con criterio independiente.\n\n🛠️ Y después seguimos a tu lado: soporte remoto y presencial, mantenimiento preventivo con informe de cada visita, reparaciones y repuestos.\n\n¿Sabes cuál es la causa real de la avería que más se repite en tu planta?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#DiagnósticoIndustrial #MantenimientoIndustrial #Ingeniería #IndustriaValenciana #Velmek"
+  },
+  {
+    "slug": "iiot",
+    "imgs": [
+      "final/iiot.jpg"
+    ],
+    "ia": true,
+    "texto": "La máquina nueva y la de hace treinta años, en el mismo cuadro de mando\n\nEn la misma nave conviven una máquina recién estrenada y otra con media vida de servicio. El gerente quiere saber cuánto ha producido hoy cada una, y lo que recibe es un parte en papel a la mañana siguiente. Conectarlas a las dos es el punto de partida.\n\n🔌 Conectamos máquinas nuevas y antiguas, de cualquier marca.\n\n📡 Telemetría de equipos remotos: los datos llegan aunque la máquina esté lejos.\n\n📊 Cuadros de mando con OEE, consumos, mermas y paradas.\n\n🔗 Integración con tu ERP.\n\n🔓 Estándares abiertos, y tus datos son siempre tuyos.\n\n¿Qué dato de tu planta te gustaría ver hoy en el móvil en lugar de mañana en un papel?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#IIoT #Industria40 #Conectividad #DatosIndustriales #Velmek"
+  },
+  {
+    "slug": "electronica",
+    "imgs": [
+      "final/electronica.jpg"
+    ],
+    "ia": true,
+    "texto": "Si el sensor que necesitas no existe, se diseña\n\nEl responsable de calidad sabe exactamente qué variable quiere vigilar en su proceso. Lo que no encuentra, en ningún catálogo, es el instrumento que la mida. Ocurre en procesos muy específicos, del esmalte cerámico de Castellón a la alimentación.\n\n🔬 Sensórica e instrumentación para medir lo que tu proceso necesita.\n\n🧩 Electrónica a medida, integrada con la mecánica y el control del equipo.\n\n🧪 Prototipo probado en taller antes de fabricar.\n\n📦 Del prototipo al equipo funcionando en tu planta.\n\n🤝 Mecánica, electrónica, control y software en un mismo equipo de trabajo.\n\n¿Qué variable de tu proceso controlarías mejor si pudieras medirla en la propia línea?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#ElectrónicaAMedida #Sensórica #Instrumentación #Ingeniería #Velmek"
+  },
+  {
+    "slug": "estibo",
+    "imgs": [
+      "final/estibo-1.png",
+      "final/estibo-2.png",
+      "final/estibo-3.png"
+    ],
+    "texto": "Software industrial: el almacén donde cada palé tiene dirección\n\nEl camión espera en el muelle y el carretillero da la tercera vuelta al pasillo buscando un palé que ayer estaba ahí. En los almacenes logísticos y de distribución de los polígonos de Paterna, ese rato se repite muchas veces al día. Un sistema de gestión de almacén pone cada cosa en su hueco.\n\n🗺️ Mapa de ubicaciones y plano de la nave con la ocupación.\n\n📦 Recepción con escáner sobre la etiqueta del proveedor y ubicación sugerida para cada palé.\n\n⏳ Stock por ubicación, lote y caducidad, con FIFO o FEFO.\n\n🚶 Picking por oleadas con ruta optimizada, validando hueco y artículo en la PDA.\n\n🧾 Verificación, embalaje y etiqueta de envío, y facturación del servicio logístico por cliente.\n\n¿Tu almacén sabe dónde está cada palé, o lo sabe la persona que lo colocó?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Almacén #Logística #SGA #Velmek"
+  },
+  {
+    "slug": "metodo",
+    "imgs": [
+      "final/metodo.png"
+    ],
+    "ia": false,
+    "texto": "Un proyecto de ingeniería, decidido paso a paso\n\nEl gerente de una pyme industrial tiene claro el problema de su proceso y quiere ver la solución funcionando antes de comprometer el proyecto completo. Por eso trabajamos por fases: cada una termina con un resultado y una decisión que tomas tú.\n\n1️⃣ Nos cuentas tu problema.\n\n2️⃣ Diagnóstico: qué pasa y qué solución tiene sentido.\n\n3️⃣ Viabilidad y prototipo: la solución se valida antes de seguir.\n\n4️⃣ Desarrollo y puesta en marcha, llave en mano, probado en taller y en tu planta.\n\n5️⃣ Soporte: seguimos a tu lado.\n\n¿Qué problema de tu planta llevas tiempo queriendo resolver y sigue esperando su momento?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Ingeniería #ProyectosLlaveEnMano #IndustriaValenciana #Velmek"
+  },
+  {
+    "slug": "control",
+    "imgs": [
+      "final/control.jpg"
+    ],
+    "texto": "El proceso que hoy vigila una persona puede regularse solo\n\nEl operario se acerca al depósito cada media hora, mira el indicador y retoca la válvula a mano. El pH sube, baja y vuelve a subir, y el laboratorio confirma el resultado cuando el lote ya está hecho. Es una escena habitual en alimentación y en los acabados textiles de Alcoi y Ontinyent.\n\n🎯 Resolvemos el lazo completo: una medida fiable, un actuador adecuado y un algoritmo de control a la altura del proceso.\n\n💧 Procesos difíciles: dosificación, pH, cloro, temperatura y mezclas.\n\n🔄 Retrofit: renovamos el control, los accionamientos y las pantallas obsoletos, y conservamos lo que funciona.\n\n🧰 Todo preparado y probado en taller, para que la parada en tu planta sea mínima.\n\n¿Qué variable de tu proceso se sigue corrigiendo a mano, turno tras turno?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#ControlDeProcesos #AutomatizaciónIndustrial #Retrofit #Industria #Velmek"
+  },
+  {
+    "slug": "averix",
+    "imgs": [
+      "final/averix-1.png",
+      "final/averix-2.png",
+      "final/averix-3.png"
+    ],
+    "texto": "Software industrial: tu servicio técnico responde también el sábado por la noche\n\nA un cliente se le para la máquina en plena campaña y escribe al fabricante. El técnico que conoce ese modelo de memoria está de descanso, o en otra puesta en marcha. Para los fabricantes valencianos de maquinaria y equipos, el soporte con IA mantiene ese conocimiento siempre disponible.\n\n📸 El cliente envía por WhatsApp una foto de la pantalla o de la placa: el código de error y el número de serie se leen solos.\n\n🌍 Recibe la respuesta en su idioma, con los pasos del manual de su máquina exacta.\n\n🛡️ Los procedimientos peligrosos pasan siempre a un técnico.\n\n🧾 Si hace falta intervenir, se abre el parte con el número de serie, la garantía y el recambio.\n\n📊 Panel con las averías frecuentes por modelo y los viajes evitados.\n\n¿Qué ocurre hoy cuando un cliente te escribe fuera de horario con la máquina parada?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #ServicioTécnico #Maquinaria #InteligenciaArtificial #Velmek"
+  },
+  {
+    "slug": "portatil",
+    "imgs": [
+      "final/portatil.jpg"
+    ],
+    "ia": true,
+    "texto": "El análisis va a la central, en lugar de la muestra al laboratorio\n\nEl técnico llega a la central hortofrutícola a primera hora, toma la muestra de la balsa de tratamiento y la analiza allí mismo, junto a la línea. A media mañana ya está en la siguiente planta de la comarca, con el mismo equipo portátil y semiautomático.\n\n⏱️ Entre uno y tres resultados al día, sin esperar al laboratorio.\n\n🎯 El tratamiento se corrige el mismo día.\n\n🚐 Un solo equipo atiende varias plantas en una jornada, o trabaja fijo en tu laboratorio.\n\n🍊 Pensado para postcosecha y tratamiento de fruta, de los cítricos al caqui.\n\n¿Cuántos días pasan en tu central entre tomar la muestra y conocer el resultado?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#Postcosecha #Análisis #Cítricos #ControlDeCalidad #Velmek"
+  },
+  {
+    "slug": "compras-ia",
+    "imgs": [
+      "final/compras-ia-1.png",
+      "final/compras-ia-2.png",
+      "final/compras-ia-3.png"
+    ],
+    "texto": "Cinco ofertas, cinco formatos y una sola tabla para decidir\n\nLa responsable de compras tiene abiertas las ofertas de cinco proveedores: un PDF, un Excel, dos correos y la foto de un presupuesto. Cada uno con su unidad, sus portes y su plazo. Antes de comparar, hay que pasarlo todo a mano a una hoja. Esa parte la hace la IA.\n\n📨 Petición de oferta a varios proveedores por correo, con un formulario en su idioma.\n\n🤖 La IA lee PDF, Excel, correos y fotos; cada dato va con la frase exacta de su documento.\n\n⚖️ Comparativa en la misma unidad y con el coste puesto en almacén: portes, plazo y forma de pago.\n\n📈 Histórico de precios por artículo y proveedor, con alertas de subida.\n\n📋 Homologación de proveedores: documentos con caducidad, recordatorios y evaluación trimestral.\n\n¿Cuánto tiempo dedica tu equipo de compras a copiar datos antes de poder comparar?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Compras #Proveedores #InteligenciaArtificial #Velmek"
+  },
+  {
+    "slug": "banco",
+    "imgs": [
+      "final/banco.jpg"
+    ],
+    "ia": true,
+    "texto": "Un banco de ensayo a medida: del «creemos que aguanta» al dato\n\nEl ingeniero de producto tiene el prototipo sobre la mesa del taller y una reunión de diseño por delante. Necesita saber cómo se comporta de verdad, y el equipo capaz de medirlo no se vende. En el juguete de la Foia de Castalla, en el calzado o en un centro de investigación, la respuesta es la misma: construirlo.\n\n🧪 Sensorización, actuadores, control automático y cálculo en tiempo real.\n\n🔁 Ensayos repetibles y comparables, uno tras otro.\n\n📊 Decisiones de diseño basadas en datos.\n\n🏛️ Para empresas que desarrollan producto y para centros de investigación.\n\n¿Qué decisión de diseño tomarías con más seguridad si pudieras ensayarla antes?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#BancoDeEnsayo #DesarrolloDeProducto #Investigación #Ingeniería #Velmek"
+  },
+  {
+    "slug": "planta-3d",
+    "imgs": [
+      "final/planta3d-1.png",
+      "final/planta3d-2.png",
+      "final/planta3d-3.png"
+    ],
+    "texto": "Software industrial: la planta se ve desde cualquier sitio\n\nEl director de planta está de viaje y le avisan de que la línea 3 se ha parado. Abre el portátil y ahí está: la nave entera en 3D, con esa máquina en rojo y el coste de la parada corriendo. Así se ve una fábrica cuando sus máquinas están conectadas.\n\n🏭 Cada máquina con su estado y su OEE, en vivo.\n\n📦 Cada orden con su lote, y el cuello de botella de cada línea a la vista.\n\n🛠️ Un clic y el servicio técnico recibe el parte, con el número de serie de la máquina.\n\n⚡ Energía: la IA detecta el consumo de más y propone cómo ahorrarlo.\n\n⏪ Repetición del turno, para ver dónde se fue el tiempo.\n\n¿Cuánto tardas en enterarte de una parada cuando no estás en la nave?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #Industria40 #OEE #Velmek"
+  },
+  {
+    "slug": "agro",
+    "imgs": [
+      "final/agro.jpg"
+    ],
+    "texto": "La finca, sector a sector, en la pantalla\n\nEl agricultor recorre la finca en coche para abrir válvulas y agacharse a tocar la tierra: así decide si el riego ha sido suficiente. En los campos de cítricos y caqui y en los invernaderos valencianos, buena parte del día se va en ir a mirar.\n\n🌱 Sensores en campo e invernadero, con telemetría y control remoto.\n\n💧 Riego y abonado, temperatura y humedad, bajo control.\n\n🧪 Medida de concentraciones de producto y de otras variables de campo.\n\n📲 Los datos llegan a quien decide, sin visitar cada sector.\n\n⚙️ Y maquinaria que sustituye aplicaciones químicas por soluciones mecánicas.\n\n¿Cuántos kilómetros haces cada semana solo para comprobar que todo va bien?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#AgriculturaDePrecisión #IoT #Riego #Invernaderos #Velmek"
+  },
+  {
+    "slug": "presentacion",
+    "imgs": [
+      "final/presentacion.png"
+    ],
+    "ia": false,
+    "texto": "Un problema de planta, un solo equipo para resolverlo\n\nEl gerente de una fábrica tiene un problema de proceso y cuatro interlocutores: el taller mecánico, el electrónico, el programador del PLC y la empresa de software. En Velmek, en Paterna, esas cuatro disciplinas trabajan juntas, del problema a la solución funcionando en tu planta.\n\n⚙️ Equipos y sistemas a medida.\n\n🎛️ Automatización y control de procesos.\n\n🖥️ Software industrial, datos e IA.\n\n🔎 Diagnóstico y soporte.\n\n💡 Y si la idea es tuya, ponemos la ingeniería para convertirla en un producto.\n\n¿Con cuántos proveedores distintos tienes que hablar hoy para resolver un solo problema técnico?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#DesarrolloTecnológico #IngenieríaIndustrial #Automatización #Paterna #Velmek"
+  },
+  {
+    "slug": "ofertec",
+    "imgs": [
+      "final/ofertec-1.png",
+      "final/ofertec-2.png",
+      "final/ofertec-3.png"
+    ],
+    "texto": "La petición de oferta que hoy espera turno puede salir esta misma tarde\n\nLlega una petición con decenas de páginas de planos y listas de equipos. El técnico que sabe valorarla está en una puesta en marcha y volverá en unos días. En las ingenierías, instaladoras y fabricantes de equipos a medida, las ofertas hacen cola detrás de la obra. La IA adelanta el trabajo.\n\n📎 Lee el correo, los planos y las listas de equipos, y extrae partidas y cantidades con su cita.\n\n🔁 Localiza las tres ofertas más parecidas del histórico, con su precio y su resultado.\n\n🧮 Calcula el precio con la tarifa vigente del proveedor y tu margen objetivo.\n\n📄 Genera la oferta técnica y económica con tu plantilla, en Word y PDF, en el idioma del cliente.\n\n📈 Seguimiento de cada oferta y previsión de ventas.\n\n¿Cuántas peticiones tienes ahora mismo esperando a que alguien encuentre el momento de estudiarlas?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#SoftwareIndustrial #OfertasTécnicas #Ingeniería #InteligenciaArtificial #Velmek"
+  },
+  {
+    "slug": "prototipo",
+    "imgs": [
+      "final/prototipo.jpg"
+    ],
+    "ia": true,
+    "texto": "De la libreta del taller al equipo que funciona\n\nEl encargado lleva años con una idea dibujada en una libreta: un mecanismo, un útil, una forma mejor de hacer el trabajo de cada día. Sabe que funcionaría. Lo que necesita es quien la calcule, la diseñe y la construya. Ese camino lo recorremos contigo.\n\n1️⃣ Entendemos la idea y lo que tiene que conseguir.\n\n2️⃣ Modelamos y calculamos lo que pasa de verdad.\n\n3️⃣ Diseñamos y prototipamos, para probar antes de fabricar.\n\n4️⃣ Fabricamos y probamos, en taller y en planta.\n\n💡 Nosotros ponemos la ingeniería; la idea sigue siendo tuya.\n\n¿Qué idea tienes guardada en un cajón esperando a alguien que sepa construirla?\n\nCuéntanos tu problema. La primera conversación técnica es gratuita.\n\n🌐 velmek.com\n\n#DesarrolloDeProducto #Prototipos #Innovación #Ingeniería #Velmek"
+  }
+]

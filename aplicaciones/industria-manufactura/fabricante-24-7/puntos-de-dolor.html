@@ -1,0 +1,144 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Fabricante 24/7 · Puntos de dolor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Familjen+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 14mm 15mm 14mm;
+  @bottom-left { content: "Fabricante 24/7 · Puntos de dolor · Uso interno del comercial"; font: 600 7.2pt Inter, sans-serif; color: #949AA3; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 600 7.2pt Inter, sans-serif; color: #949AA3; } }
+:root { --ink: #15181D; --brand: #D9541E; --brand2: #A63C10; --soft: #F8DCCB; --softer: #FDF1EA; --bg: #F5F4F1; --line: #E0DDD6; --muted: #5F646C; --hi: #F5A06E;
+  --ok: #15803D; --ok-bg: #ECFDF3; --ok-line: #BBF7D0; --ko: #B42318; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: Inter, 'Helvetica Neue', Arial, sans-serif; color: var(--ink); font-size: 9.2pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+h1, h2, h3, .wm { font-family: 'Familjen Grotesk', Inter, sans-serif; letter-spacing: -0.02em; }
+a { color: var(--brand2); text-decoration: none; word-break: break-all; }
+.hero { background: radial-gradient(120% 90% at 85% 0%, #5B2A12 0%, #15181D 60%, #0D0F12 100%); color: #fff; border-radius: 5mm; padding: 7.5mm 10mm 7mm; margin-bottom: 4.5mm; }
+.brandrow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5mm; }
+.wm { display: flex; align-items: center; gap: 2.6mm; font-weight: 700; font-size: 13pt; color: #fff; }
+.logo { width: 7.5mm; height: 7.5mm; flex: none; }
+.tag { font-size: 7.4pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+.eyebrow { display: inline-block; font-size: 7.6pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--hi); border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.07); padding: 3px 9px; border-radius: 99px; }
+h1 { font-size: 20pt; line-height: 1.12; font-weight: 700; margin: 3mm 0 2.5mm; color: #fff; }
+h1 em { font-style: normal; color: var(--hi); }
+.hero .lead { font-size: 10pt; color: rgba(255,255,255,.78); max-width: 168mm; }
+h2 { font-size: 13pt; font-weight: 700; margin: 4.2mm 0 2.2mm; display: flex; align-items: center; gap: 2.5mm; break-after: avoid; }
+h2 .n { display: inline-grid; place-items: center; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: var(--brand); color: #fff; font: 700 8.5pt Inter, sans-serif; letter-spacing: 0; }
+h2 .sub { font: 500 8.4pt Inter, sans-serif; color: var(--muted); letter-spacing: 0; margin-left: auto; }
+h3 { font-size: 10.4pt; font-weight: 700; }
+sup.f { font-size: 6.4pt; font-weight: 700; color: var(--brand2); margin-left: .3mm; }
+table.quien { width: 100%; border-collapse: separate; border-spacing: 0; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; font-size: 8.6pt; }
+table.quien th { background: var(--softer); color: var(--brand2); text-align: left; font-size: 7.1pt; text-transform: uppercase; letter-spacing: .1em; padding: 1.8mm 3mm; border-bottom: .3mm solid var(--line); }
+table.quien td { padding: 1.8mm 3mm; vertical-align: top; border-top: .3mm solid var(--line); }
+table.quien tr:nth-child(2) td { border-top: 0; }
+table.quien td:first-child { font-weight: 700; width: 44mm; }
+.nota { font-size: 8.3pt; color: var(--muted); margin-top: 1.8mm; }
+.dolor { border: .3mm solid var(--line); border-radius: 3.5mm; margin-bottom: 2.4mm; break-inside: avoid; overflow: hidden; }
+.dolor .cab { display: flex; gap: 3mm; align-items: baseline; padding: 2.4mm 4mm 2mm; background: var(--softer); border-bottom: .3mm solid var(--line); }
+.dolor .cab .k { flex: none; font: 800 9pt Inter, sans-serif; color: #fff; background: var(--brand); border-radius: 1.6mm; padding: .4mm 1.8mm; }
+.dolor .cab h3 { flex: 1; }
+.dolor .cab .app { font-size: 7.4pt; font-weight: 700; color: var(--brand2); text-transform: uppercase; letter-spacing: .1em; }
+.dolor .voz { font-style: italic; color: var(--brand2); font-weight: 500; padding: 2mm 4mm 0; }
+.dolor .filas { display: grid; grid-template-columns: 1fr 1fr; gap: 0 5mm; padding: 1.6mm 4mm 2.4mm; }
+.dolor .lbl { font-size: 6.9pt; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; margin-bottom: .6mm; }
+.dolor .cuesta .lbl { color: var(--ko); }
+.dolor .resuelve .lbl { color: var(--ok); }
+.dolor p { font-size: 8.7pt; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.box { border: .3mm solid var(--line); border-radius: 3.5mm; padding: 3.2mm 4mm; break-inside: avoid; }
+ul.l { list-style: none; }
+ul.l li { position: relative; padding-left: 4.5mm; margin-bottom: 1.3mm; font-size: 8.7pt; }
+ul.l li::before { content: ''; position: absolute; left: .5mm; top: 1.7mm; width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--brand); }
+ol.preg { list-style: none; counter-reset: q; columns: 2; column-gap: 6mm; }
+ol.preg li { counter-increment: q; position: relative; padding-left: 6mm; margin-bottom: 1.7mm; break-inside: avoid; font-size: 8.8pt; }
+ol.preg li::before { content: counter(q); position: absolute; left: 0; top: .2mm; width: 4.3mm; height: 4.3mm; border-radius: 50%; background: var(--soft); color: var(--brand2); font: 800 6.8pt/4.3mm Inter, sans-serif; text-align: center; }
+.obj { break-inside: avoid; display: grid; grid-template-columns: 56mm 1fr; gap: 4mm; padding: 2mm 0; border-top: .3mm solid var(--line); font-size: 8.7pt; }
+.obj:first-of-type { border-top: 0; }
+.ok { background: var(--ok-bg); border-color: var(--ok-line); }
+.ok h3 { color: var(--ok); }
+.ok ul.l li::before { background: var(--ok); }
+.box h3 { margin-bottom: 1.8mm; font-size: 9.8pt; }
+.cifra { background: var(--ink); color: #fff; border-radius: 3.5mm; padding: 3.5mm 5mm; display: grid; grid-template-columns: auto 1fr; gap: 5mm; align-items: center; break-inside: avoid; }
+.cifra b { font-family: 'Familjen Grotesk'; font-size: 19pt; color: var(--hi); white-space: nowrap; }
+.cifra span { font-size: 8.8pt; color: rgba(255,255,255,.82); }
+ol.fuentes { padding-left: 5mm; font-size: 7.1pt; line-height: 1.35; color: var(--muted); }
+ol.fuentes li { margin-bottom: .8mm; break-inside: avoid; }
+ol.fuentes li b { color: var(--ink); font-weight: 600; }
+.cierre { margin: -1mm 0 2.2mm; font-size: 7.8pt; color: var(--muted); break-after: avoid; }
+</style></head><body>
+<section class="hero"><div class="brandrow"><span class="wm"><svg class="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#D9541E"/><path d="M45.5 20.5A18 18 0 1 1 18.2 21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M32 21v12l8 5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.2" cy="21" r="4.5" fill="#FFD3B8"/></svg><span>Fabricante 24/7</span></span><span class="tag">Guía para el comercial</span></div>
+<span class="eyebrow">Puntos de dolor</span>
+<h1>Su oficina técnica vende, certifica y atiende.<br><em>Fabricante 24/7 le devuelve esas horas.</em></h1>
+<p class="lead">Para fabricantes de maquinaria y equipos de 20 a 250 personas que venden máquinas configurables y exportan: hornos, maquinaria cerámica, envasado y alimentaria, maquinaria agrícola, climatización industrial. Tres herramientas en un paquete: Ofertec con configurador 3D (vender), Conformia (marcado CE y ciberresiliencia) y Averix (servicio técnico con IA por WhatsApp).</p></section>
+
+<h2><span class="n">1</span>A quién se le vende</h2>
+<table class="quien"><tr><th>Dónde</th><th>Decide (firma)</th><th>Lo usa cada día</th></tr>
+<tr><td>Fabricante de maquinaria que exporta</td><td>Gerente o director general</td><td>Oficina técnica, comerciales y servicio técnico</td></tr>
+<tr><td>Máquinas a medida o por configuración</td><td>Director comercial</td><td>Comerciales (configurador delante del cliente) y técnico de ofertas</td></tr>
+<tr><td>Máquinas con PLC o conexión remota</td><td>Director técnico o de calidad</td><td>Oficina técnica, calidad y responsable de software y electrónica</td></tr>
+<tr><td>Parque instalado grande en Europa</td><td>Responsable de servicio posventa</td><td>Técnicos SAT y el técnico senior</td></tr>
+</table>
+<p class="nota">Dónde están: AFM Cluster (más de 800 empresas) y SERCOBE (unas 400 entidades vinculadas) <sup class="f">[3,4]</sup>; en España hay unos 3.000-4.000 fabricantes de maquinaria y equipos.</p>
+
+<h2><span class="n">2</span>Los 6 puntos de dolor<span class="sub">en sus palabras · lo que cuesta · lo que hace Fabricante 24/7</span></h2>
+<div class="dolor"><div class="cab"><span class="k">1</span><h3>La oferta de una máquina a medida tarda días</h3><span class="app">Ofertec · configurador 3D</span></div>
+<p class="voz">«Cada vez que un cliente cambia una opción, la oficina técnica rehace el plano y el precio.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p><b>2-3 días</b> de oficina técnica por oferta, y combinaciones imposibles que se descubren en fabricación. El cliente compara con quien responde antes.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>El comercial configura la máquina en 3D delante del cliente: el precio sale con sus tarifas y márgenes, las reglas explican cada incompatibilidad y la oferta en PDF (vistas con cotas y lista de materiales) sale con un clic, en el idioma del cliente. Enlace público para que el cliente configure desde su web.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">2</span><h3>Las peticiones por correo se comen al técnico</h3><span class="app">Ofertec</span></div>
+<p class="voz">«Los precios dependen de quién hace la oferta y de lo que recuerda.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Horas leyendo planos, pliegos privados y listas de equipos. Con 20 ofertas al mes de 4 horas: <b>32 h al mes recuperables, 1.120 €</b> a 35 €/h.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Lee el correo y los adjuntos, saca partidas con la cita a la página, busca las 3 ofertas parecidas del histórico (ganadas y perdidas), pone el precio con la tarifa vigente y entrega la oferta en Word y PDF con la plantilla de la empresa.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">3</span><h3>El nuevo Reglamento de Máquinas</h3><span class="app">Conformia</span></div>
+<p class="voz">«Nuestro expediente CE son carpetas de Word que nadie relaciona con los números de serie.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Desde el <b>20 de enero de 2027</b> cada máquina nueva va con expediente, declaración e instrucciones según el Reglamento (UE) 2023/1230 <sup class="f">[1]</sup>, con requisitos nuevos de ciberseguridad e instrucciones digitales, y se conserva 10 años.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Expediente por modelo y número de serie con versiones (lo de la Directiva se aprovecha), requisitos con evidencias que propone la IA desde la memoria técnica, evaluación de riesgos guiada, declaración UE en 5 idiomas y placa con CE y QR.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">4</span><h3>El software de la máquina y la notificación en 24 horas</h3><span class="app">Conformia</span></div>
+<p class="voz">«La prensa lleva un PLC con acceso remoto. ¿Quién vigila eso?»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Desde el <b>11 de septiembre de 2026</b>, una vulnerabilidad explotada en un producto con elementos digitales se comunica a ENISA en 24 horas, con notificación a las 72 horas e informe final <sup class="f">[2]</sup>.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>SBOM por modelo cruzado con los catálogos de vulnerabilidades explotadas, notificación preparada con la cuenta atrás de 24 h, 72 h e informe final, y periodo de soporte por modelo.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">5</span><h3>El SAT contesta lo mismo una y otra vez</h3><span class="app">Averix</span></div>
+<p class="voz">«Si Vicent está de vacaciones, nadie sabe qué cambió en la revisión 3 del cuadro.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Códigos de error, rearmes y referencias de recambio que resuelve el técnico senior. Con 60 h al mes de primer nivel: <b>2.100 €/mes</b> a 35 €/h, y un saber que no está escrito.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>El cliente manda la foto de la alarma por WhatsApp; Averix lee código y número de serie y responde con los pasos literales del manual y la página. Los técnicos tienen su chat con boletines, averías resueltas y entrevistas al senior.</p></div></div></div>
+<div class="dolor"><div class="cab"><span class="k">6</span><h3>Clientes en el extranjero y técnicos de viaje</h3><span class="app">Averix · Conformia</span></div>
+<p class="voz">«Mandamos un técnico a Francia por algo que se arreglaba con un ajuste.»</p>
+<div class="filas"><div class="cuesta"><div class="lbl">Lo que le cuesta</div><p>Viajes de técnico para averías resolubles a distancia: 4 al mes a 250 € son <b>1.000 €/mes</b>. Y cada país pide la declaración y las instrucciones en su lengua.</p></div>
+<div class="resuelve"><div class="lbl">Cómo lo resuelve</div><p>Averix responde en francés, alemán o italiano con el manual en español, y si no se resuelve abre el parte con la garantía y el recambio de su revisión. El QR de la placa abre el manual de ese número de serie en su idioma.</p></div></div></div>
+
+<div class="cifra"><b>4.220 €/mes</b><span>El número que vende: 60 h de SAT (2.100 €) + 4 viajes (1.000 €) + 32 h de ofertas (1.120 €) en un fabricante tipo. Primer año del paquete: 25.000-43.000 €; se paga en 6-10 meses.</span></div>
+
+<h2><span class="n">3</span>Preguntas para descubrir el dolor<span class="sub">primera reunión: pregunta y escucha</span></h2><ol class="preg">
+<li>¿Cuántas ofertas hacéis al mes y cuánto tarda una máquina a medida?</li>
+<li>¿Quién hace las ofertas: comerciales u oficina técnica?</li>
+<li>¿Cuántos modelos fabricáis y cuántos tenéis ya con el nuevo Reglamento?</li>
+<li>¿Dónde está hoy el expediente CE de cada modelo? ¿Cómo lo unís al número de serie?</li>
+<li>¿Vuestras máquinas llevan PLC, software propio o acceso remoto?</li>
+<li>¿Cuántas llamadas o WhatsApp recibe el SAT a la semana? ¿En qué idiomas?</li>
+<li>¿Cuántos viajes de técnico hicisteis el año pasado al extranjero?</li>
+<li>Si vuestro técnico senior se jubila, ¿dónde queda lo que sabe?</li>
+</ol>
+
+<h2><span class="n">4</span>Objeciones típicas y qué responder</h2><div class="box">
+<div class="obj"><b>«Una instrucción mal dada es un accidente.»</b><span>Averix solo responde con texto citado del manual, con el original debajo. Consignación, alta tensión, gas, presión y trabajos en altura pasan siempre a un técnico. Cada respuesta queda registrada.</span></div>
+<div class="obj"><b>«Un error de precio nos cuesta dinero.»</b><span>Cada partida enseña de dónde sale su precio (tarifa, oferta anterior o estimación), avisa de los precios fuera de rango y nada sale sin la aprobación del técnico y, por encima del umbral, de dirección.</span></div>
+<div class="obj"><b>«El marcado CE nos lo hace una consultora.»</b><span>Perfecto: Conformia es la herramienta donde la consultora y la oficina técnica trabajan juntas, con el expediente unido a cada número de serie, la declaración en 5 idiomas y el QR en la placa.</span></div>
+<div class="obj"><b>«Nuestros manuales están desordenados.»</b><span>La implantación los indexa en 2-3 idiomas y revisa los pasos de operador y de técnico. Las entrevistas al técnico senior completan lo que no está escrito.</span></div>
+<div class="obj"><b>«Es mucho dinero.»</b><span>Tres herramientas por el precio de poco más de dos: 16.000-26.000 € + 750-1.400 €/mes. Con 4.220 € al mes de horas recuperadas, el primer año se paga en 6-10 meses.</span></div>
+</div>
+
+<h2><span class="n">5</span>El cliente ideal</h2>
+<div class="grid2">
+<div class="box ok"><h3>Señales de que encaja</h3><ul class="l"><li>Fabrica máquinas con opciones o a medida.</li><li>Exporta a Francia, Alemania o Italia.</li><li>Tiene un técnico senior que «lo sabe todo».</li><li>Sus máquinas llevan PLC o conexión remota.</li><li>Varios modelos que pasar al Reglamento de Máquinas.</li></ul></div>
+<div class="box"><h3>Lo que se enseña en la demo (Fornival, hornos)</h3><ul class="l"><li>El horno crece de 2 a 3 cámaras en 3D y el precio se recalcula.</li><li>La oferta en PDF en alemán con un clic.</li><li>La declaración UE en francés y el QR de la placa.</li><li>La foto del error E-217 por WhatsApp y la respuesta en francés.</li><li>El parte abierto solo, con garantía y recambio.</li></ul></div>
+</div>
+
+<h2><span class="n">6</span>Fuentes</h2>
+<p class="cierre">Datos consultados en octubre de 2026. Las cifras de ahorro son el cálculo de un fabricante tipo con la hora de técnico a 35 €.</p>
+<ol class="fuentes">
+<li><b>Reglamento (UE) 2023/1230 relativo a las máquinas (aplicación desde el 20-1-2027, art. 54)</b>. EUR-Lex. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023R1230">https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023R1230</a></li>
+<li><b>Reglamento (UE) 2024/2847 de ciberresiliencia (art. 14, notificación, desde el 11-9-2026; aplicación plena el 11-12-2027)</b>. EUR-Lex. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R2847">https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R2847</a></li>
+<li><b>AFM Cluster: más de 800 empresas de fabricación avanzada</b>. <a href="https://www.afmcluster.com/">https://www.afmcluster.com/</a></li>
+<li><b>SERCOBE, quiénes somos</b>. <a href="https://www.sercobe.es/en/we-are-sercobe/who-are-we">https://www.sercobe.es/en/we-are-sercobe/who-are-we</a></li>
+</ol>
+</body></html>

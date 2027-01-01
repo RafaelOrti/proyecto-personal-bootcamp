@@ -1,0 +1,39 @@
+- numero: LIQ-2026-10
+  mes: 2026-10
+  fase: 1
+  cobrado: 2000.0
+  llc: 942.5
+  comisiones:
+    Ari: 600.0
+  sueldos:
+    Rafa: 114.37
+    Paula: 114.37
+    Christian: 114.37
+    Miguel: 114.37
+  beneficio: 0.02
+  impuesto: 0.0
+  dividendo: 0
+  reservas: 0.02
+  pagos:
+  - a: Ari
+    concepto: Comisión 2026-10
+    importe: 600.0
+  - a: Rafa
+    concepto: Retribución 2026-10
+    importe: 114.37
+  - a: Paula
+    concepto: Retribución 2026-10
+    importe: 114.37
+  - a: Christian
+    concepto: Retribución 2026-10
+    importe: 114.37
+  - a: Miguel
+    concepto: Retribución 2026-10
+    importe: 114.37
+  - a: Codeintime LLC
+    concepto: Factura LLC 2026-10
+    importe: 942.5
+  preparada_por: CEO
+  estado: aprobada
+  aprobada_por: Paula
+  aprobada_el: '2026-10-27'

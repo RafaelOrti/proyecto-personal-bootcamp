@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Velmek — Presentación de la empresa</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; color: #25292b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.s { width: 1280px; height: 720px; position: relative; overflow: hidden; page-break-after: always; padding: 64px 80px 0 80px; background: #fff; }
+.s:last-child { page-break-after: auto; }
+.dark { background: #25292b; color: #e9ebe8; }
+.kick { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: #8b9499; font-weight: 600; }
+.kick b { color: #f5a800; font-weight: 600; }
+h1 { font-size: 68px; line-height: 1.04; font-weight: 300; letter-spacing: -.02em; }
+h2 { font-size: 40px; line-height: 1.12; font-weight: 300; letter-spacing: -.015em; margin-top: 14px; max-width: 980px; }
+h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+p, li { font-size: 16px; line-height: 1.5; color: #555c60; }
+.dark p, .dark li { color: #a5acae; }
+.rule { height: 1px; background: #d5d8d4; margin: 30px 0 28px; }
+.dark .rule { background: #555c60; }
+.foot { position: absolute; left: 80px; right: 80px; bottom: 30px; display: flex; justify-content: space-between; font-size: 12px; color: #8b9499; letter-spacing: .04em; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 22px; letter-spacing: .02em; }
+.brand svg { width: 34px; height: 34px; }
+.cols { display: grid; gap: 40px; }
+.c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c5 { grid-template-columns: repeat(5, 1fr); gap: 26px; }
+.cell { border-top: 2px solid #25292b; padding-top: 16px; }
+.cell.a { border-top-color: #f5a800; }
+.num { font-size: 54px; font-weight: 200; line-height: 1; letter-spacing: -.02em; color: #25292b; margin-bottom: 10px; }
+.num small { font-size: 20px; font-weight: 400; color: #8b9499; letter-spacing: 0; }
+ul { list-style: none; }
+ul li { padding-left: 18px; position: relative; margin-bottom: 7px; }
+ul li:before { content: ""; position: absolute; left: 0; top: 10px; width: 8px; height: 2px; background: #f5a800; }
+.fig { position: absolute; right: 0; bottom: 0; }
+.layer { display: grid; grid-template-columns: 190px 1fr; border: 1px solid #d5d8d4; border-bottom: 0; }
+.layer:last-child { border-bottom: 1px solid #d5d8d4; }
+.layer .l { background: #25292b; color: #e9ebe8; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; padding: 17px 20px; }
+.layer.hl .l { background: #f5a800; color: #25292b; }
+.layer .r { padding: 13px 22px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.tag { font-size: 14px; color: #25292b; border: 1px solid #a5acae; padding: 4px 11px; }
+.r span.d { font-size: 14px; color: #555c60; }
+.step { border-left: 1px solid #d5d8d4; padding: 0 0 0 16px; }
+.step b { display: block; font-size: 12px; color: #f5a800; letter-spacing: .12em; margin-bottom: 6px; }
+.step h3 { font-size: 16px; }
+.step p { font-size: 13.5px; line-height: 1.42; }
+.person img { width: 100%; height: 232px; object-fit: cover; object-position: top; display: block; filter: grayscale(1); }
+.person h3 { margin-top: 14px; margin-bottom: 2px; }
+.person .role { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #f5a800; font-weight: 600; margin-bottom: 6px; }
+.person p { font-size: 13.5px; line-height: 1.42; }
+table { border-collapse: collapse; width: 100%; }
+td { font-size: 16px; padding: 13px 0; border-bottom: 1px solid #d5d8d4; color: #555c60; vertical-align: top; }
+td:first-child { color: #25292b; font-weight: 600; width: 270px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="s dark">
+  <div class="brand"><svg viewBox="0 0 32 32"><path d="M4 7h6l6 9.5V26z" fill="#e9ebe8"/><path d="M28 7h-6l-6 9.5V26z" fill="#f5a800"/></svg>Velmek</div>
+  <div style="margin-top:150px; max-width:640px;">
+    <div class="kick"><b>Presentación de la empresa</b> · Diciembre de 2026</div>
+    <h1 style="margin-top:18px;">Creamos<br>tu tecnología.</h1>
+    <p style="font-size:20px; margin-top:26px; max-width:560px;">Ingeniería mecánica, electrónica, control y software en un mismo equipo. Equipos industriales y la plataforma de datos que funciona sobre ellos.</p>
+  </div>
+  <img class="fig" src="img/iiot.webp" style="width:560px; right:30px; bottom:70px; filter:invert(1); mix-blend-mode:screen; opacity:.55;">
+  <div class="foot"><span>velmek.com</span><span>info@velmek.com · Valencia, España</span></div>
+</section>
+
+<!-- 2 -->
+<section class="s">
+  <div class="kick"><b>01</b> · El problema</div>
+  <h2>La industria gobierna procesos críticos sin verlos.</h2>
+  <div class="rule"></div>
+  <div class="cols c3">
+    <div class="cell a">
+      <div class="num">3 <small>días</small></div>
+      <h3>La medida llega tarde</h3>
+      <p>La concentración, el pH o la dosis se miden a mano y el laboratorio lo confirma días después. Si el resultado sale mal, el producto ya está bloqueado o perdido.</p>
+    </div>
+    <div class="cell">
+      <div class="num">1994 <small>→ 2026</small></div>
+      <h3>Buena mecánica, control agotado</h3>
+      <p>Hay hierro para veinte años más. La electrónica no tiene repuestos, ni documentación, ni conexión con nada.</p>
+    </div>
+    <div class="cell">
+      <div class="num">0 <small>indicadores</small></div>
+      <h3>Los datos no salen de la máquina</h3>
+      <p>Cada máquina ya genera las señales que la dirección necesita. Se quedan en el armario eléctrico y las decisiones se toman sin ellas.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>2</span></div>
+</section>
+
+<!-- 3 -->
+<section class="s">
+  <div class="kick"><b>02</b> · Qué hacemos</div>
+  <h2>Del problema a la solución funcionando en la planta, con todas las disciplinas en el mismo equipo.</h2>
+  <div class="rule"></div>
+  <div class="cols c2" style="grid-template-columns: 1.05fr .95fr;">
+    <div>
+      <p style="font-size:18px; color:#25292b; margin-bottom:18px;">Resolvemos procesos difíciles y críticos y equipos que no existen en ningún catálogo, y abordamos el lazo completo: medida fiable, actuador adecuado y un algoritmo de control a la altura del proceso.</p>
+      <ul>
+        <li>Un solo equipo técnico, del análisis a la puesta en marcha y el soporte</li>
+        <li>Estándares abiertos: OPC UA, Modbus, MQTT</li>
+        <li>Documentación completa, y los datos siempre son del cliente</li>
+        <li>Nuestro equipo es inventor de tecnología patentada de medida en continuo y dosificación automática en tratamientos postcosecha</li>
+      </ul>
+    </div>
+    <div style="position:relative;">
+      <img src="img/machine-still.webp" style="width:430px; display:block; margin:-26px 0 0 60px; mix-blend-mode:multiply;">
+    </div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>3</span></div>
+</section>
+
+<!-- 4 -->
+<section class="s">
+  <div class="kick"><b>03</b> · Soluciones</div>
+  <h2>Cinco líneas y una sola relación con el cliente.</h2>
+  <div class="rule"></div>
+  <div class="cols c5">
+    <div class="cell"><h3>Equipos a medida</h3><p>Medida, dosificación, máquinas especiales y bancos de ensayo, diseñados y construidos por fases.</p></div>
+    <div class="cell"><h3>Automatización y control</h3><p>Procesos complejos y críticos: dosificación, pH, temperatura, mezclas.</p></div>
+    <div class="cell a"><h3>HMI y SCADA</h3><p>Pantallas que el operario entiende, alarmas que dicen qué hacer e históricos consultables.</p></div>
+    <div class="cell a"><h3>IIoT, datos e IA</h3><p>Máquinas de cualquier marca y antigüedad conectadas, y sus señales convertidas en indicadores.</p></div>
+    <div class="cell"><h3>Diagnóstico y soporte</h3><p>Diagnóstico antes de invertir, asistencia remota, mantenimiento preventivo y correctivo.</p></div>
+  </div>
+  <p style="margin-top:34px; font-size:15px;"><span style="display:inline-block; width:22px; height:2px; background:#f5a800; vertical-align:middle; margin-right:10px;"></span>Líneas de software, entregadas sobre la plataforma de datos de Velmek y alojadas en la nube.</p>
+  <div class="foot"><span>Velmek</span><span>4</span></div>
+</section>
+
+<!-- 5 -->
+<section class="s">
+  <div class="kick"><b>04</b> · La plataforma</div>
+  <h2>Una plataforma de datos bajo cada proyecto: del sensor a la decisión.</h2>
+  <div class="rule" style="margin-bottom:22px;"></div>
+  <div>
+    <div class="layer hl"><div class="l">Decidir</div><div class="r"><span class="tag">Cuadros de mando: OEE, consumos, mermas, paradas</span><span class="tag">Trazabilidad</span><span class="tag">Conectores con ERP y CRM</span></div></div>
+    <div class="layer"><div class="l">Entender</div><div class="r"><span class="tag">Sensores virtuales</span><span class="tag">Detección de anomalías y derivas</span><span class="tag">Mantenimiento predictivo</span><span class="tag">Optimización de procesos</span></div></div>
+    <div class="layer"><div class="l">Guardar</div><div class="r"><span class="tag">Históricos de señales</span><span class="tag">Alarmas y eventos</span><span class="tag">Registro de tratamientos y lotes</span></div></div>
+    <div class="layer"><div class="l">Conectar</div><div class="r"><span class="tag">OPC UA</span><span class="tag">Modbus</span><span class="tag">MQTT</span><span class="tag">Telemetría remota</span><span class="tag">Almacenamiento local en planta</span></div></div>
+    <div class="layer"><div class="l">Planta</div><div class="r"><span class="tag">PLC</span><span class="tag">Accionamientos</span><span class="tag">Sensores e instrumentación</span><span class="tag">Máquinas de cualquier marca y antigüedad</span></div></div>
+  </div>
+  <p style="margin-top:20px; font-size:15px;">La operación de la planta nunca depende de internet: el equipo local sigue trabajando y sincroniza cuando vuelve la conexión.</p>
+  <div class="foot"><span>Velmek</span><span>5</span></div>
+</section>
+
+<!-- 6 -->
+<section class="s">
+  <div class="kick"><b>05</b> · Sobre AWS</div>
+  <h2>La plataforma funciona en AWS desde el primer piloto.</h2>
+  <div class="rule"></div>
+  <div class="cols c2" style="grid-template-columns: 1.1fr .9fr; gap:56px;">
+    <table>
+      <tr><td>Conexión de equipos</td><td>AWS IoT Core: entrada por MQTT desde las pasarelas de planta</td></tr>
+      <tr><td>Datos</td><td>Amazon S3 para señales e históricos, Amazon RDS para PostgreSQL para los datos de operación</td></tr>
+      <tr><td>Aplicaciones</td><td>Amazon ECS con Fargate y AWS Lambda para cuadros de mando, API y conectores</td></tr>
+      <tr><td>IA</td><td>Amazon SageMaker para modelos de proceso, Amazon Bedrock para asistentes sobre los datos de planta</td></tr>
+      <tr><td>Operación</td><td>Amazon CloudWatch, AWS IAM y Amazon SES para avisos e informes</td></tr>
+    </table>
+    <div>
+      <div class="cell a">
+        <h3>Qué hacen posible los créditos de AWS Activate</h3>
+        <ul style="margin-top:12px;">
+          <li>Un entorno de producción por cada piloto de cliente, aislado en su propia cuenta</li>
+          <li>Una planta de demostración permanente, con datos en vivo, para la venta</li>
+          <li>Entrenamiento y evaluación de los primeros modelos de proceso</li>
+          <li>Los datos de cada cliente, en una región de la Unión Europea</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>6</span></div>
+</section>
+
+<!-- 7 -->
+<section class="s">
+  <div class="kick"><b>06</b> · Mercado</div>
+  <h2>Cualquier industria con un proceso que controlar. Empezamos donde la necesidad es más clara.</h2>
+  <div class="rule"></div>
+  <div class="cols c3">
+    <div class="cell a">
+      <h3>Primero</h3>
+      <ul><li>Postcosecha y agro</li><li>Fertirrigación</li><li>Manufactura: superficies, plásticos, cerámica, textil</li><li>Fabricantes de maquinaria</li><li>Aguas industriales y climatización</li></ul>
+    </div>
+    <div class="cell">
+      <h3>Después</h3>
+      <ul><li>Alimentación</li><li>Agua potable</li><li>Piscinas y acuicultura</li></ul>
+      <h3 style="margin-top:22px;">Más adelante</h3>
+      <ul><li>Química y farma</li></ul>
+    </div>
+    <div class="cell">
+      <h3>Quién compra</h3>
+      <ul><li>Industria que necesita una solución llave en mano</li><li>Empresas con una idea y sin departamento de I+D</li><li>Fabricantes y distribuidores que quieren producto propio</li><li>Laboratorios y centros de investigación</li></ul>
+    </div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>7</span></div>
+</section>
+
+<!-- 8 -->
+<section class="s">
+  <div class="kick"><b>07</b> · Modelo de negocio</div>
+  <h2>Cada paso termina con un resultado y una decisión. Cada proyecto termina en ingreso recurrente.</h2>
+  <div class="rule"></div>
+  <div class="cols" style="grid-template-columns: repeat(6, 1fr); gap:0;">
+    <div class="step"><b>01</b><h3>Primera conversación</h3><p>Conversación técnica gratuita y resumen de una página.</p></div>
+    <div class="step"><b>02</b><h3>Diagnóstico</h3><p>Días en planta: causa, alternativas, coste y plazo.</p></div>
+    <div class="step"><b>03</b><h3>Viabilidad</h3><p>Concepto, riesgos y anteproyecto.</p></div>
+    <div class="step"><b>04</b><h3>Prototipo</h3><p>Diseño, construcción y ensayos antes de fabricar.</p></div>
+    <div class="step"><b>05</b><h3>Llave en mano</h3><p>Fabricación, pruebas en taller y puesta en marcha en planta.</p></div>
+    <div class="step" style="border-left-color:#f5a800;"><b>06</b><h3>Soporte y plataforma</h3><p>Contrato anual de soporte y cuota de la plataforma.</p></div>
+  </div>
+  <div class="cols c2" style="margin-top:44px;">
+    <div class="cell"><h3>Ingreso por proyecto</h3><p>Fases a precio cerrado de ingeniería, equipo y puesta en marcha.</p></div>
+    <div class="cell a"><h3>Ingreso recurrente</h3><p>Licencia o cuota mensual de la plataforma para HMI, SCADA y datos, más contratos de soporte por niveles.</p></div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>8</span></div>
+</section>
+
+<!-- 9 -->
+<section class="s">
+  <div class="kick"><b>08</b> · Equipo</div>
+  <h2>Cinco personas, todas las disciplinas del proyecto.</h2>
+  <div class="rule" style="margin:22px 0 22px;"></div>
+  <div class="cols c5">
+    <div class="person"><img src="img/jose.webp"><h3>José María</h3><div class="role">Ingeniería y operaciones</div><p>Arquitectura de soluciones, medida y control, dirección de proyectos.</p></div>
+    <div class="person"><img src="img/garin.webp"><h3>Garin</h3><div class="role">Director técnico</div><p>Diseño mecánico, eléctrico y electrónico, prototipos y pruebas.</p></div>
+    <div class="person"><img src="img/christian.webp"><h3>Christian</h3><div class="role">Responsable de software</div><p>HMI y SCADA, plataforma de datos, conectores con ERP y CRM.</p></div>
+    <div class="person"><img src="img/rafa.webp"><h3>Rafael</h3><div class="role">Director de estrategia</div><p>Estrategia, finanzas y arquitectura en la nube.</p></div>
+    <div class="person"><img src="img/miguel.webp"><h3>Miguel Ángel</h3><div class="role">Director comercial</div><p>Captación, ofertas y contratos de soporte.</p></div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>9</span></div>
+</section>
+
+<!-- 10 -->
+<section class="s dark">
+  <div class="brand"><svg viewBox="0 0 32 32"><path d="M4 7h6l6 9.5V26z" fill="#e9ebe8"/><path d="M28 7h-6l-6 9.5V26z" fill="#f5a800"/></svg>Velmek</div>
+  <div class="cols c2" style="margin-top:70px; gap:70px;">
+    <div>
+      <div class="kick"><b>09</b> · Dónde estamos</div>
+      <h2 style="font-size:36px;">Equipo, servicios y marca en marcha. Siguiente paso: la plataforma en planta de cliente.</h2>
+      <ul style="margin-top:26px;">
+        <li>Equipo fundador de cinco personas, formado en 2026</li>
+        <li>Nueve líneas de servicio definidas, con un método de entrega por fases</li>
+        <li>Web publicada en velmek.com, con una demostración de HMI interactiva</li>
+        <li>Velmek Agro: camareta de ensayo postcosecha como primera línea de producto</li>
+      </ul>
+    </div>
+    <div>
+      <div class="kick"><b>10</b> · La solicitud</div>
+      <div style="font-size:84px; font-weight:200; letter-spacing:-.03em; line-height:1; margin-top:16px; color:#e9ebe8;">10.000 USD</div>
+      <p style="font-size:18px; margin-top:14px; color:#e9ebe8;">en créditos de AWS Activate</p>
+      <p style="margin-top:16px;">Para construir y operar la plataforma de datos de Velmek en AWS durante sus primeros pilotos con clientes.</p>
+      <div class="rule"></div>
+      <p style="color:#e9ebe8; font-size:18px;">info@velmek.com</p>
+      <p>velmek.com · Valencia, España</p>
+    </div>
+  </div>
+  <div class="foot"><span>Velmek</span><span>10</span></div>
+</section>
+
+</body>
+</html>

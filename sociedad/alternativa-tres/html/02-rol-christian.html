@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Christian</title>
+<style>
+@page { size: A4; margin: 22mm 20mm 20mm 20mm;
+  @bottom-left { content: "Plan de sociedad · Rafa, Christian y Miguel"; font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'Liberation Sans', Arial, sans-serif; color: #7a8699; } }
+@page :first { @bottom-left { content: none; } }
+* { box-sizing: border-box; }
+body { font-family: 'Liberation Sans', Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: #1d2733; margin: 0; }
+.cover { background: #12355b; color: #fff; padding: 11mm 12mm 10mm; margin: 0 0 6mm; border-radius: 6px; }
+.cover .kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 8.5pt; color: #9cc1ea; }
+.cover h1 { font-size: 25pt; line-height: 1.15; margin: 6px 0 8px; }
+.cover p { margin: 0; color: #d6e4f3; font-size: 11pt; max-width: 150mm; }
+.cover .meta { margin-top: 14px; font-size: 8.5pt; color: #9cc1ea; }
+h2 { font-size: 14pt; color: #12355b; margin: 20px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #d5e2f1; break-after: avoid; }
+h3 { font-size: 11pt; color: #1f5a96; margin: 14px 0 4px; break-after: avoid; }
+p { margin: 0 0 8px; }
+ul, ol { margin: 0 0 8px; padding-left: 18px; }
+li { margin-bottom: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9.6pt; break-inside: avoid; }
+th { background: #eaf1f9; color: #12355b; text-align: left; padding: 6px 8px; border-bottom: 1px solid #c4d5ea; }
+td { padding: 6px 8px; border-bottom: 1px solid #e3e9f0; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tr.total td { font-weight: bold; background: #f4f8fc; }
+.box { background: #f4f8fc; border-left: 4px solid #1f5a96; padding: 9px 12px; margin: 8px 0 12px; break-inside: avoid; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin: 8px 0 12px; }
+.card { border: 1px solid #d5e2f1; border-radius: 6px; padding: 10px 11px; break-inside: avoid; }
+.card .who { font-weight: bold; color: #12355b; font-size: 11pt; }
+.card .role { color: #1f5a96; font-size: 9pt; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 5px; }
+.card ul { padding-left: 15px; font-size: 9.3pt; }
+.steps { counter-reset: s; list-style: none; padding: 0; }
+.steps li { counter-increment: s; position: relative; padding: 0 0 7px 34px; break-inside: avoid; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 23px; height: 23px; border-radius: 50%;
+  background: #12355b; color: #fff; font-weight: bold; font-size: 9pt; text-align: center; line-height: 23px; }
+.who-tag { display: inline-block; font-size: 8pt; font-weight: bold; color: #1f5a96; background: #eaf1f9; border-radius: 3px; padding: 0 5px; margin-left: 4px; }
+.small { font-size: 8.8pt; color: #56637a; }
+.sign { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 26px; break-inside: avoid; }
+.sign div { border-top: 1px solid #1d2733; padding-top: 4px; font-size: 9pt; }
+</style></head><body>
+<div class="cover"><div class="kicker">Rol de socio · Tecnología (CTO)</div><h1>Christian</h1><p>Qué te toca, qué decides y cómo sabemos que va bien.</p>
+<div class="meta">Octubre de 2026 · Documento interno entre socios</div></div>
+
+<div class="box"><p><strong>Tu misión:</strong> que todo lo que vendemos se construya bien, en plazo, y que nunca nos falten manos para hacerlo.</p></div>
+<h2>Tus responsabilidades</h2>
+<h3>Desarrollo</h3><ul><li>Diseñar la arquitectura de cada proyecto y desarrollarlo con Claude Code o dirigir a quien lo desarrolle.</li><li>Mantener la calidad: revisión de código, pruebas y despliegues ordenados.</li><li>Enviar al cliente un avance semanal mientras dura el proyecto.</li><li>Atender la garantía y el soporte después de la entrega.</li></ul><h3>Equipo técnico</h3><ul><li>Detectar cuándo faltan programadores y avisar antes de que sea un problema.</li><li>Hacer la prueba técnica a los candidatos y decidir a quién se contrata; Rafa y Miguel publican los anuncios y hacen el primer filtro.</li><li>Dirigir a los programadores externos.</li><li>Mantener una bolsa de programadores de confianza preparados para entrar.</li><li>Formar a un programador sénior que pueda sustituirte si no estás.</li></ul><h3>Propuestas</h3><ul><li>Participar con Miguel y el cliente en la reunión de alcance.</li><li>Preparar con Claude Code la estimación de horas, plazos y precio a partir del alcance, y firmarla antes de que la propuesta salga.</li></ul><h3>Activos técnicos</h3><ul><li>Todo el código en repositorios a nombre del proyecto, nunca en cuentas personales.</li><li>Credenciales, servidores y dominios documentados y accesibles para los tres socios.</li></ul>
+<h2>Qué decides tú</h2>
+<h3>Solo, sin consultar</h3><ul><li>Tecnologías, arquitectura y forma de trabajar.</li><li>A qué programador se contrata, dentro del presupuesto del proyecto.</li><li>Rechazar un plazo que no es realista.</li><li>Cuándo un entregable está listo para el cliente.</li></ul>
+<h3>Con los demás socios</h3><ul><li>Contratar a alguien de forma fija o con coste mensual sin proyecto detrás (unanimidad).</li><li>Herramientas o servicios con coste por encima de 1.000 € no previstos (unanimidad).</li></ul>
+<h2>Qué entregas y cada cuánto</h2><ul><li>Avance semanal a cada cliente activo.</li><li>Estado de entregas, carga del equipo y necesidades de contratación en la reunión mensual.</li><li>Acta de aceptación firmada al cerrar cada proyecto.</li></ul>
+<h2>Cómo se mide que tu área va bien</h2>
+<table><tr><th>Indicador</th><th>Objetivo</th></tr><tr><td>Entregas en plazo</td><td>Al menos 9 de cada 10 hitos en la fecha pactada</td></tr><tr><td>Desvío de horas</td><td>Menos del 20 % sobre lo estimado</td></tr><tr><td>Incidencias graves tras la entrega</td><td>Resueltas en menos de 48 horas</td></tr><tr><td>Capacidad</td><td>Siempre al menos un programador más listo para entrar</td></tr></table>
+<h2>Si no puedes estar</h2>
+<p>Te cubre el programador sénior de confianza que tengas formado, con Rafa en las decisiones técnicas. Para que pueda hacerlo, cada proyecto tiene su documentación de arranque y despliegue al día.</p>
+<p>Las reglas de ausencia del plan general aplican igual a todos: hasta 2 meses se cobra completo; del 3.º al 6.º, la mitad del reparto va a quien te cubre; a partir del 6.º, tu sustituto ocupa tu rol y adquiere tu porcentaje.</p>
+<p>Tu tarea como socio es dejar a tu sustituto preparado: que conozca tu rol, tenga acceso a todo y pueda entrar sin que nada se pare.</p>
+<h2>Qué recibes</h2>
+<ul><li>33,3 % de la empresa, consolidado en 4 años con mínimo de 1 año.</li><li>Un tercio del beneficio mensual, hasta 1.000 € al mes mientras no decidamos subir el tope.</li><li>Voto en las decisiones por mayoría y por unanimidad del plan general.</li></ul>
+<p class="small">Este documento complementa el plan general. El circuito de proyecto, el reparto y el pacto de socios están allí.</p>
+</body></html>

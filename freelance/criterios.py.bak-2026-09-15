@@ -1,0 +1,142 @@
+"""Criterio único de Rafa para ofertas: por objetivos, 100% remoto, sin reuniones.
+
+Lo usan tanto el bot de LinkedIn (auto-solicitud) como el de portales (alertas).
+Regla de oro: el salario NO filtra. Filtra la forma de trabajar.
+
+Qué buscamos:
+  - Freelance / contractor / por proyecto / retainer (facturable vía Codeintime).
+  - Empleo remoto pero orientado a entregables: async-first, sin dailies,
+    horario flexible, equipo distribuido, autonomía.
+
+Qué se descarta aunque pague 80k:
+  - Híbrido, presencial, relocation.
+  - Cultura de reuniones: dailies, ceremonias scrum, core hours amplios,
+    "always available", on-call nocturno.
+"""
+import re
+
+# --- señales BUENAS: trabajo por objetivos -----------------------------------
+ASYNC_SIGNALS = re.compile(
+    r"async[\s\-]?first|asynchronous|asincron|as[ií]ncron"
+    r"|remote[\s\-]?first|fully remote|100% remote|100% remoto|totalmente remoto"
+    r"|results?[\s\-]?(oriented|driven|based)|outcome[\s\-]?(based|driven|oriented)"
+    r"|por objetivos|orientad[oa] a (objetivos|resultados)|by objectives"
+    r"|deliverable|entregable|milestone|por proyecto|project[\s\-]?based|per project"
+    r"|no meetings|few meetings|meeting[\s\-]?light|minimal meetings|sin reuniones"
+    r"|flexible (hours|schedule)|horario flexible|your own hours|set your own"
+    r"|autonom[ýyi]|autonom[íi]a|self[\s\-]?(directed|managed|starter)"
+    r"|distributed team|equipo distribuido|work from anywhere|anywhere in the world"
+    r"|freelance|freelancer|contractor|independent contractor|aut[óo]nomo"
+    r"|retainer|part[\s\-]?time|media jornada|por horas|hourly|\bb2b\b|factura",
+    re.IGNORECASE,
+)
+
+# --- señales MALAS: cultura de reuniones / presencia --------------------------
+MEETING_SIGNALS = re.compile(
+    r"daily stand-?up|dailies|daily meeting|reuni[óo]n diaria|reuniones diarias"
+    r"|ceremonias? (scrum|[áa]giles)|scrum ceremon|sprint (planning|review|retro)"
+    r"|core hours|solapamiento horario|overlap (of )?\d+\s*(h|hours)"
+    r"|always available|siempre disponible|on[\s\-]?call 24|guardias"
+    r"|de 9 a (18|19|6)|9 to 5|jornada completa presencial",
+    re.IGNORECASE,
+)
+
+ONSITE_SIGNALS = re.compile(
+    r"h[íi]brid|hybrid|presencial|on[\s\-.]?site|in[\s\-]?office|oficina en"
+    r"|relocation|reubicaci[óo]n|mudarse|\d\s*d[íi]as? (a la semana )?en (la )?oficina"
+    r"|\d\s*days? (per week )?in (the )?office",
+    re.IGNORECASE,
+)
+
+# --- roles que NO interesan (nada de esto encaja con el perfil de Rafa) -------
+ROLE_BLOCKLIST = re.compile(
+    r"recruiter|talent acquisition|headhunt|comercial|ventas|sales\b|setter|closer"
+    r"|marketing|community manager|content creator|redactor|copywriter|youtube|moderator"
+    r"|\bwriter\b|\beditor\b|course (director|writer|creator)|curriculum"
+    r"|profesor|docente|teacher|tutor|insegnante|academic|advisor|formador|instructor"
+    r"|annotation|annotator|anotador|transcrib|encuestas?|survey|rater\b|evaluator"
+    r"|\banalyst\b|analista|no experience required|sin experiencia"
+    r"|designer|dise[ñn]ador|\bux\b|\bui/ux\b"
+    r"|customer (support|success|service|experience)|support specialist|soporte telef"
+    r"|product (manager|owner|marketing)|project manager|scrum master|\bpmo\b"
+    r"|enfermer|m[ée]dic|abogad|contab|administrativ|recepcion|call ?center|teleoperador"
+    r"|\bsap\b|salesforce|blue yonder|workday|servicenow|sharepoint|dynamics 365"
+    r"|\bsales engineer\b|account (manager|executive)",
+    re.IGNORECASE,
+)
+
+# --- stacks que Rafa no toca --------------------------------------------------
+STACK_BLOCKLIST = re.compile(
+    r"\bphp\b|wordpress|drupal|magento|prestashop|\bruby\b|\brails\b|\.net\b|\bc#"
+    r"|\bjava\b(?!script)|spring boot|\bscala\b|\babap\b|cobol|delphi"
+    r"|\bandroid\b|\bios\b|swift\b|kotlin|flutter|xamarin|unity|unreal"
+    r"|golang|\bgo\b (developer|engineer)|\baem\b|adobe experience manager"
+    r"|embedded|firmware|\bplc\b|\bvhdl\b|verilog|labview|\bmatlab\b",
+    re.IGNORECASE,
+)
+
+# --- lo que sí sabe hacer -----------------------------------------------------
+STACK_MATCH = re.compile(
+    r"react|node|typescript|javascript|python|full.?stack|back.?end|front.?end"
+    r"|next\.?js|express|nest|mongo|postgres|\bsql\b|fastapi|django|flask"
+    r"|machine.?learning|\bml\b|\bai\b|\bia\b|llm|gpt|langchain|rag\b|agent"
+    r"|computer.?vision|visi[óo]n artificial|opencv|tensorflow|pytorch"
+    r"|automat|n8n|make\.com|zapier|integrac|integration|\bapi\b|scraping|bot\b"
+    r"|devops|docker|kubernetes|aws|ci/?cd|software (engineer|developer)|desarrollador",
+    re.IGNORECASE,
+)
+
+
+def score(title: str, text: str = "", tags: str = "") -> int:
+    """Puntúa una oferta. >= 1 significa 'esto es lo que Rafa quiere'.
+
+    title: título de la oferta. text: descripción (si se tiene). tags: etiquetas.
+    """
+    blob = f"{title} {tags} {text}"
+    if ROLE_BLOCKLIST.search(title) or STACK_BLOCKLIST.search(title):
+        return -99
+    if ONSITE_SIGNALS.search(blob):
+        return -99
+    if not STACK_MATCH.search(f"{title} {tags}"):
+        return -99
+
+    pts = 0
+    hits = set(m.group(0).lower() for m in ASYNC_SIGNALS.finditer(blob))
+    pts += min(len(hits), 4)              # hasta 4 puntos por señales de objetivos
+    if re.search(r"freelance|contractor|aut[óo]nomo|\bb2b\b|por proyecto|project[\s\-]?based|retainer",
+                 blob, re.IGNORECASE):
+        pts += 2                          # freelance pesa: es lo que puede facturar
+    if MEETING_SIGNALS.search(blob):
+        pts -= 3                          # cultura de reuniones: casi siempre descarta
+    return pts
+
+
+def quiere(title: str, text: str = "", tags: str = "", minimo: int = 1) -> bool:
+    return score(title, text, tags) >= minimo
+
+
+# --- región: solo Europa / mundo -------------------------------------------
+EU_OK = re.compile(
+    r"worldwide|anywhere|global|europe|europa|emea|\bue\b|\beu\b|\bcet\b|\butc\b|international"
+    r"|spain|españa|portugal|france|francia|germany|alemania|italy|italia|netherlands|holanda"
+    r"|ireland|irlanda|belgium|b[ée]lgica|poland|polonia|sweden|denmark|finland|norway|austria"
+    r"|switzerland|suiza|czech|romania|greece|hungary|estonia|lithuania|latvia|bulgaria|croatia"
+    r"|united kingdom|\buk\b|reino unido",
+    re.IGNORECASE,
+)
+NON_EU = re.compile(
+    r"\b(india|australia|new zealand|south korea|korea|japan|jap[óo]n|china|singapore|philippines"
+    r"|vietnam|turkey|turqu[íi]a|israel|brazil|brasil|argentina|mexico|m[ée]xico|colombia|chile|peru"
+    r"|canada|canad[áa]|united states|usa|u\.s\.|texas|california|new york|florida|latam|americas?"
+    r"|apac|africa|nigeria|kenya|egypt|pakistan|indonesia|thailand|malaysia|emiratos|\buae\b)\b",
+    re.IGNORECASE,
+)
+
+
+def region_ok(location: str) -> bool:
+    """True si la oferta es compatible con vivir en España."""
+    if not location:
+        return True
+    if EU_OK.search(location):
+        return True
+    return not NON_EU.search(location)

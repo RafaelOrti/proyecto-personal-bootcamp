@@ -1,0 +1,27 @@
+# Copia este archivo como config.local.yaml (lo hace ./install.sh). Nunca se sube a git.
+empresa: empresa-1        # id de empresa.yaml → empresas
+rol: ceo                  # socios · ceo · comercial · tecnico
+fase: 1                   # fase del plan; marca el objetivo de facturación del informe
+
+emisor:                   # quien factura (fases 0-1: la SL de Antonio)
+  nombre: ""
+  nif: ""
+  direccion: ""
+  email: ""
+  iban: ""
+
+facturacion:
+  modo: borrador          # borrador = PDF marcado para pasarlo al programa legal con Veri*factu · emision = factura definitiva
+
+nube:
+  rclone_remoto: ""       # nombre del remoto de rclone (p. ej. drive-empresa); guía en docs/guias/nube.md
+  carpeta: Empresa
+  grabaciones: ""         # «Meet Recordings» de cada licencia, compartida con la cuenta de la empresa; se baja a reuniones/
+
+cliq:
+  webhook_url: ""         # URL del webhook del canal de avisos; guía en docs/guias/cliq.md
+
+reuniones:                # grabación automática: ./install.sh la deja como servicio en segundo plano
+  calendarios: []         # enlace privado .ics de tu calendario (Zoho Calendar o Google Calendar); guía en docs/guias/reuniones.md
+  emails: []              # "@dominio-de-la-empresa.com" graba toda reunión con alguien de la empresa; añade direcciones sueltas si hace falta
+  margen_minutos: 5       # sigue grabando unos minutos después de la hora de fin

@@ -1,0 +1,174 @@
+Necesito tu confirmación para escribir en `/home/rafa/proyectos/sistema-organizacion/diario/2026-07-07.md` (añadir la sección "Chequeo de tarde — 15:35" al final del diario, sin borrar lo existente). ¿Apruebo el permiso de escritura?
+
+Mientras confirmas, aquí va el resumen de lo encontrado:
+
+**Reuniones que quedan hoy:** Daily TECH (16:00-17:00), Entrevista Conectian (17:00-18:00), Doctor sueño (18:00-19:00) — que **se solapa exactamente** con una Vídeoconsulta Neurofisiología (18:00-18:15, tentativa) —, luego bloques de rutina personal desde las 19:00.
+
+**GitHub:** 25 issues abiertas (+3 desde la mañana), todas en `nomoredevz/nomoredev`, ninguna en conectian. Ninguna supera 5 días sin actualizar (la más antigua ~2,1 días) y ninguna tiene etiqueta de prioridad. La issue #8, que por la mañana rondaba el umbral de 5 días, se actualizó hoy.
+
+**Correo:** sigue sin poder consultarse en las 3 cuentas — la API de Gmail está deshabilitada en el proyecto de Google Cloud (mismo error que en el chequeo de la mañana, no resuelto).
+
+**Aviso principal:** el solape de las 18:00 entre "Doctor sueño" y la videoconsulta de neurofisiología.
+Chequeo de la mañana completado y guardado en `/home/rafa/proyectos/sistema-organizacion/diario/2026-07-08.md`.
+
+Resumen:
+- **Reuniones**: Daily TECH a las 16:00 y psicóloga a las 18:00; el resto del día son bloques de rutina personal.
+- **GitHub**: 25 issues abiertos en nomoredevz/nomoredev, ninguno con más de 5 días sin actualizar ni con etiqueta de prioridad — nada parece olvidado.
+- **Correo**: no se pudo revisar — las 3 cuentas de Gmail fallan porque la API de Gmail está deshabilitada en el proyecto de Google Cloud (el calendario sí funciona). Dejé aviso en el diario y actualicé la memoria de integraciones con el detalle y el enlace para reactivarla.
+- Notificación push preparada pero no entregada porque el Remote Control está inactivo (verás el resumen aquí igualmente).
+Necesito que apruebes el permiso de edición sobre `/home/rafa/proyectos/sistema-organizacion/diario/2026-07-08.md` para poder añadir la sección de la tarde (esto está fuera del directorio de trabajo principal). ¿Confirmas que puedo escribir en ese archivo?
+Chequeo de tarde completado y guardado en `/home/rafa/proyectos/sistema-organizacion/diario/2026-07-09.md`.
+
+Resumen:
+- **GitHub**: 26 issues abiertos (todos en nomoredevz/nomoredev), ninguno con más de 5 días sin actualizar ni con etiqueta de prioridad. Sin señales de tarea olvidada.
+- **Calendario y correo**: no se pudieron consultar — las 4 integraciones (Google Calendar + las 3 cuentas Gmail) fallan por token OAuth caducado/revocado (`invalid_grant` / "Authentication token is invalid or expired"). Es un fallo distinto y más grave que el de ayer (que era solo la API de Gmail deshabilitada). Hace falta que re-autentiques manualmente las 4 integraciones.
+- Actualicé la memoria de integraciones para reflejar esta incidencia y evitar que asuma que funcionan en el próximo chequeo.
+- Notificación push enviada (no llegó al móvil porque Remote Control está inactivo, pero el chequeo quedó registrado).
+Chequeo de tarde completado y registrado en el diario. Resumen:
+
+- **Calendario y Gmail (3 cuentas)**: no se pudieron consultar — todos los tokens OAuth han caducado (`invalid_grant`). Necesitas re-autenticar manualmente cuando puedas.
+- **GitHub**: sin issues abiertos asignados en conectian; en nomoredevz hay 23 issues de negocio/ventas/legal sin actualizar desde hace 5-6 días (ninguna con etiqueta de prioridad alta). Destaca **#46** (posts LinkedIn aprovechando vídeo de Nate Gentile) porque el propio título dice que "caduca esta semana".
+- El resto de issues (los [BA] técnicos, nº 47-71) sí tienen movimiento reciente, no parecen olvidados.
+
+Todo quedó guardado en `diario/2026-07-12.md`. La notificación push no llegó al móvil porque el Remote Control está inactivo, pero el chequeo se completó igual.
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Warning: this sign-in ends between 2026-12-10 and 2026-12-13 (in 4 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Warning: this sign-in can end at any time from now until 2026-12-13. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Warning: this sign-in can end at any time from now until 2026-12-13. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Warning: this sign-in can end at any time from now until 2026-12-13. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Warning: this sign-in can end at any time from now until 2026-12-13. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
+cat: /home/rafa/proyectos/sistema-organizacion/prompts/chequeo-diario.md: No such file or directory
+Error: Input must be provided either through stdin or as a prompt argument when using --print
